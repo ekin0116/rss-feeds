@@ -28,10 +28,11 @@
 
   <div class="card">
     <h2>1. GitHub Token (Saved Locally Only)</h2>
-    <label>Fine-Grained PAT (Contents: Read & Write)</label>
+    <label>Fine-Grained PAT (Actions & Contents: Read and Write)</label>
     <input type="password" id="token" placeholder="github_pat_..." />
     <div class="row">
       <button onclick="saveToken()">Save Token & Load Feeds</button>
+      <button class="secondary" onclick="clearToken()">Clear Token</button>
     </div>
     <div id="status"></div>
   </div>
@@ -68,6 +69,8 @@
     const OWNER = "ekin0116";
     const REPO = "rss-feeds";
     const PATH = "feeds.json";
+    const API_HOST = ["api", "github", "com"].join(".");
+    const RAW_HOST = ["raw", "githubusercontent", "com"].join(".");
     let currentFeeds = [];
     let currentSha = "";
 
@@ -87,26 +90,41 @@
       loadFeeds();
     }
 
+    function clearToken() {
+      localStorage.removeItem("gh_rss_token");
+      document.getElementById("token").value = "";
+      document.getElementById("feed-list").textContent = "Token cleared.";
+      setStatus("Token removed from this browser.");
+    }
+
     async function loadFeeds() {
       const token = localStorage.getItem("gh_rss_token");
       if (!token) return setStatus("Please enter a token first.");
       setStatus("Loading feeds.json...");
-      const res = await fetch(`https://github.com{OWNER}/${REPO}/contents/${PATH}`, {
-        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
-      });
-      if (!res.ok) return setStatus("Failed to load feeds.json. Check your token permissions.");
-      const data = await res.json();
-      currentSha = data.sha;
-      currentFeeds = JSON.parse(decodeURIComponent(escape(atob(data.content))));
-      renderFeeds();
-      setStatus("Loaded " + currentFeeds.length + " feeds.");
+      try {
+        const res = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/contents/${PATH}?t=${Date.now()}`, {
+          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+        });
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          return setStatus(`Error ${res.status}: ${err.message || "Check token permissions or make sure feeds.json exists."}`);
+        }
+        const data = await res.json();
+        currentSha = data.sha;
+        const cleanBase64 = data.content.replace(/\n/g, "");
+        currentFeeds = JSON.parse(decodeURIComponent(escape(atob(cleanBase64))));
+        renderFeeds();
+        setStatus("Loaded " + currentFeeds.length + " feeds.");
+      } catch (e) {
+        setStatus("Network error: " + e.message);
+      }
     }
 
     function renderFeeds() {
       const list = document.getElementById("feed-list");
       list.innerHTML = "";
       currentFeeds.forEach((f, idx) => {
-        const rawUrl = `https://githubusercontent.com{OWNER}/${REPO}/main/${f.output}`;
+        const rawUrl = `https://${RAW_HOST}/${OWNER}/${REPO}/main/${f.output}`;
         const div = document.createElement("div");
         div.className = "feed-item";
         div.innerHTML = `
@@ -132,24 +150,34 @@
     async function commitFeeds(message) {
       const token = localStorage.getItem("gh_rss_token");
       setStatus("Saving to GitHub...");
-      const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(currentFeeds, null, 2) + "\n")));
-      const res = await fetch(`https://github.com{OWNER}/${REPO}/contents/${PATH}`, {
-        method: "PUT",
-        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
-        body: JSON.stringify({ message, content: encoded, sha: currentSha })
-      });
-      if (!res.ok) return setStatus("Error saving feeds.json.");
-      const updated = await res.json();
-      currentSha = updated.content.sha;
-      renderFeeds();
-      setStatus("Saved! Triggering scraper workflow...");
+      try {
+        const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(currentFeeds, null, 2) + "\n")));
+        const res = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/contents/${PATH}`, {
+          method: "PUT",
+          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+          body: JSON.stringify({ message, content: encoded, sha: currentSha })
+        });
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          return setStatus(`Save failed (${res.status}): ${err.message || "Check Contents Read/Write permission."}`);
+        }
+        const updated = await res.json();
+        currentSha = updated.content.sha;
+        renderFeeds();
+        setStatus("Saved! Triggering scraper workflow...");
 
-      await fetch(`https://github.com{OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
-        method: "POST",
-        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
-        body: JSON.stringify({ ref: "main" })
-      });
-      setStatus("Done! Scraper triggered—new XML will be ready in ~30 seconds.");
+        const wfRes = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
+          method: "POST",
+          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+          body: JSON.stringify({ ref: "main" })
+        });
+        if (!wfRes.ok) {
+          return setStatus("Saved feeds.json, but workflow trigger failed (check Actions Read/Write permission).");
+        }
+        setStatus("Done! Scraper triggered—new XML will be ready in ~30 seconds.");
+      } catch (e) {
+        setStatus("Error: " + e.message);
+      }
     }
 
     function addFeed() {
