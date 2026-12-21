@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   build-feed:
@@ -31,9 +32,15 @@ jobs:
         run: |
           if ls *.xml 1> /dev/null 2>&1; then
             git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@https://github.com"
+            git config user.email "actions-bot@example.com"
             git add "*.xml"
             git diff --staged --quiet || (git commit -m "Update RSS feeds" && git pull --rebase && git push)
           else
             echo "No XML files generated to commit."
           fi
+
+      - name: Clean up old workflow runs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh run list --workflow "Update RSS Feeds" --limit 100 --json databaseId --jq '.[5:][].databaseId' | xargs -r -n1 gh run delete
