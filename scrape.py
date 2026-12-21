@@ -26,11 +26,10 @@ FEEDS = [
         "name": "Hacker News Frontpage (Test)",
         "url": "https://ycombinator.com",
         "output": "test-hn.xml",
-        "container_selector": "tr.athing",
-        "link_selector": ".titleline > a",
+        "container_selector": ".athing",
+        "link_selector": ".titleline a",
         "summary_selector": ".sitebit",
     },
-
 ]
 
 def fetch_articles(feed):
