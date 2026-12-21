@@ -10,7 +10,7 @@ from curl_cffi import requests
 FEEDS = [
     {
         "name": "Simon Willison Weblog",
-        "url": "https://" + "simonwillison.net/",
+        "url": "https://simonwillison.net/",
         "output": "simon-willison.xml",
         "container_selector": ".entry",
         "link_selector": "h2 a, h3 a",
@@ -21,7 +21,7 @@ FEEDS = [
     },
     {
         "name": "Hacker News Frontpage",
-        "url": "https://" + "news." + "https://ycombinator.com",
+        "url": "https://ycombinator.com",
         "output": "hacker-news.xml",
         "container_selector": ".athing",
         "link_selector": ".titleline a",
