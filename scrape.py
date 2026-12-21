@@ -7,30 +7,9 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from curl_cffi import requests
 
-FEEDS = [
-    {
-        "name": "Simon Willison Weblog",
-        "url": "https://simonwillison.net/",
-        "output": "simon-willison.xml",
-        "container_selector": ".entry",
-        "link_selector": "h2 a, h3 a",
-        "summary_selector": "p",
-        "full_text": True,
-        "content_selector": ".entry-content, .entry, article, main",
-        "max_items": 30,
-    },
-    {
-        "name": "Hacker News Frontpage",
-        "url": "https://news.ycombinator.com",
-        "output": "hacker-news.xml",
-        "container_selector": ".athing",
-        "link_selector": ".titleline a",
-        "summary_selector": ".sitebit",
-        "full_text": False,
-        "max_items": 30,
-    },
-]
-
+with open("feeds.json", "r", encoding="utf-8") as f:
+    FEEDS = json.load(f)
+    
 IMPERSONATE_PROFILES = ["chrome124", "chrome120", "safari17_0"]
 
 
@@ -116,6 +95,30 @@ def fetch_articles(feed):
     soup = BeautifulSoup(page_html, "html.parser")
     existing = load_existing_items(feed["output"])
 
+    # Single-page mode: tracks pages that overwrite themselves in place (e.g. weather/status pages)
+    if feed.get("single_page_mode"):
+        body = soup.select_one(feed.get("content_selector", "main, body"))
+        if not body:
+            return []
+        # Extract the "Issued at" line if present so each bulletin gets a unique ID
+        text = body.get_text("\n", strip=True)
+        issued_line = next((line for line in text.splitlines() if "Issued at:" in line), "")
+        title = f"{feed['name']} ({issued_line})" if issued_line else f"{feed['name']} ({datetime.date.today()})"
+        unique_link = f"{feed['url']}#{issued_line.replace(' ', '_') or datetime.date.today()}"
+
+        if unique_link in existing:
+            return list(existing.values())[: feed.get("max_items", 14)]
+
+        cleaned_html = clean_article_html(body, feed["url"])
+        new_entry = [{
+            "title": title,
+            "link": unique_link,
+            "description": cleaned_html,
+            "pubDate": datetime.datetime.now(datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000"),
+        }]
+        return (new_entry + list(existing.values()))[: feed.get("max_items", 14)]
+
+    # Standard list mode: extracts multiple article links from a feed/category page
     new_articles = []
     seen_links = set()
 
