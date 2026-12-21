@@ -26,6 +26,6 @@
     "output": "pagasa-weather.xml",
     "single_page_mode": true,
     "content_selector": ".daily-weather-forecast, .main-content, main, body",
-    "max_items": 14,
+    "max_items": 14
   }
 ]
