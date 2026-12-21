@@ -27,5 +27,16 @@
     "single_page_mode": true,
     "content_selector": ".daily-weather-forecast, .main-content, main, body",
     "max_items": 14
+  },
+  {
+    "name": "Lobsters Tech News",
+    "url": "https://lobste.rs",
+    "output": "lobsters.xml",
+    "container_selector": ".story",
+    "link_selector": ".u-url",
+    "summary_selector": ".domain",
+    "full_text": false,
+    "content_selector": "article, .entry-content, .post-content, main",
+    "max_items": 30
   }
 ]
