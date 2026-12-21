@@ -24,7 +24,7 @@ FEEDS = [
     },
     {
         "name": "Hacker News Frontpage (Test)",
-        "url": "https://ycombinator.com",
+        "url": "https://news.ycombinator.com",
         "output": "test-hn.xml",
         "container_selector": ".athing",
         "link_selector": ".titleline a",
