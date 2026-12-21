@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Mon, 21 Dec 2026 16:16:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:19:30 +0000</lastBuildDate>
     <item>
       <title>Anthropic Wants to End Humanity's Good Fortunes</title>
       <link>https://simmsreeve.com/blog/lucky/</link>
@@ -20,17 +20,24 @@
       <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>A Protein-Folding Expert Would Like a Word with Mathematicians</title>
-      <link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link>
-      <guid>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</guid>
-      <description>( quantamagazine.org )</description>
-      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
-    </item>
-    <item>
       <title>The Anti-Singularity</title>
       <link>https://www.math.columbia.edu/~woit/wordpress/?p=16057</link>
       <guid>https://www.math.columbia.edu/~woit/wordpress/?p=16057</guid>
       <description>( columbia.edu )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+      <guid>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
+      <description>( jfrog.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Protein-Folding Expert Would Like a Word with Mathematicians</title>
+      <link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link>
+      <guid>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</guid>
+      <description>( quantamagazine.org )</description>
       <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
@@ -45,13 +52,6 @@
       <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
       <guid>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</guid>
       <description>( cam.ac.uk )</description>
-      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
-      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
-      <guid>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
-      <description>( jfrog.com )</description>
       <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
@@ -125,6 +125,13 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
+      <title>I am not afraid for the future of mathematics</title>
+      <link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
+      <guid>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</guid>
+      <description>( terrytao.wordpress.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
       <title>Japan's smartphone act at one year: app fees fall, 4% switched browser or search</title>
       <link>https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</link>
       <guid>https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</guid>
@@ -151,13 +158,6 @@
       <guid>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
       <description>( openai.com )</description>
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>I am not afraid for the future of mathematics</title>
-      <link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
-      <guid>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</guid>
-      <description>( terrytao.wordpress.com )</description>
-      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
       <title>Mistral 5 Architecture Notes</title>
