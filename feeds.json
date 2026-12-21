@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Simon Willison Weblog",
+    "url": "https://simonwillison.net",
+    "output": "simon-willison.xml",
+    "container_selector": ".entry",
+    "link_selector": "h2 a, h3 a",
+    "summary_selector": "p",
+    "full_text": true,
+    "content_selector": ".entry-content, .entry, article, main",
+    "max_items": 30
+  },
+  {
+    "name": "Hacker News Frontpage",
+    "url": "https://news.ycombinator.com",
+    "output": "hacker-news.xml",
+    "container_selector": ".athing",
+    "link_selector": ".titleline a",
+    "summary_selector": ".sitebit",
+    "full_text": false,
+    "max_items": 30
+  }
+]
