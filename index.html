@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSS Feed Manager</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; background: #0f172a; color: #f8fafc; }
+    h1, h2 { margin-bottom: 12px; }
+    .card { background: #1e293b; border-radius: 10px; padding: 16px; margin-bottom: 16px; border: 1px solid #334155; }
+    label { display: block; font-size: 13px; color: #94a3b8; margin-top: 10px; }
+    input { width: 100%; box-sizing: border-box; padding: 10px; margin-top: 4px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 14px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    button { background: #3b82f6; color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+    button:hover { background: #2563eb; }
+    button.secondary { background: #475569; }
+    button.danger { background: #ef4444; }
+    .feed-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #334155; }
+    .feed-item:last-child { border-bottom: none; }
+    .small { font-size: 12px; color: #94a3b8; word-break: break-all; }
+    #status { margin-top: 10px; font-size: 14px; color: #38bdf8; }
+    .checkbox-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+    .checkbox-row input { width: auto; margin: 0; }
+  </style>
+</head>
+<body>
+  <h1>RSS Feed Manager</h1>
+
+  <div class="card">
+    <h2>1. GitHub Token (Saved Locally Only)</h2>
+    <label>Fine-Grained PAT (Contents: Read & Write)</label>
+    <input type="password" id="token" placeholder="github_pat_..." />
+    <div class="row">
+      <button onclick="saveToken()">Save Token & Load Feeds</button>
+    </div>
+    <div id="status"></div>
+  </div>
+
+  <div class="card">
+    <h2>2. Add New Website Feed</h2>
+    <label>Feed Name</label>
+    <input id="name" placeholder="e.g. Tech Blog" />
+    <label>Website URL</label>
+    <input id="url" placeholder="https://example.com" />
+    <label>Output XML Filename</label>
+    <input id="output" placeholder="tech-blog.xml" />
+    <label>Container Selector (CSS)</label>
+    <input id="container" value="article, .post, .item" />
+    <label>Link Selector (CSS)</label>
+    <input id="link" value="h2 a, h3 a, a" />
+    <label>Summary Selector (CSS)</label>
+    <input id="summary" value="p, .excerpt" />
+    <div class="checkbox-row">
+      <input type="checkbox" id="fulltext" checked />
+      <label for="fulltext" style="margin:0; color:#f8fafc;">Extract Full Article Text</label>
+    </div>
+    <div class="row">
+      <button onclick="addFeed()">Add Feed & Rebuild XML</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. Active Feeds</h2>
+    <div id="feed-list" class="small">Enter your GitHub token above to view and manage feeds.</div>
+  </div>
+
+  <script>
+    const OWNER = "ekin0116";
+    const REPO = "rss-feeds";
+    const PATH = "feeds.json";
+    let currentFeeds = [];
+    let currentSha = "";
+
+    window.onload = () => {
+      const saved = localStorage.getItem("gh_rss_token");
+      if (saved) {
+        document.getElementById("token").value = saved;
+        loadFeeds();
+      }
+    };
+
+    function setStatus(msg) { document.getElementById("status").textContent = msg; }
+
+    function saveToken() {
+      const t = document.getElementById("token").value.trim();
+      localStorage.setItem("gh_rss_token", t);
+      loadFeeds();
+    }
+
+    async function loadFeeds() {
+      const token = localStorage.getItem("gh_rss_token");
+      if (!token) return setStatus("Please enter a token first.");
+      setStatus("Loading feeds.json...");
+      const res = await fetch(`https://github.com{OWNER}/${REPO}/contents/${PATH}`, {
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+      });
+      if (!res.ok) return setStatus("Failed to load feeds.json. Check your token permissions.");
+      const data = await res.json();
+      currentSha = data.sha;
+      currentFeeds = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+      renderFeeds();
+      setStatus("Loaded " + currentFeeds.length + " feeds.");
+    }
+
+    function renderFeeds() {
+      const list = document.getElementById("feed-list");
+      list.innerHTML = "";
+      currentFeeds.forEach((f, idx) => {
+        const rawUrl = `https://githubusercontent.com{OWNER}/${REPO}/main/${f.output}`;
+        const div = document.createElement("div");
+        div.className = "feed-item";
+        div.innerHTML = `
+          <div>
+            <strong>${f.name}</strong><br/>
+            <span class="small">${f.url}</span><br/>
+            <span class="small">${rawUrl}</span>
+          </div>
+          <div class="row" style="margin:0;">
+            <button class="secondary" onclick="copyUrl('${rawUrl}')">Copy RSS</button>
+            <button class="danger" onclick="deleteFeed(${idx})">Delete</button>
+          </div>
+        `;
+        list.appendChild(div);
+      });
+    }
+
+    function copyUrl(u) {
+      navigator.clipboard.writeText(u);
+      setStatus("Copied RSS URL: " + u);
+    }
+
+    async function commitFeeds(message) {
+      const token = localStorage.getItem("gh_rss_token");
+      setStatus("Saving to GitHub...");
+      const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(currentFeeds, null, 2) + "\n")));
+      const res = await fetch(`https://github.com{OWNER}/${REPO}/contents/${PATH}`, {
+        method: "PUT",
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+        body: JSON.stringify({ message, content: encoded, sha: currentSha })
+      });
+      if (!res.ok) return setStatus("Error saving feeds.json.");
+      const updated = await res.json();
+      currentSha = updated.content.sha;
+      renderFeeds();
+      setStatus("Saved! Triggering scraper workflow...");
+
+      await fetch(`https://github.com{OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+        body: JSON.stringify({ ref: "main" })
+      });
+      setStatus("Done! Scraper triggered—new XML will be ready in ~30 seconds.");
+    }
+
+    function addFeed() {
+      const name = document.getElementById("name").value.trim();
+      const url = document.getElementById("url").value.trim();
+      let output = document.getElementById("output").value.trim();
+      if (!name || !url || !output) return setStatus("Name, URL, and Output filename are required.");
+      if (!output.endsWith(".xml")) output += ".xml";
+
+      currentFeeds.push({
+        name,
+        url,
+        output,
+        container_selector: document.getElementById("container").value.trim() || "article, .post",
+        link_selector: document.getElementById("link").value.trim() || "h2 a, h3 a, a",
+        summary_selector: document.getElementById("summary").value.trim() || "p",
+        full_text: document.getElementById("fulltext").checked,
+        content_selector: "article, .entry-content, .post-content, main",
+        max_items: 30
+      });
+      commitFeeds("Add feed: " + name);
+    }
+
+    function deleteFeed(idx) {
+      const removed = currentFeeds[idx].name;
+      currentFeeds.splice(idx, 1);
+      commitFeeds("Remove feed: " + removed);
+    }
+  </script>
+</body>
+</html>
