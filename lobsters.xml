@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Mon, 21 Dec 2026 16:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:37:53 +0000</lastBuildDate>
     <item>
       <title>I want to write good documentation, how do I become a better technical writer?</title>
       <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
@@ -18,6 +18,20 @@
       <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
       <description>blogs.igalia.com</description>
       <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>How well does your favorite database simplify a WHERE filter?</title>
+      <link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
+      <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
+      <description>theconsensus.dev</description>
+      <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guix deployed on Top-500 supercomputer Adastra</title>
+      <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
+      <guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
+      <description>hpc.guix.info</description>
+      <pubDate>Mon, 21 Dec 2026 04:47:39 +0000</pubDate>
     </item>
     <item>
       <title>We have protobuf at home</title>
@@ -34,18 +48,11 @@
       <pubDate>Sun, 20 Dec 2026 19:56:05 +0000</pubDate>
     </item>
     <item>
-      <title>Guix deployed on Top-500 supercomputer Adastra</title>
-      <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
-      <guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
-      <description>hpc.guix.info</description>
-      <pubDate>Mon, 21 Dec 2026 04:47:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>How well does your favorite database simplify a WHERE filter?</title>
-      <link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
-      <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
-      <description>theconsensus.dev</description>
-      <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
+      <title>OpenWrt 25.12.7 - Service Release</title>
+      <link>https://openwrt.org/releases/25.12/notes-25.12.7</link>
+      <guid>https://openwrt.org/releases/25.12/notes-25.12.7</guid>
+      <description>openwrt.org</description>
+      <pubDate>Mon, 21 Dec 2026 12:36:17 +0000</pubDate>
     </item>
     <item>
       <title>Pattern Matching for C++29</title>
@@ -62,25 +69,11 @@
       <pubDate>Mon, 21 Dec 2026 04:33:52 +0000</pubDate>
     </item>
     <item>
-      <title>The idea was so cool, I just had to try it</title>
-      <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
-      <guid>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
-      <description>unsung.aresluna.org</description>
-      <pubDate>Sun, 20 Dec 2026 08:13:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adobe Must Die</title>
-      <link>https://www.youtube.com/watch?v=5Xhs11FMI0w</link>
-      <guid>https://www.youtube.com/watch?v=5Xhs11FMI0w</guid>
-      <description>youtube.com</description>
-      <pubDate>Sat, 19 Dec 2026 22:13:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>How I made a custom game engine and released my first indie game</title>
-      <link>https://www.youtube.com/watch?v=vgLJN18-FWI</link>
-      <guid>https://www.youtube.com/watch?v=vgLJN18-FWI</guid>
-      <description>youtube.com</description>
-      <pubDate>Sun, 20 Dec 2026 17:53:22 +0000</pubDate>
+      <title>The NetBSD Underneath Xen, NVMM and ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <description>it-notes.dragas.net</description>
+      <pubDate>Mon, 21 Dec 2026 10:32:04 +0000</pubDate>
     </item>
     <item>
       <title>Migrating from HCP Terraform to OpenTofu: What We Learned</title>
@@ -90,6 +83,27 @@
       <pubDate>Mon, 21 Dec 2026 03:56:42 +0000</pubDate>
     </item>
     <item>
+      <title>The idea was so cool, I just had to try it</title>
+      <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
+      <guid>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
+      <description>unsung.aresluna.org</description>
+      <pubDate>Sun, 20 Dec 2026 08:13:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Temporal v1.0: temporal_rs is now temporal</title>
+      <link>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</link>
+      <guid>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</guid>
+      <description>boajs.dev</description>
+      <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>How I made a custom game engine and released my first indie game</title>
+      <link>https://www.youtube.com/watch?v=vgLJN18-FWI</link>
+      <guid>https://www.youtube.com/watch?v=vgLJN18-FWI</guid>
+      <description>youtube.com</description>
+      <pubDate>Sun, 20 Dec 2026 17:53:22 +0000</pubDate>
+    </item>
+    <item>
       <title>A 17 year old macOS bug</title>
       <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
       <guid>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
@@ -97,18 +111,18 @@
       <pubDate>Sun, 20 Dec 2026 11:59:44 +0000</pubDate>
     </item>
     <item>
-      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <guid>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</guid>
-      <description>patreon.com</description>
-      <pubDate>Sun, 20 Dec 2026 09:41:11 +0000</pubDate>
-    </item>
-    <item>
       <title>GitHub Apps now trust Actions workflows as credentials</title>
       <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
       <guid>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
       <description>blog.github.com</description>
       <pubDate>Mon, 21 Dec 2026 06:23:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <guid>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</guid>
+      <description>patreon.com</description>
+      <pubDate>Sun, 20 Dec 2026 09:41:11 +0000</pubDate>
     </item>
     <item>
       <title>The Invisible Prison</title>
@@ -125,25 +139,11 @@
       <pubDate>Sun, 20 Dec 2026 20:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>Temporal v1.0: temporal_rs is now temporal</title>
-      <link>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</link>
-      <guid>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</guid>
-      <description>boajs.dev</description>
-      <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
-    </item>
-    <item>
       <title>Ruby 4.1 Is the Most Memory Efficient Version of Ruby</title>
       <link>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</link>
       <guid>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</guid>
       <description>railsatscale.com</description>
       <pubDate>Sat, 19 Dec 2026 23:42:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pwning the Wii: Contentbomb</title>
-      <link>https://layle.me/posts/contentbomb/</link>
-      <guid>https://layle.me/posts/contentbomb/</guid>
-      <description>layle.me</description>
-      <pubDate>Sun, 20 Dec 2026 02:49:29 +0000</pubDate>
     </item>
     <item>
       <title>Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
@@ -153,11 +153,18 @@
       <pubDate>Sun, 20 Dec 2026 11:10:14 +0000</pubDate>
     </item>
     <item>
-      <title>Are we over Electron yet?</title>
-      <link>https://areweoverelectronyet.com</link>
-      <guid>https://areweoverelectronyet.com</guid>
-      <description>areweoverelectronyet.com</description>
-      <pubDate>Sat, 19 Dec 2026 11:56:52 +0000</pubDate>
+      <title>Pwning the Wii: Contentbomb</title>
+      <link>https://layle.me/posts/contentbomb/</link>
+      <guid>https://layle.me/posts/contentbomb/</guid>
+      <description>layle.me</description>
+      <pubDate>Sun, 20 Dec 2026 02:49:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Freedom of Association counts for your forge</title>
+      <link>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</link>
+      <guid>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</guid>
+      <description>dotart.blog</description>
+      <pubDate>Mon, 21 Dec 2026 10:34:50 +0000</pubDate>
     </item>
     <item>
       <title>Is this a pigeon? (×300)</title>
@@ -165,6 +172,20 @@
       <guid>https://johnlian.net/posts/wingdex/</guid>
       <description>johnlian.net</description>
       <pubDate>Sat, 19 Dec 2026 20:30:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Are we over Electron yet?</title>
+      <link>https://areweoverelectronyet.com</link>
+      <guid>https://areweoverelectronyet.com</guid>
+      <description>areweoverelectronyet.com</description>
+      <pubDate>Sat, 19 Dec 2026 11:56:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adobe Must Die</title>
+      <link>https://www.youtube.com/watch?v=5Xhs11FMI0w</link>
+      <guid>https://www.youtube.com/watch?v=5Xhs11FMI0w</guid>
+      <description>youtube.com</description>
+      <pubDate>Sat, 19 Dec 2026 22:13:26 +0000</pubDate>
     </item>
     <item>
       <title>What code looks like when you're blind</title>
