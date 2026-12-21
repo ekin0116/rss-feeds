@@ -4,7 +4,84 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Mon, 21 Dec 2026 10:11:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:16:52 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic Wants to End Humanity's Good Fortunes</title>
+      <link>https://simmsreeve.com/blog/lucky/</link>
+      <guid>https://simmsreeve.com/blog/lucky/</guid>
+      <description>( simmsreeve.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT‑Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics/</link>
+      <guid>https://openai.com/index/gpt-ada-physics/</guid>
+      <description>( openai.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Protein-Folding Expert Would Like a Word with Mathematicians</title>
+      <link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link>
+      <guid>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</guid>
+      <description>( quantamagazine.org )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Anti-Singularity</title>
+      <link>https://www.math.columbia.edu/~woit/wordpress/?p=16057</link>
+      <guid>https://www.math.columbia.edu/~woit/wordpress/?p=16057</guid>
+      <description>( columbia.edu )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Darktable 5.8.0 Released</title>
+      <link>https://www.darktable.org/2026/12/darktable-5.8.0-released/</link>
+      <guid>https://www.darktable.org/2026/12/darktable-5.8.0-released/</guid>
+      <description>( darktable.org )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brain adapts to robotic 'Third Thumb' almost instantly, study finds</title>
+      <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
+      <guid>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</guid>
+      <description>( cam.ac.uk )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+      <guid>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
+      <description>( jfrog.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Working on Servo and improving the web platform for everyone</title>
+      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
+      <description>( igalia.com )</description>
+      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation</title>
+      <link>https://actionmeshv2.rsabathier.com/</link>
+      <guid>https://actionmeshv2.rsabathier.com/</guid>
+      <description>( rsabathier.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI Voyager announced</title>
+      <link>https://openai.com/index/voyager/</link>
+      <guid>https://openai.com/index/voyager/</guid>
+      <description>( openai.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>To Anthropic: "Not a great way for paying back what you learned from others"</title>
+      <link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
+      <guid>https://twitter.com/arthurmensch/status/2134902728568774739</guid>
+      <description>( twitter.com/arthurmensch )</description>
+      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+    </item>
     <item>
       <title>Formal Methods Theater</title>
       <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
@@ -13,10 +90,38 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>Working on Servo and improving the web platform for everyone</title>
-      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
-      <description>( igalia.com )</description>
+      <title>The Psychological Operation of Sentient Artificial Intelligence</title>
+      <link>https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/</link>
+      <guid>https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/</guid>
+      <description>( sk500.online )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta Spies on Muse Conversations</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+      <guid>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</guid>
+      <description>( schneier.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)</title>
+      <link>https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be</link>
+      <guid>https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be</guid>
+      <description>( theguardian.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Good Rag: Typography details and meticulous typesetting</title>
+      <link>https://goodrag.design/</link>
+      <guid>https://goodrag.design/</guid>
+      <description>( goodrag.design )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What are your predictions for 2027?</title>
+      <link>https://news.ycombinator.com/item?id=50977627</link>
+      <guid>https://news.ycombinator.com/item?id=50977627</guid>
+      <description>Ask HN: What are your predictions for 2027?</description>
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
@@ -27,18 +132,18 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What are your predictions for 2027?</title>
-      <link>https://news.ycombinator.com/item?id=50977627</link>
-      <guid>https://news.ycombinator.com/item?id=50977627</guid>
-      <description>Ask HN: What are your predictions for 2027?</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>Free the Firmware</title>
+      <link>https://freethefirmware.org/</link>
+      <guid>https://freethefirmware.org/</guid>
+      <description>( freethefirmware.org )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>Mistral 5 Architecture Notes</title>
-      <link>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</link>
-      <guid>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</guid>
-      <description>( sebastianraschka.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>Basic Beep Theory</title>
+      <link>https://blog.coredump.cx/p/basic-beep-theory</link>
+      <guid>https://blog.coredump.cx/p/basic-beep-theory</guid>
+      <description>( coredump.cx )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
       <title>Unexpected goal drift during use of an internal model</title>
@@ -48,17 +153,17 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>To Anthropic: "Not a great way for paying back what you learned from others"</title>
-      <link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-      <guid>https://twitter.com/arthurmensch/status/2134902728568774739</guid>
-      <description>( twitter.com/arthurmensch )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>I am not afraid for the future of mathematics</title>
+      <link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
+      <guid>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</guid>
+      <description>( terrytao.wordpress.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>It took me 13 years to build a successor to Excel VBA</title>
-      <link>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor</link>
-      <guid>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor</guid>
-      <description>( xlwings.org )</description>
+      <title>Mistral 5 Architecture Notes</title>
+      <link>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</link>
+      <guid>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</guid>
+      <description>( sebastianraschka.com )</description>
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
@@ -69,66 +174,24 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>Rocq4All: A certified kernel for Lean and Rocq</title>
-      <link>https://galilei.com/research/who-specs-the-provers/</link>
-      <guid>https://galilei.com/research/who-specs-the-provers/</guid>
-      <description>( galilei.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery</title>
+      <link>https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</link>
+      <guid>https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</guid>
+      <description>( nytimes.com )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>The rise and fall of hallucinated citations</title>
-      <link>https://paperpile.com/blog/rise-and-fall-hallucinations/</link>
-      <guid>https://paperpile.com/blog/rise-and-fall-hallucinations/</guid>
-      <description>( paperpile.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>The digital library of inscriptions and calligraphies</title>
+      <link>https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en</link>
+      <guid>https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en</guid>
+      <description>( bibalex.org )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>Mixture-of-Loops Transformer</title>
-      <link>https://arxiv.org/abs/2611.34923</link>
-      <guid>https://arxiv.org/abs/2611.34923</guid>
-      <description>( arxiv.org )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>MIT IAP 2027</title>
-      <link>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</link>
-      <guid>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</guid>
-      <description>( eecs.mit.edu )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>A 17 year old macOS bug</title>
-      <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
-      <guid>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
-      <description>( yossarian.net )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>I got a live feed of everyone's Gemini chat titles</title>
-      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid>https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
-      <description>( koeck.dev )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Goodbye, Anthropic</title>
-      <link>https://verne.sh/goodbye-anthropic/</link>
-      <guid>https://verne.sh/goodbye-anthropic/</guid>
-      <description>( verne.sh )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multiple Bangladeshi banks suspend digital services to address cyberattack risks</title>
-      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
-      <guid>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</guid>
-      <description>( tbsnews.net )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer</title>
-      <link>https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer</link>
-      <guid>https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer</guid>
-      <description>( core77.com )</description>
+      <title>It took me 13 years to build a successor to Excel VBA</title>
+      <link>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor</link>
+      <guid>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor</guid>
+      <description>( xlwings.org )</description>
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
@@ -139,80 +202,17 @@
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>Iskierka – programming language for synthetic data generation</title>
-      <link>https://github.com/wojfil/iskierka</link>
-      <guid>https://github.com/wojfil/iskierka</guid>
-      <description>( github.com/wojfil )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
+      <title>Everyone knows your location: tracking myself down through in-app ads (2025)</title>
+      <link>https://timsh.org/tracking-myself-down-through-in-app-ads/</link>
+      <guid>https://timsh.org/tracking-myself-down-through-in-app-ads/</guid>
+      <description>( timsh.org )</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>EY study finds AI value is lost where work hasn’t been redesigned</title>
-      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-      <guid>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
-      <description>( ey.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Speculative Design in Unreasonable Times</title>
-      <link>https://maggieappleton.com/unreasonable-times</link>
-      <guid>https://maggieappleton.com/unreasonable-times</guid>
-      <description>( maggieappleton.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>40C3 – Schedule Calendar</title>
-      <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
-      <guid>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacks went exponential in 2026 – CVEs hit a 32x pace</title>
-      <link>https://www.petervijeh.com/projects/hacks-and-outages</link>
-      <guid>https://www.petervijeh.com/projects/hacks-and-outages</guid>
-      <description>( petervijeh.com )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)</title>
-      <link>https://news.ycombinator.com/item?id=50983558</link>
-      <guid>https://news.ycombinator.com/item?id=50983558</guid>
-      <description>Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rome: Rise and Fall – A new C64 strategy game</title>
-      <link>https://windigoproductions.itch.io/rome-rise-and-fall</link>
-      <guid>https://windigoproductions.itch.io/rome-rise-and-fall</guid>
-      <description>( windigoproductions.itch.io )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid>https://github.com/LEXUGE/robotic</guid>
-      <description>( github.com/lexuge )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>It's already too late</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
-      <guid>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</guid>
-      <description>( geohot.github.io )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pattern Matching for C++29</title>
-      <link>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</link>
-      <guid>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</guid>
-      <description>( mpark.github.io )</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
-      <link>https://luxir.org/</link>
-      <guid>https://luxir.org/</guid>
-      <description>( luxir.org )</description>
+      <title>Mixture-of-Loops Transformer</title>
+      <link>https://arxiv.org/abs/2611.34923</link>
+      <guid>https://arxiv.org/abs/2611.34923</guid>
+      <description>( arxiv.org )</description>
       <pubDate>Mon, 21 Dec 2026 10:11:30 +0000</pubDate>
     </item>
   </channel>
