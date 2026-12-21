@@ -14,6 +14,23 @@ FEEDS = [
         "link_selector": "h2 a, h3 a, .entry-title a, a[rel='bookmark']",
         "summary_selector": ".entry-summary, .entry-content, p",
     },
+    {
+        "name": "Simon Willison Weblog (Test)",
+        "url": "https://simonwillison.net",
+        "output": "test-blog.xml",
+        "container_selector": ".entry",
+        "link_selector": "h2 a, h3 a",
+        "summary_selector": "p",
+    },
+    {
+        "name": "Hacker News Frontpage (Test)",
+        "url": "https://ycombinator.com",
+        "output": "test-hn.xml",
+        "container_selector": "tr.athing",
+        "link_selector": ".titleline > a",
+        "summary_selector": ".sitebit",
+    },
+
 ]
 
 def fetch_articles(feed):
