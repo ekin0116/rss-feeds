@@ -234,3 +234,10 @@
 
     function deleteFeed(idx) {
       const removed = currentFeeds[idx].name;
+      if (!confirm('Are you sure you want to delete "' + removed + '"?')) return;
+      currentFeeds.splice(idx, 1);
+      commitFeeds("Remove feed: " + removed);
+    }
+  </script>
+</body>
+</html>
