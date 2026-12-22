@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Mon, 21 Dec 2026 20:37:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:42:20 +0000</lastBuildDate>
     <item>
       <title>I want to write good documentation, how do I become a better technical writer?</title>
       <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
@@ -27,11 +27,32 @@
       <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
     </item>
     <item>
+      <title>Lockfree Programming: A Mental Model (2023)</title>
+      <link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
+      <guid>https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
+      <description>xorvoid.com</description>
+      <pubDate>Mon, 21 Dec 2026 15:50:17 +0000</pubDate>
+    </item>
+    <item>
       <title>Guix deployed on Top-500 supercomputer Adastra</title>
       <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
       <guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
       <description>hpc.guix.info</description>
       <pubDate>Mon, 21 Dec 2026 04:47:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Death of Flash</title>
+      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
+      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
+      <description>selfawaresoup.com</description>
+      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenWrt 25.12.7 - Service Release</title>
+      <link>https://openwrt.org/releases/25.12/notes-25.12.7</link>
+      <guid>https://openwrt.org/releases/25.12/notes-25.12.7</guid>
+      <description>openwrt.org</description>
+      <pubDate>Mon, 21 Dec 2026 12:36:17 +0000</pubDate>
     </item>
     <item>
       <title>We have protobuf at home</title>
@@ -46,20 +67,6 @@
       <guid>https://words.filippo.io/yubikey-agent-pqc/</guid>
       <description>words.filippo.io</description>
       <pubDate>Sun, 20 Dec 2026 19:56:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenWrt 25.12.7 - Service Release</title>
-      <link>https://openwrt.org/releases/25.12/notes-25.12.7</link>
-      <guid>https://openwrt.org/releases/25.12/notes-25.12.7</guid>
-      <description>openwrt.org</description>
-      <pubDate>Mon, 21 Dec 2026 12:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pattern Matching for C++29</title>
-      <link>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</link>
-      <guid>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</guid>
-      <description>mpark.github.io</description>
-      <pubDate>Sun, 20 Dec 2026 23:25:36 +0000</pubDate>
     </item>
     <item>
       <title>What are you doing this week?</title>
@@ -83,11 +90,18 @@
       <pubDate>Mon, 21 Dec 2026 03:56:42 +0000</pubDate>
     </item>
     <item>
-      <title>The idea was so cool, I just had to try it</title>
-      <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
-      <guid>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
-      <description>unsung.aresluna.org</description>
-      <pubDate>Sun, 20 Dec 2026 08:13:15 +0000</pubDate>
+      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
+      <description>alastair.is</description>
+      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pattern Matching for C++29</title>
+      <link>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</link>
+      <guid>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</guid>
+      <description>mpark.github.io</description>
+      <pubDate>Sun, 20 Dec 2026 23:25:36 +0000</pubDate>
     </item>
     <item>
       <title>Temporal v1.0: temporal_rs is now temporal</title>
@@ -97,11 +111,32 @@
       <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
     </item>
     <item>
+      <title>GitHub Apps now trust Actions workflows as credentials</title>
+      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
+      <guid>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
+      <description>blog.github.com</description>
+      <pubDate>Mon, 21 Dec 2026 06:23:37 +0000</pubDate>
+    </item>
+    <item>
       <title>How I made a custom game engine and released my first indie game</title>
       <link>https://www.youtube.com/watch?v=vgLJN18-FWI</link>
       <guid>https://www.youtube.com/watch?v=vgLJN18-FWI</guid>
       <description>youtube.com</description>
       <pubDate>Sun, 20 Dec 2026 17:53:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Highlights from Git 2.98</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+      <description>blog.github.com</description>
+      <pubDate>Mon, 21 Dec 2026 15:44:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>The idea was so cool, I just had to try it</title>
+      <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
+      <guid>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
+      <description>unsung.aresluna.org</description>
+      <pubDate>Sun, 20 Dec 2026 08:13:15 +0000</pubDate>
     </item>
     <item>
       <title>A 17 year old macOS bug</title>
@@ -111,11 +146,11 @@
       <pubDate>Sun, 20 Dec 2026 11:59:44 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Apps now trust Actions workflows as credentials</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
-      <guid>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
-      <description>blog.github.com</description>
-      <pubDate>Mon, 21 Dec 2026 06:23:37 +0000</pubDate>
+      <title>The Invisible Prison</title>
+      <link>https://www.youtube.com/watch?v=8v0lqe8j58Y</link>
+      <guid>https://www.youtube.com/watch?v=8v0lqe8j58Y</guid>
+      <description>youtube.com</description>
+      <pubDate>Sun, 20 Dec 2026 22:19:21 +0000</pubDate>
     </item>
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
@@ -125,18 +160,18 @@
       <pubDate>Sun, 20 Dec 2026 09:41:11 +0000</pubDate>
     </item>
     <item>
-      <title>The Invisible Prison</title>
-      <link>https://www.youtube.com/watch?v=8v0lqe8j58Y</link>
-      <guid>https://www.youtube.com/watch?v=8v0lqe8j58Y</guid>
-      <description>youtube.com</description>
-      <pubDate>Sun, 20 Dec 2026 22:19:21 +0000</pubDate>
-    </item>
-    <item>
       <title>We're probably looking at the end of running "stable versions"</title>
       <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
       <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
       <description>utcc.utoronto.ca</description>
       <pubDate>Sun, 20 Dec 2026 20:13:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Freedom of Association counts for your forge</title>
+      <link>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</link>
+      <guid>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</guid>
+      <description>dotart.blog</description>
+      <pubDate>Mon, 21 Dec 2026 10:34:50 +0000</pubDate>
     </item>
     <item>
       <title>Ruby 4.1 Is the Most Memory Efficient Version of Ruby</title>
@@ -160,13 +195,6 @@
       <pubDate>Sun, 20 Dec 2026 02:49:29 +0000</pubDate>
     </item>
     <item>
-      <title>Freedom of Association counts for your forge</title>
-      <link>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</link>
-      <guid>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</guid>
-      <description>dotart.blog</description>
-      <pubDate>Mon, 21 Dec 2026 10:34:50 +0000</pubDate>
-    </item>
-    <item>
       <title>Is this a pigeon? (×300)</title>
       <link>https://johnlian.net/posts/wingdex/</link>
       <guid>https://johnlian.net/posts/wingdex/</guid>
@@ -186,20 +214,6 @@
       <guid>https://www.youtube.com/watch?v=5Xhs11FMI0w</guid>
       <description>youtube.com</description>
       <pubDate>Sat, 19 Dec 2026 22:13:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>What code looks like when you're blind</title>
-      <link>https://quin.fyi/posts/what-code-looks-like.html</link>
-      <guid>https://quin.fyi/posts/what-code-looks-like.html</guid>
-      <description>quin.fyi</description>
-      <pubDate>Fri, 18 Dec 2026 17:15:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Brilliant Computer Chip Diné Weaving</title>
-      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
-      <guid>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
-      <description>righto.com</description>
-      <pubDate>Sat, 19 Dec 2026 18:07:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

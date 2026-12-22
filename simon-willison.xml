@@ -4,7 +4,81 @@
     <title>Simon Willison Weblog</title>
     <link>https://simonwillison.net</link>
     <description>Automated RSS feed for Simon Willison Weblog</description>
-    <lastBuildDate>Mon, 21 Dec 2026 20:36:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:40:50 +0000</lastBuildDate>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid>https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+      <description>&lt;div class="entry entryPage"&gt;
+&lt;div data-permalink-context="/2026/Dec/21/claude-5-6/"&gt;
+&lt;h2&gt;Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you&lt;/h2&gt;
+&lt;p class="mobile-date"&gt;21st December 2026&lt;/p&gt;
+&lt;p&gt;Anthropic &lt;a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"&gt;released two new models today&lt;/a&gt;, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.&lt;/p&gt;
+&lt;p&gt;The release is overshadowed by Anthropic’s &lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;recent announcement&lt;/a&gt; of new restrictions on how their models can be used, best expressed in &lt;a href="https://twitter.com/sam_mccandlish/status/2134118897267728668"&gt;this tweet&lt;/a&gt; by Anthropic co-founder Sam McCandlish:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Starting with our next Opus model, we’ll block research on LLM pretraining. [...]&lt;/p&gt;
+&lt;p&gt;In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.&lt;/p&gt;
+&lt;p&gt;If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]&lt;/p&gt;
+&lt;p&gt;Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;This appears to be all about RSI—Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They’re framing this as a safety issue, but it’s hard not to see this as them pulling up the ladder behind them—ensuring outside researchers can’t use Claude to help them catch up.&lt;/p&gt;
+&lt;p&gt;This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called &lt;a href="https://github.com/the-shop/mitnc"&gt;MITNC-1.0&lt;/a&gt; for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone &lt;em&gt;except Anthropic&lt;/em&gt;, and has apparently shown up &lt;a href="https://news.ycombinator.com/item?id=50986383"&gt;in 11,000 repos&lt;/a&gt; already.&lt;/p&gt;
+&lt;p&gt;Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic’s self-reported benchmarks have them beating the competition, but what are they actually like to use?&lt;/p&gt;
+&lt;h4 id="turning-sfo-into-a-stomping-mech"&gt;Turning SFO into a stomping mech&lt;/h4&gt;
+&lt;p&gt;I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see &lt;a href="https://simonwillison.net/tags/yonkers-rising/"&gt;previous mech projects&lt;/a&gt; for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).&lt;/p&gt;
+&lt;p&gt;I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;code&gt;Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Here’s &lt;a href="https://claude.ai/share/f5d45a3b-aed2-4c37-8cd4-aff3de07826f"&gt;the transcript&lt;/a&gt; and &lt;a href="https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html"&gt;the resulting HTML and JavaScript animation&lt;/a&gt;, which I recorded as the following video:&lt;/p&gt;
+&lt;video controls="controls" height="1014" playsinline="playsinline" poster="https://static.simonwillison.net/static/2026/opus-5.6-sfo.webp" preload="none" style="display:block; width:80%; max-width:720px; height:auto; margin:0 auto;" width="720"&gt;
+&lt;source src="https://static.simonwillison.net/static/2026/opus-5.6-sfo.mp4" type="video/mp4"/&gt;
+&lt;/video&gt;
+&lt;p style="margin-top: 1em"&gt;It took “make sure the physics of the animation are credible” &lt;em&gt;very&lt;/em&gt; seriously, adding a mode to the animation that illustrates the center of mass.&lt;/p&gt;
+&lt;h4 id="ai-slop-video-generation"&gt;AI slop video generation&lt;/h4&gt;
+&lt;p&gt;I ramped the effort level up to Max and ran this prompt (used &lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"&gt;previously with GPT-6.3 Astra&lt;/a&gt;):&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;code&gt;Make the most AI-slop video you possibly can&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Claude cranked for &lt;em&gt;50 minutes&lt;/em&gt; and made this (here’s &lt;a href="https://claude.ai/share/6c2dc861-9f6c-4935-81c5-9ce85a221476"&gt;the shared transcript&lt;/a&gt;):&lt;/p&gt;
+&lt;video controls="controls" height="1280" playsinline="playsinline" poster="https://static.simonwillison.net/static/2026/claude-gary.webp" preload="none" style="display:block; width:80%; max-width:720px; height:auto; margin:0 auto;" width="720"&gt;
+&lt;source src="https://static.simonwillison.net/static/2026/claude-gary.mp4" type="video/mp4"/&gt;
+&lt;/video&gt;
+&lt;p style="margin-top: 1em"&gt;Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Astra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.&lt;/li&gt;
+&lt;li&gt;Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Pretty red/orange/yellow visualization of a sound file. Text says Checking the audio loudness output format. Comparing loudness against platform targets. Rebalance the mix so the narrator is clear, then re-measure." src="https://static.simonwillison.net/static/2026/claude-audio.webp" style="max-width: 100%;"/&gt;&lt;/p&gt;
+&lt;p&gt;Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It’s interesting that Claude’s Shrimp and Astra’s Dolphin both ended up with the name Gary!&lt;/p&gt;
+&lt;h4 id="and-some-pelicans-riding-bicycles-for-good-measure"&gt;And some pelicans riding bicycles for good measure&lt;/h4&gt;
+&lt;p&gt;I ran “Generate an SVG of a pelican riding a bicycle” &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https://gist.github.com/simonw/35201c001f50bc1557388036521083e1"&gt;against both Sonnet 5.6&lt;/a&gt; and &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609"&gt;Opus 5.6&lt;/a&gt; at all five of their effort levels—low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus:&lt;/p&gt;
+&lt;div style="display: flex; gap: 5px; align-items: flex-start;"&gt;
+&lt;img alt="Sonnet 5.6 max: flat cartoon illustration of a white pelican in a teal scarf riding a red bicycle along a beachside road. Its orange legs reach the pedals, its wing tips grip the handlebars, and a wicker basket on the front holds a grumpy-looking blue fish. Sun, clouds and sea in the background." src="https://static.simonwillison.net/static/2026/sonnet-max.webp" style="flex: 1 1 0; min-width: 0; width: 50%; height: auto;"/&gt;
+&lt;img alt="Opus 5.6 max: a very similar flat cartoon illustration of a white pelican riding a red bicycle along a beachside road, this time with a red scarf streaming behind it. The front wicker basket holds a blue fish and a fish tail, the sun has a soft glow, and there is a small red sailboat out on the sea." src="https://static.simonwillison.net/static/2026/opus-max.webp" style="flex: 1 1 0; min-width: 0; width: 50%; height: auto;"/&gt;
+&lt;/div&gt;
+&lt;p&gt;Meanwhile Anthropic’s Alex Albert &lt;a href="https://twitter.com/alexalbert__/status/2135100921264971953"&gt;ran his own variant&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;code&gt;A pelican riding a bicycle. Take it as far as it can possibly go.&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Plus &lt;a href="https://twitter.com/alexalbert__/status/2135103654160220499"&gt;undisclosed notes&lt;/a&gt; on the tools it had access to, such as Blender.&lt;/p&gt;
+&lt;p&gt;The video Opus 5.6 produced is pretty special:&lt;/p&gt;
+&lt;video controls="controls" height="720" playsinline="playsinline" poster="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" preload="none" width="1280"&gt;
+&lt;source src="https://static.simonwillison.net/static/2026/alex-pelican.mp4" type="video/mp4"/&gt;
+&lt;/video&gt;
+&lt;p style="margin-top: 1em"&gt;(Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!)&lt;/p&gt;
+&lt;h4 id="sonnet-5-6-is-likely-the-new-best-free-model"&gt;Sonnet 5.6 is likely the new best free model&lt;/h4&gt;
+&lt;p&gt;I haven’t spent much time with Sonnet 5.6 yet, but it’s worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.&lt;/p&gt;
+&lt;h4 id="is-the-frontier-december-model-generation-complete-"&gt;Is the frontier December model generation complete?&lt;/h4&gt;
+&lt;p&gt;December has become a popular month to drop new models. The three big labs have all shown their hands now—it looks like we’ll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into.&lt;/p&gt;
+&lt;p&gt;Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day—their ground-breaking DeepSeek v3 launched &lt;a href="https://simonwillison.net/2024/Dec/25/deepseek-v3/"&gt;on Christmas day 2024&lt;/a&gt;, and I wouldn’t be surprised to see another disruptive model release from them some time in the next few days.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="entryFooter"&gt;Posted &lt;a href="https://simonwillison.net/2026/Dec/21/"&gt;21st December 2026&lt;/a&gt; at 11:47 pm · Follow me on &lt;a href="https://fedi.simonwillison.net/@simon"&gt;Mastodon&lt;/a&gt;, &lt;a href="https://bsky.app/profile/simonwillison.net"&gt;Bluesky&lt;/a&gt;, &lt;a href="https://twitter.com/simonw"&gt;Twitter&lt;/a&gt; or &lt;a href="https://simonwillison.net/about/#subscribe"&gt;subscribe to my newsletter&lt;/a&gt;&lt;/div&gt;
+&lt;p class="edit-page-link" data-admin-url="/admin/blog/entry/9667/" style="display: none;"&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
       <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
