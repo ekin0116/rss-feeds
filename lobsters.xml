@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Tue, 22 Dec 2026 01:42:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:54:57 +0000</lastBuildDate>
     <item>
       <title>I want to write good documentation, how do I become a better technical writer?</title>
       <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
@@ -20,18 +20,18 @@
       <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
     </item>
     <item>
-      <title>How well does your favorite database simplify a WHERE filter?</title>
-      <link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
-      <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
-      <description>theconsensus.dev</description>
-      <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
-    </item>
-    <item>
       <title>Lockfree Programming: A Mental Model (2023)</title>
       <link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
       <guid>https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
       <description>xorvoid.com</description>
       <pubDate>Mon, 21 Dec 2026 15:50:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
+      <description>alastair.is</description>
+      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
     </item>
     <item>
       <title>Guix deployed on Top-500 supercomputer Adastra</title>
@@ -46,6 +46,20 @@
       <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
       <description>selfawaresoup.com</description>
       <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>How well does your favorite database simplify a WHERE filter?</title>
+      <link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
+      <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
+      <description>theconsensus.dev</description>
+      <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>More Permissive Assignment Expression Grammar</title>
+      <link>https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21</link>
+      <guid>https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21</guid>
+      <description>ziglang.org</description>
+      <pubDate>Mon, 21 Dec 2026 20:30:02 +0000</pubDate>
     </item>
     <item>
       <title>OpenWrt 25.12.7 - Service Release</title>
@@ -69,13 +83,6 @@
       <pubDate>Sun, 20 Dec 2026 19:56:05 +0000</pubDate>
     </item>
     <item>
-      <title>What are you doing this week?</title>
-      <link>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</link>
-      <guid>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</guid>
-      <description>What are you doing this week?</description>
-      <pubDate>Mon, 21 Dec 2026 04:33:52 +0000</pubDate>
-    </item>
-    <item>
       <title>The NetBSD Underneath Xen, NVMM and ZFS</title>
       <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
       <guid>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
@@ -83,18 +90,18 @@
       <pubDate>Mon, 21 Dec 2026 10:32:04 +0000</pubDate>
     </item>
     <item>
+      <title>What are you doing this week?</title>
+      <link>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</link>
+      <guid>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</guid>
+      <description>What are you doing this week?</description>
+      <pubDate>Mon, 21 Dec 2026 04:33:52 +0000</pubDate>
+    </item>
+    <item>
       <title>Migrating from HCP Terraform to OpenTofu: What We Learned</title>
       <link>https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/</link>
       <guid>https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/</guid>
       <description>blog.dnsimple.com</description>
       <pubDate>Mon, 21 Dec 2026 03:56:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
-      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
-      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
-      <description>alastair.is</description>
-      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
     </item>
     <item>
       <title>Pattern Matching for C++29</title>
@@ -111,11 +118,32 @@
       <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
     </item>
     <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <guid>https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+      <description>anthropic.com</description>
+      <pubDate>Mon, 21 Dec 2026 21:54:11 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHub Apps now trust Actions workflows as credentials</title>
       <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
       <guid>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
       <description>blog.github.com</description>
       <pubDate>Mon, 21 Dec 2026 06:23:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>C Appreciation: curl</title>
+      <link>https://aartaka.me/curl.html</link>
+      <guid>https://aartaka.me/curl.html</guid>
+      <description>aartaka.me</description>
+      <pubDate>Mon, 21 Dec 2026 20:51:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Highlights from Git 2.98</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+      <description>blog.github.com</description>
+      <pubDate>Mon, 21 Dec 2026 15:44:53 +0000</pubDate>
     </item>
     <item>
       <title>How I made a custom game engine and released my first indie game</title>
@@ -125,11 +153,11 @@
       <pubDate>Sun, 20 Dec 2026 17:53:22 +0000</pubDate>
     </item>
     <item>
-      <title>Highlights from Git 2.98</title>
-      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-      <guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
-      <description>blog.github.com</description>
-      <pubDate>Mon, 21 Dec 2026 15:44:53 +0000</pubDate>
+      <title>Curl 2026 unwrapped with graphs</title>
+      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
+      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
+      <description>daniel.haxx.se</description>
+      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
     </item>
     <item>
       <title>The idea was so cool, I just had to try it</title>
@@ -144,6 +172,13 @@
       <guid>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
       <description>blog.yossarian.net</description>
       <pubDate>Sun, 20 Dec 2026 11:59:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dasher Project: Demonstrations</title>
+      <link>https://www.inference.org.uk/dasher/Demonstrations.html</link>
+      <guid>https://www.inference.org.uk/dasher/Demonstrations.html</guid>
+      <description>inference.org.uk</description>
+      <pubDate>Mon, 21 Dec 2026 20:32:20 +0000</pubDate>
     </item>
     <item>
       <title>The Invisible Prison</title>
@@ -179,41 +214,6 @@
       <guid>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</guid>
       <description>railsatscale.com</description>
       <pubDate>Sat, 19 Dec 2026 23:42:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
-      <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
-      <guid>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
-      <description>phoronix.com</description>
-      <pubDate>Sun, 20 Dec 2026 11:10:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pwning the Wii: Contentbomb</title>
-      <link>https://layle.me/posts/contentbomb/</link>
-      <guid>https://layle.me/posts/contentbomb/</guid>
-      <description>layle.me</description>
-      <pubDate>Sun, 20 Dec 2026 02:49:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is this a pigeon? (×300)</title>
-      <link>https://johnlian.net/posts/wingdex/</link>
-      <guid>https://johnlian.net/posts/wingdex/</guid>
-      <description>johnlian.net</description>
-      <pubDate>Sat, 19 Dec 2026 20:30:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Are we over Electron yet?</title>
-      <link>https://areweoverelectronyet.com</link>
-      <guid>https://areweoverelectronyet.com</guid>
-      <description>areweoverelectronyet.com</description>
-      <pubDate>Sat, 19 Dec 2026 11:56:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adobe Must Die</title>
-      <link>https://www.youtube.com/watch?v=5Xhs11FMI0w</link>
-      <guid>https://www.youtube.com/watch?v=5Xhs11FMI0w</guid>
-      <description>youtube.com</description>
-      <pubDate>Sat, 19 Dec 2026 22:13:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
