@@ -10,7 +10,7 @@
     .card { background: #1e293b; border-radius: 10px; padding: 16px; margin-bottom: 16px; border: 1px solid #334155; }
     label { display: block; font-size: 13px; color: #94a3b8; margin-top: 10px; }
     input { width: 100%; box-sizing: border-box; padding: 10px; margin-top: 4px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 14px; }
-    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
     button { background: #3b82f6; color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
     button:hover { background: #2563eb; }
     button.secondary { background: #475569; }
@@ -21,6 +21,10 @@
     #status { margin-top: 10px; font-size: 14px; color: #38bdf8; }
     .checkbox-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
     .checkbox-row input { width: auto; margin: 0; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 4px; }
+    .badge.ok { background: #064e3b; color: #6ee7b7; border: 1px solid #059669; }
+    .badge.err { background: #7f1d1d; color: #fca5a5; border: 1px solid #dc2626; }
+    .badge.pending { background: #334155; color: #cbd5e1; }
   </style>
 </head>
 <body>
@@ -61,7 +65,11 @@
   </div>
 
   <div class="card">
-    <h2>3. Active Feeds</h2>
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2 style="margin:0;">3. Active Feeds</h2>
+      <button class="secondary" onclick="loadFeeds()">Refresh Status</button>
+    </div>
+    <div id="last-run" class="small" style="margin: 6px 0 10px 0;"></div>
     <div id="feed-list" class="small">Enter your GitHub token above to view and manage feeds.</div>
   </div>
 
@@ -72,6 +80,7 @@
     const API_HOST = ["api", "github", "com"].join(".");
     const RAW_HOST = ["raw", "githubusercontent", "com"].join(".");
     let currentFeeds = [];
+    let statusMap = {};
     let currentSha = "";
 
     window.onload = () => {
@@ -100,19 +109,32 @@
     async function loadFeeds() {
       const token = localStorage.getItem("gh_rss_token");
       if (!token) return setStatus("Please enter a token first.");
-      setStatus("Loading feeds.json...");
+      setStatus("Loading feeds and health status...");
       try {
         const res = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/contents/${PATH}?t=${Date.now()}`, {
           headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
         });
         if (!res.ok) {
           const err = await res.json().catch(() => ({}));
-          return setStatus(`Error ${res.status}: ${err.message || "Check token permissions or make sure feeds.json exists."}`);
+          return setStatus(`Error ${res.status}: ${err.message || "Check token permissions."}`);
         }
         const data = await res.json();
         currentSha = data.sha;
         const cleanBase64 = data.content.replace(/\n/g, "");
         currentFeeds = JSON.parse(decodeURIComponent(escape(atob(cleanBase64))));
+
+        // Fetch status.json if available
+        statusMap = {};
+        document.getElementById("last-run").textContent = "";
+        const stRes = await fetch(`https://${RAW_HOST}/${OWNER}/${REPO}/main/status.json?t=${Date.now()}`);
+        if (stRes.ok) {
+          const stData = await stRes.json();
+          statusMap = stData.feeds || {};
+          if (stData.last_run) {
+            document.getElementById("last-run").textContent = "Last scraper run: " + stData.last_run;
+          }
+        }
+
         renderFeeds();
         setStatus("Loaded " + currentFeeds.length + " feeds.");
       } catch (e) {
@@ -125,13 +147,22 @@
       list.innerHTML = "";
       currentFeeds.forEach((f, idx) => {
         const rawUrl = `https://${RAW_HOST}/${OWNER}/${REPO}/main/${f.output}`;
+        const st = statusMap[f.output];
+        let badgeHtml = `<span class="badge pending">Pending run...</span>`;
+        if (st) {
+          badgeHtml = st.ok
+            ? `<span class="badge ok">${st.message}</span>`
+            : `<span class="badge err">${st.message}</span>`;
+        }
+
         const div = document.createElement("div");
         div.className = "feed-item";
         div.innerHTML = `
           <div>
             <strong>${f.name}</strong><br/>
             <span class="small">${f.url}</span><br/>
-            <span class="small">${rawUrl}</span>
+            <span class="small">${rawUrl}</span><br/>
+            ${badgeHtml}
           </div>
           <div class="row" style="margin:0;">
             <button class="secondary" onclick="copyUrl('${rawUrl}')">Copy RSS</button>
@@ -159,22 +190,22 @@
         });
         if (!res.ok) {
           const err = await res.json().catch(() => ({}));
-          return setStatus(`Save failed (${res.status}): ${err.message || "Check Contents Read/Write permission."}`);
+          return setStatus(`Save failed (${res.status}): ${err.message || "Check Contents permission."}`);
         }
         const updated = await res.json();
         currentSha = updated.content.sha;
         renderFeeds();
-        setStatus("Saved! Triggering scraper workflow...");
+        setStatus("Saved! Running scraper (auto-checking status in 35s)...");
 
-        const wfRes = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
+        await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
           method: "POST",
           headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
           body: JSON.stringify({ ref: "main" })
         });
-        if (!wfRes.ok) {
-          return setStatus("Saved feeds.json, but workflow trigger failed (check Actions Read/Write permission).");
-        }
-        setStatus("Done! Scraper triggered—new XML will be ready in ~30 seconds.");
+
+        setTimeout(() => {
+          loadFeeds();
+        }, 35000);
       } catch (e) {
         setStatus("Error: " + e.message);
       }
@@ -203,9 +234,3 @@
 
     function deleteFeed(idx) {
       const removed = currentFeeds[idx].name;
-      currentFeeds.splice(idx, 1);
-      commitFeeds("Remove feed: " + removed);
-    }
-  </script>
-</body>
-</html>
