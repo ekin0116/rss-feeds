@@ -197,13 +197,35 @@ def build_rss(feed, articles):
 
 
 if __name__ == "__main__":
+    status_report = {
+        "last_run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "feeds": {}
+    }
+
     for feed in FEEDS:
+        out = feed["output"]
         try:
             items = fetch_articles(feed)
             if items:
                 build_rss(feed, items)
-                print(f"[OK] Saved {len(items)} items to {feed['output']}")
+                print(f"[OK] Saved {len(items)} items to {out}")
+                status_report["feeds"][out] = {
+                    "ok": True,
+                    "message": f"OK ({len(items)} items)"
+                }
             else:
                 print(f"[WARN] No articles matched for {feed['name']}")
+                status_report["feeds"][out] = {
+                    "ok": False,
+                    "message": "WARN: 0 articles matched (check CSS selectors)"
+                }
         except Exception as e:
-            print(f"[ERROR] Failed {feed['name']}: {e}")
+            err_msg = str(e).splitlines()[0][:120]
+            print(f"[ERROR] Failed {feed['name']}: {err_msg}")
+            status_report["feeds"][out] = {
+                "ok": False,
+                "message": f"ERROR: {err_msg}"
+            }
+
+    with open("status.json", "w", encoding="utf-8") as sf:
+        json.dump(status_report, sf, indent=2)
