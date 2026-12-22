@@ -4,48 +4,104 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Tue, 22 Dec 2026 13:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:38:39 +0000</lastBuildDate>
     <item>
-      <title>Claude won't finish an XSS audit on my own website without “Defense Access”</title>
-      <link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
-      <guid>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</guid>
-      <description>( comentr.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>Starship Caught</title>
+      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
+      <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
+      <description>( space.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Any way we could have an additional, non-AI frontpage?</title>
-      <link>https://news.ycombinator.com/item?id=51004044</link>
-      <guid>https://news.ycombinator.com/item?id=51004044</guid>
-      <description>Ask HN: Any way we could have an additional, non-AI frontpage?</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>OpenRouter Introduces "Verified ZDR"</title>
+      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
+      <guid>https://openrouter.ai/blog/announcements/verified-zdr/</guid>
+      <description>( openrouter.ai )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Opus 5.6 can't write a tokenizer</title>
-      <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
-      <guid>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</guid>
-      <description>( claude.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
+      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
+      <link>https://mistral.ai/news/mistral-discovery/</link>
+      <guid>https://mistral.ai/news/mistral-discovery/</guid>
+      <description>( mistral.ai )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Bosch launches official heat pump APIs for local and remote access</title>
-      <link>https://developer.bosch-homecomfortgroup.com/</link>
-      <guid>https://developer.bosch-homecomfortgroup.com/</guid>
-      <description>( bosch-homecomfortgroup.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>Tell HN: Upvote interesting stories on /newest</title>
+      <link>https://news.ycombinator.com/item?id=51008888</link>
+      <guid>https://news.ycombinator.com/item?id=51008888</guid>
+      <description>Tell HN: Upvote interesting stories on /newest</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
-      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-      <guid>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
-      <description>( mutable.cc )</description>
-      <pubDate>Tue, 22 Dec 2026 04:53:27 +0000</pubDate>
+      <title>New York governor vetoes threat to the open web</title>
+      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
+      <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
+      <description>( eff.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Kimi K3.2 Flash</title>
-      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
-      <guid>https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
-      <description>( kimi.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 04:53:27 +0000</pubDate>
+      <title>Blood – Programming Language</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <guid>https://github.com/anomalyco/blood</guid>
+      <description>( github.com/anomalyco )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google got Gemini back to the frontier</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+      <description>( blog.google )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>I do not consent to be governed by AI corporations</title>
+      <link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</link>
+      <guid>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</guid>
+      <description>( humanparadox.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI is worse for the climate than previously known</title>
+      <link>https://skepticalscience.com/ai-worse-for-climate.html</link>
+      <guid>https://skepticalscience.com/ai-worse-for-climate.html</guid>
+      <description>( skepticalscience.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linux on Apple Silicon M1-M6</title>
+      <link>https://aurorasilicon.org/</link>
+      <guid>https://aurorasilicon.org/</guid>
+      <description>( aurorasilicon.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>The NSF wants to fast-track PhDs</title>
+      <link>https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</link>
+      <guid>https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</guid>
+      <description>( acs.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic's Crypto-Notes</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid>https://github.com/anthropics/crypto-notes</guid>
+      <description>( github.com/anthropics )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making AI represent knowledge more accurately using less space</title>
+      <link>https://arxiv.org/abs/2612.32595</link>
+      <guid>https://arxiv.org/abs/2612.32595</guid>
+      <description>( arxiv.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>My challenge to everyone making TLA+ model checkers</title>
+      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
+      <guid>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
+      <description>( buttondown.com/hillelwayne )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
       <title>Ask HN: Where did you move to from Claude Code</title>
@@ -55,165 +111,109 @@
       <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
     </item>
     <item>
-      <title>I'm canceling my Anthropic Max subscription</title>
-      <link>https://news.ycombinator.com/item?id=51002983</link>
-      <guid>https://news.ycombinator.com/item?id=51002983</guid>
-      <description>I'm canceling my Anthropic Max subscription</description>
+      <title>Endometriosis: A cancer-like phenomenon</title>
+      <link>https://www.intechopen.com/chapters/1241764</link>
+      <guid>https://www.intechopen.com/chapters/1241764</guid>
+      <description>( intechopen.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Best book you read in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51008021</link>
+      <guid>https://news.ycombinator.com/item?id=51008021</guid>
+      <description>Ask HN: Best book you read in 2026?</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>BookedOS: Community Driven Android E-Ink Experience</title>
+      <link>https://bookedos.dev/</link>
+      <guid>https://bookedos.dev/</guid>
+      <description>( bookedos.dev )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bike Around NYC</title>
+      <link>https://bikenyc.netlify.app/</link>
+      <guid>https://bikenyc.netlify.app/</guid>
+      <description>( bikenyc.netlify.app )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Crypto-Notes</title>
+      <link>https://github.com/anthropics/crypto-notes/tree/main</link>
+      <guid>https://github.com/anthropics/crypto-notes/tree/main</guid>
+      <description>( github.com/anthropics )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Melbourne, One Tram Stop at a Time</title>
+      <link>https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/</link>
+      <guid>https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/</guid>
+      <description>( teddyaryono.dev )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bosch launches official heat pump APIs for local and remote access</title>
+      <link>https://developer.bosch-homecomfortgroup.com/</link>
+      <guid>https://developer.bosch-homecomfortgroup.com/</guid>
+      <description>( bosch-homecomfortgroup.com )</description>
       <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
     </item>
     <item>
-      <title>Opus 5.6 and Sonnet 5.6</title>
-      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-      <guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
-      <description>( anthropic.com )</description>
-      <pubDate>Mon, 21 Dec 2026 20:36:23 +0000</pubDate>
+      <title>Can an indoor antenna hear shooting stars?</title>
+      <link>https://eirvane.com/meteores/en/</link>
+      <guid>https://eirvane.com/meteores/en/</guid>
+      <description>( eirvane.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid>https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
-      <description>( simonwillison.net )</description>
-      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
+      <title>Anthropic is speedrunning the "trust" problem</title>
+      <link>https://news.ycombinator.com/item?id=51010557</link>
+      <guid>https://news.ycombinator.com/item?id=51010557</guid>
+      <description>Anthropic is speedrunning the "trust" problem</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>A Language Model Built by Hand</title>
-      <link>https://www.vals.ai/research/hand-built-language-model</link>
-      <guid>https://www.vals.ai/research/hand-built-language-model</guid>
-      <description>( vals.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>You probably want to train your own decision model</title>
+      <link>https://www.gradiated.com/library/train-your-own-decision-model/</link>
+      <guid>https://www.gradiated.com/library/train-your-own-decision-model/</guid>
+      <description>( gradiated.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Simulated Violin</title>
-      <link>https://www.virtu.is/p/simulated-violin</link>
-      <guid>https://www.virtu.is/p/simulated-violin</guid>
-      <description>( virtu.is )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>Post-Millennium Problems</title>
+      <link>https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</link>
+      <guid>https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</guid>
+      <description>( johncarlosbaez.wordpress.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Upload your agent logs to accelerate open-source LLM research</title>
-      <link>https://commontraces.org/</link>
-      <guid>https://commontraces.org/</guid>
-      <description>( commontraces.org )</description>
-      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
+      <title>BOOX Picco</title>
+      <link>https://shop.boox.com/products/picco</link>
+      <guid>https://shop.boox.com/products/picco</guid>
+      <description>( boox.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>A simple shot shows promise to reverse osteoarthritis within weeks</title>
-      <link>https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks</link>
-      <guid>https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks</guid>
-      <description>( colorado.edu )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
+      <title>Ruby 4.1 is the most memory efficient version of Ruby</title>
+      <link>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</link>
+      <guid>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</guid>
+      <description>( railsatscale.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
-      <link>https://news.ycombinator.com/item?id=51000903</link>
-      <guid>https://news.ycombinator.com/item?id=51000903</guid>
-      <description>Anthropic and Opus 5.6 safeguards block researching your own family tree</description>
-      <pubDate>Tue, 22 Dec 2026 04:53:27 +0000</pubDate>
+      <title>Chicago's last manual public elevators retire</title>
+      <link>https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/</link>
+      <guid>https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/</guid>
+      <description>( wgntv.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
-      <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
-      <guid>https://sparcero.com/apis/eu-uk-exchanges/</guid>
-      <description>( sparcero.com )</description>
-      <pubDate>Tue, 22 Dec 2026 04:53:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>I'm in Love with the Logo</title>
-      <link>https://hitogata.neocities.org/Logo</link>
-      <guid>https://hitogata.neocities.org/Logo</guid>
-      <description>( hitogata.neocities.org )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pi Roam</title>
-      <link>https://pi.dev/roam</link>
-      <guid>https://pi.dev/roam</guid>
-      <description>( pi.dev )</description>
-      <pubDate>Mon, 21 Dec 2026 20:36:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Does Software Architecture Still Matter When AI Writes All the Code</title>
-      <link>https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code</link>
-      <guid>https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code</guid>
-      <description>( mindmeld360.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Sword Polisher Who Chooses Not to Finish</title>
-      <link>https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish</link>
-      <guid>https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish</guid>
-      <description>( bespoke-discovery.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly</title>
-      <link>http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
-      <guid>http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</guid>
-      <description>( oldvcr.blogspot.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Little Gift: Inboxctl</title>
-      <link>https://xlii.space/eng/little-gift-inboxctl/</link>
-      <guid>https://xlii.space/eng/little-gift-inboxctl/</guid>
-      <description>( xlii.space )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Astra Refuses to Write Code</title>
-      <link>https://news.ycombinator.com/item?id=51004152</link>
-      <guid>https://news.ycombinator.com/item?id=51004152</guid>
-      <description>Astra Refuses to Write Code</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Antigravity on Android and iOS</title>
-      <link>https://antigravity.google/blog/antigravity-mobile/</link>
-      <guid>https://antigravity.google/blog/antigravity-mobile/</guid>
-      <description>( antigravity.google )</description>
-      <pubDate>Mon, 21 Dec 2026 20:36:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>A map of almost 40k places in the US that have been renamed</title>
-      <link>https://www.beautifulpublicdata.com/places-renamed/</link>
-      <guid>https://www.beautifulpublicdata.com/places-renamed/</guid>
-      <description>( beautifulpublicdata.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
-      <link>https://mesmer.tools/free-tools/tts-generator</link>
-      <guid>https://mesmer.tools/free-tools/tts-generator</guid>
-      <description>( mesmer.tools )</description>
-      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>ASML Statement on Match Act</title>
-      <link>https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</link>
-      <guid>https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</guid>
-      <description>( asml.com )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zotero 11</title>
-      <link>https://www.zotero.org/blog/zotero-11/</link>
-      <guid>https://www.zotero.org/blog/zotero-11/</guid>
-      <description>( zotero.org )</description>
-      <pubDate>Tue, 22 Dec 2026 13:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Apple Container</title>
-      <link>https://github.com/apple/container</link>
-      <guid>https://github.com/apple/container</guid>
-      <description>( github.com/apple )</description>
-      <pubDate>Tue, 22 Dec 2026 01:40:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
-      <link>https://github.com/day50-dev/unrefuse</link>
-      <guid>https://github.com/day50-dev/unrefuse</guid>
-      <description>( github.com/day50-dev )</description>
-      <pubDate>Tue, 22 Dec 2026 04:53:27 +0000</pubDate>
+      <title>Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <guid>https://claude.com/changelog/claude-opus-5-6-data-retention</guid>
+      <description>( claude.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
