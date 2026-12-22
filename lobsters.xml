@@ -4,7 +4,35 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Tue, 22 Dec 2026 04:54:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:14:32 +0000</lastBuildDate>
+    <item>
+      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
+      <description>alastair.is</description>
+      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Death of Flash</title>
+      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
+      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
+      <description>selfawaresoup.com</description>
+      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI in programming languages theory: a position paper</title>
+      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
+      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
+      <description>irif.fr</description>
+      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Joy of Missing Out</title>
+      <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
+      <guid>https://luminousmen.com/post/the-joy-of-missing-out/</guid>
+      <description>luminousmen.com</description>
+      <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
+    </item>
     <item>
       <title>I want to write good documentation, how do I become a better technical writer?</title>
       <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
@@ -13,11 +41,11 @@
       <pubDate>Mon, 21 Dec 2026 04:44:11 +0000</pubDate>
     </item>
     <item>
-      <title>Working on Servo and improving the web platform for everyone</title>
-      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
-      <description>blogs.igalia.com</description>
-      <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
+      <title>Curl 2026 unwrapped with graphs</title>
+      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
+      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
+      <description>daniel.haxx.se</description>
+      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
     </item>
     <item>
       <title>Lockfree Programming: A Mental Model (2023)</title>
@@ -27,25 +55,11 @@
       <pubDate>Mon, 21 Dec 2026 15:50:17 +0000</pubDate>
     </item>
     <item>
-      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
-      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
-      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
-      <description>alastair.is</description>
-      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guix deployed on Top-500 supercomputer Adastra</title>
-      <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
-      <guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
-      <description>hpc.guix.info</description>
-      <pubDate>Mon, 21 Dec 2026 04:47:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Death of Flash</title>
-      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
-      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
-      <description>selfawaresoup.com</description>
-      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
+      <title>Working on Servo and improving the web platform for everyone</title>
+      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
+      <description>blogs.igalia.com</description>
+      <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
     </item>
     <item>
       <title>How well does your favorite database simplify a WHERE filter?</title>
@@ -62,11 +76,46 @@
       <pubDate>Mon, 21 Dec 2026 20:30:02 +0000</pubDate>
     </item>
     <item>
+      <title>Guix deployed on Top-500 supercomputer Adastra</title>
+      <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
+      <guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
+      <description>hpc.guix.info</description>
+      <pubDate>Mon, 21 Dec 2026 04:47:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>rammux: Why We Wrote Our Own TCP Multiplexer</title>
+      <link>https://metalbear.com/blog/rammux/</link>
+      <guid>https://metalbear.com/blog/rammux/</guid>
+      <description>metalbear.com</description>
+      <pubDate>Mon, 21 Dec 2026 22:54:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Small Website Discoverability Crisis</title>
+      <link>https://www.marginalia.nu/log/19-website-discoverability-crisis</link>
+      <guid>https://www.marginalia.nu/log/19-website-discoverability-crisis</guid>
+      <description>marginalia.nu</description>
+      <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>C Appreciation: curl</title>
+      <link>https://aartaka.me/curl.html</link>
+      <guid>https://aartaka.me/curl.html</guid>
+      <description>aartaka.me</description>
+      <pubDate>Mon, 21 Dec 2026 20:51:18 +0000</pubDate>
+    </item>
+    <item>
       <title>OpenWrt 25.12.7 - Service Release</title>
       <link>https://openwrt.org/releases/25.12/notes-25.12.7</link>
       <guid>https://openwrt.org/releases/25.12/notes-25.12.7</guid>
       <description>openwrt.org</description>
       <pubDate>Mon, 21 Dec 2026 12:36:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investigating Pangram's false positives and building my own AI detector</title>
+      <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
+      <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
+      <description>xda-developers.com</description>
+      <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
     </item>
     <item>
       <title>We have protobuf at home</title>
@@ -76,6 +125,13 @@
       <pubDate>Sun, 20 Dec 2026 15:15:44 +0000</pubDate>
     </item>
     <item>
+      <title>The NetBSD Underneath Xen, NVMM and ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <description>it-notes.dragas.net</description>
+      <pubDate>Mon, 21 Dec 2026 10:32:04 +0000</pubDate>
+    </item>
+    <item>
       <title>yubikey-agent, Now with Post-Quantum SSH Keys</title>
       <link>https://words.filippo.io/yubikey-agent-pqc/</link>
       <guid>https://words.filippo.io/yubikey-agent-pqc/</guid>
@@ -83,11 +139,11 @@
       <pubDate>Sun, 20 Dec 2026 19:56:05 +0000</pubDate>
     </item>
     <item>
-      <title>The NetBSD Underneath Xen, NVMM and ZFS</title>
-      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
-      <guid>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
-      <description>it-notes.dragas.net</description>
-      <pubDate>Mon, 21 Dec 2026 10:32:04 +0000</pubDate>
+      <title>Temporal v1.0: temporal_rs is now temporal</title>
+      <link>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</link>
+      <guid>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</guid>
+      <description>boajs.dev</description>
+      <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
     </item>
     <item>
       <title>What are you doing this week?</title>
@@ -111,11 +167,18 @@
       <pubDate>Sun, 20 Dec 2026 23:25:36 +0000</pubDate>
     </item>
     <item>
-      <title>Temporal v1.0: temporal_rs is now temporal</title>
-      <link>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</link>
-      <guid>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</guid>
-      <description>boajs.dev</description>
-      <pubDate>Mon, 21 Dec 2026 06:20:06 +0000</pubDate>
+      <title>Literate Programming in the Large (2013)</title>
+      <link>https://youtu.be/Av0PQDVTP4A</link>
+      <guid>https://youtu.be/Av0PQDVTP4A</guid>
+      <description>youtu.be</description>
+      <pubDate>Tue, 22 Dec 2026 06:45:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Highlights from Git 2.98</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+      <description>blog.github.com</description>
+      <pubDate>Mon, 21 Dec 2026 15:44:53 +0000</pubDate>
     </item>
     <item>
       <title>Piloting a speed limit on AI self-improvement</title>
@@ -132,32 +195,11 @@
       <pubDate>Mon, 21 Dec 2026 06:23:37 +0000</pubDate>
     </item>
     <item>
-      <title>C Appreciation: curl</title>
-      <link>https://aartaka.me/curl.html</link>
-      <guid>https://aartaka.me/curl.html</guid>
-      <description>aartaka.me</description>
-      <pubDate>Mon, 21 Dec 2026 20:51:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Highlights from Git 2.98</title>
-      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-      <guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
-      <description>blog.github.com</description>
-      <pubDate>Mon, 21 Dec 2026 15:44:53 +0000</pubDate>
-    </item>
-    <item>
       <title>How I made a custom game engine and released my first indie game</title>
       <link>https://www.youtube.com/watch?v=vgLJN18-FWI</link>
       <guid>https://www.youtube.com/watch?v=vgLJN18-FWI</guid>
       <description>youtube.com</description>
       <pubDate>Sun, 20 Dec 2026 17:53:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Curl 2026 unwrapped with graphs</title>
-      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
-      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
-      <description>daniel.haxx.se</description>
-      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
     </item>
     <item>
       <title>The idea was so cool, I just had to try it</title>
@@ -172,48 +214,6 @@
       <guid>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
       <description>blog.yossarian.net</description>
       <pubDate>Sun, 20 Dec 2026 11:59:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dasher Project: Demonstrations</title>
-      <link>https://www.inference.org.uk/dasher/Demonstrations.html</link>
-      <guid>https://www.inference.org.uk/dasher/Demonstrations.html</guid>
-      <description>inference.org.uk</description>
-      <pubDate>Mon, 21 Dec 2026 20:32:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Invisible Prison</title>
-      <link>https://www.youtube.com/watch?v=8v0lqe8j58Y</link>
-      <guid>https://www.youtube.com/watch?v=8v0lqe8j58Y</guid>
-      <description>youtube.com</description>
-      <pubDate>Sun, 20 Dec 2026 22:19:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <guid>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</guid>
-      <description>patreon.com</description>
-      <pubDate>Sun, 20 Dec 2026 09:41:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>We're probably looking at the end of running "stable versions"</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
-      <description>utcc.utoronto.ca</description>
-      <pubDate>Sun, 20 Dec 2026 20:13:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Freedom of Association counts for your forge</title>
-      <link>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</link>
-      <guid>https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge</guid>
-      <description>dotart.blog</description>
-      <pubDate>Mon, 21 Dec 2026 10:34:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ruby 4.1 Is the Most Memory Efficient Version of Ruby</title>
-      <link>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</link>
-      <guid>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</guid>
-      <description>railsatscale.com</description>
-      <pubDate>Sat, 19 Dec 2026 23:42:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
