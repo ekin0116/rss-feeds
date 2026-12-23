@@ -72,6 +72,16 @@ def smart_get(url, extra_headers=None):
 def needs_auto(value):
     return not value or str(value).strip().lower() == "auto"
 
+def load_saved_selectors():
+    if not os.path.exists("selectors.json"):
+        return []
+    try:
+        with open("selectors.json", "r", encoding="utf-8") as f:
+            rules = json.load(f)
+        return sorted(rules, key=lambda r: r.get("hits", 1), reverse=True)
+    except Exception:
+        return []
+
 def detect_site_name(soup, fallback_url):
     meta = soup.select_one('meta[property="og:site_name"], meta[property="og:title"]')
     raw = (meta.get("content") or "").strip() if meta else ""
@@ -90,7 +100,7 @@ def detect_selectors(soup, base_url):
     best_rule = None
     best_score = 0
 
-    for rule in AUTO_CANDIDATES:
+    for rule in load_saved_selectors() + AUTO_CANDIDATES:
         containers = soup.select(rule["container_selector"])
         seen = set()
         for box in containers:
