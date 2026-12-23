@@ -27,6 +27,6 @@
     "container_selector": "a:has(h1), a:has(h2), a:has(h3)",
     "link_selector": "a",
     "summary_selector": "time, p, span",
-    "hits": 1
+    "hits": 2
   }
 ]
