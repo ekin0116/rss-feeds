@@ -60,16 +60,5 @@
     "full_text": true,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
-  },
-  {
-    "name": "雷峰网_读懂智能&未来",
-    "url": "https://www.leiphone.com/",
-    "output": "leiphone.xml",
-    "container_selector": "auto",
-    "link_selector": "auto",
-    "summary_selector": "auto",
-    "full_text": true,
-    "content_selector": "article, .entry-content, .post-content, main",
-    "max_items": 30
   }
 ]
