@@ -49,5 +49,16 @@
     "full_text": true,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
+  },
+  {
+    "name": "Mitchell Hashimoto",
+    "url": "https://mitchellh.com/writing",
+    "output": "mitchell-hashimoto.xml",
+    "container_selector": "a:has(h1), a:has(h2), a:has(h3)",
+    "link_selector": "a",
+    "summary_selector": "time, p, span",
+    "full_text": true,
+    "content_selector": "article, .entry-content, .post-content, main",
+    "max_items": 30
   }
 ]
