@@ -22,5 +22,11 @@
     "link_selector": "a",
     "summary_selector": "time, p, span",
     "hits": 1
+  },
+  {
+    "container_selector": "body",
+    "link_selector": "a[href*='/writing/']",
+    "summary_selector": "time, p",
+    "hits": 1
   }
 ]
