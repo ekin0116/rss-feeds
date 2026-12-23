@@ -18,7 +18,11 @@
     .feed-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #334155; }
     .feed-item:last-child { border-bottom: none; }
     .small { font-size: 12px; color: #94a3b8; word-break: break-all; }
-    #status { margin-top: 10px; font-size: 14px; color: #38bdf8; }
+    #status, #check-status { margin-top: 10px; font-size: 13px; color: #38bdf8; }
+    .preview-box { margin-top: 12px; padding: 12px; border-radius: 8px; background: #0f172a; border: 1px solid #334155; display: none; }
+    .preview-box ul { margin: 8px 0 0 18px; padding: 0; font-size: 13px; }
+    .preview-box li { margin-bottom: 4px; }
+    .preview-box a { color: #93c5fd; text-decoration: none; }
     .checkbox-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
     .checkbox-row input { width: auto; margin: 0; }
     .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-top: 4px; }
@@ -35,8 +39,8 @@
     <label>Fine-Grained PAT (Actions & Contents: Read and Write)</label>
     <input type="password" id="token" placeholder="github_pat_..." />
     <div class="row">
-      <button onclick="saveToken()">Save Token & Load Feeds</button>
-      <button class="secondary" onclick="clearToken()">Clear Token</button>
+      <button type="button" onclick="saveToken()">Save Token & Load Feeds</button>
+      <button type="button" class="secondary" onclick="clearToken()">Clear Token</button>
     </div>
     <div id="status"></div>
   </div>
@@ -45,32 +49,40 @@
     <h2>2. Add New Website Feed</h2>
     <label>Website URL (required)</label>
     <input id="url" placeholder="https://example.com" />
-    <label>Feed Name (optional - auto-detected if blank)</label>
+    <div class="row">
+      <button type="button" class="secondary" onclick="checkSite()">Check Site</button>
+    </div>
+    <div id="check-status"></div>
+    <div id="preview-box" class="preview-box"></div>
+
+    <label>Feed Name (optional - auto-filled on Check Site)</label>
     <input id="name" placeholder="Leave blank to auto-detect" />
-    <label>Output XML Filename (optional - auto-named if blank)</label>
+    <label>Output XML Filename (optional - auto-named from Feed Name)</label>
     <input id="output" placeholder="Leave blank for default .xml" />
+
     <details style="margin-top: 12px;">
       <summary style="cursor: pointer; font-size: 13px; color: #94a3b8;">Advanced selectors (auto by default)</summary>
-      <label>Container Selector (CSS - leave "auto" to detect)</label>
+      <label>Container Selector (CSS)</label>
       <input id="container" value="auto" />
-      <label>Link Selector (CSS - leave "auto" to detect)</label>
+      <label>Link Selector (CSS)</label>
       <input id="link" value="auto" />
-      <label>Summary Selector (CSS - leave "auto" to detect)</label>
+      <label>Summary Selector (CSS)</label>
       <input id="summary" value="auto" />
     </details>
+
     <div class="checkbox-row">
       <input type="checkbox" id="fulltext" checked />
       <label for="fulltext" style="margin:0; color:#f8fafc;">Extract Full Article Text</label>
     </div>
     <div class="row">
-      <button onclick="addFeed()">Add Feed & Rebuild XML</button>
+      <button type="button" onclick="addFeed()">Add Feed & Rebuild XML</button>
     </div>
   </div>
 
   <div class="card">
     <div style="display:flex; justify-content:space-between; align-items:center;">
       <h2 style="margin:0;">3. Active Feeds</h2>
-      <button class="secondary" onclick="loadFeeds()">Refresh Status</button>
+      <button type="button" class="secondary" onclick="loadFeeds()">Refresh Status</button>
     </div>
     <div id="last-run" class="small" style="margin: 6px 0 10px 0;"></div>
     <div id="feed-list" class="small">Enter your GitHub token above to view and manage feeds.</div>
@@ -80,9 +92,22 @@
     const OWNER = "ekin0116";
     const REPO = "rss-feeds";
     const PATH = "feeds.json";
+    const SELECTORS_PATH = "selectors.json";
     const API_HOST = ["api", "github", "com"].join(".");
     const RAW_HOST = ["raw", "githubusercontent", "com"].join(".");
+    const RELAY_ONE = ["api", "allorigins", "win"].join(".");
+    const RELAY_TWO = ["api", "codetabs", "com"].join(".");
+
+    const BUILTIN_RULES = [
+      { container_selector: "article", link_selector: "h2 a, h3 a, h1 a, .entry-title a, a", summary_selector: ".entry-summary, .excerpt, .summary, p" },
+      { container_selector: ".post, .type-post, .blog-post", link_selector: "h2 a, h3 a, .entry-title a, a", summary_selector: ".entry-summary, .excerpt, .summary, p" },
+      { container_selector: ".item, .card, .news-item, .post-item, .article-item", link_selector: "h2 a, h3 a, h4 a, a", summary_selector: "p, .summary, .excerpt, .desc" },
+      { container_selector: "main li, .content li", link_selector: "a", summary_selector: "p, span" }
+    ];
+
     let currentFeeds = [];
+    let savedSelectors = [];
+    let selectorsSha = "";
     let statusMap = {};
     let currentSha = "";
 
@@ -95,9 +120,215 @@
     };
 
     function setStatus(msg) { document.getElementById("status").textContent = msg; }
+    function setCheckStatus(msg) { document.getElementById("check-status").textContent = msg; }
+
+    function slugifyName(text) {
+      return (text || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 40) || "custom-feed";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function detectNameFromDoc(doc, fallbackUrl) {
+      const meta = doc.querySelector('meta[property="og:site_name"]');
+      let raw = meta ? (meta.getAttribute("content") || "").trim() : "";
+      if (!raw && doc.title) raw = doc.title.trim();
+      if (raw) {
+        const seps = [" | ", " — ", " – ", " - "];
+        for (const sep of seps) {
+          if (raw.includes(sep)) {
+            const parts = raw.split(sep).map((p) => p.trim()).filter(Boolean);
+            raw = parts.length > 1 ? parts[parts.length - 1] : parts[0];
+            break;
+          }
+        }
+        if (raw) return raw.slice(0, 60);
+      }
+      return new URL(fallbackUrl).hostname.replace(/^www\./i, "");
+    }
+
+    function evalRuleOnDoc(doc, baseUrl, rule) {
+      const matches = [];
+      const seen = new Set();
+      let boxes = [];
+      try {
+        boxes = Array.from(doc.querySelectorAll(rule.container_selector));
+      } catch (e) {
+        return matches;
+      }
+      for (const box of boxes) {
+        const a = box.querySelector(rule.link_selector);
+        if (!a) continue;
+        const href = (a.getAttribute("href") || "").trim();
+        const title = (a.textContent || "").replace(/\s+/g, " ").trim();
+        if (!href || href.startsWith("#") || title.length < 8) continue;
+        let full = "";
+        try {
+          full = new URL(href, baseUrl).href;
+        } catch (e) {
+          continue;
+        }
+        if (seen.has(full)) continue;
+        seen.add(full);
+        matches.push({ title: title, link: full });
+      }
+      return matches;
+    }
+
+    function applyPreviewToForm(info) {
+      if (info.name) {
+        document.getElementById("name").value = info.name;
+        document.getElementById("output").value = info.output || (slugifyName(info.name) + ".xml");
+      }
+      document.getElementById("container").value = info.container_selector;
+      document.getElementById("link").value = info.link_selector;
+      document.getElementById("summary").value = info.summary_selector;
+
+      const box = document.getElementById("preview-box");
+      const itemsHtml = (info.samples || []).slice(0, 3).map((s) =>
+        '<li><a href="' + escapeHtml(s.link) + '" target="_blank" rel="noopener">' + escapeHtml(s.title) + "</a></li>"
+      ).join("");
+      box.innerHTML =
+        '<div class="small">Matched <strong>' + info.count + "</strong> items via <strong>" +
+        escapeHtml(info.source) + "</strong> (<code>" + escapeHtml(info.container_selector) + "</code>). Sample titles:</div>" +
+        "<ul>" + itemsHtml + "</ul>";
+      box.style.display = "block";
+    }
+
+    async function fetchWithTimeout(fetchUrl, ms) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), ms);
+      try {
+        return await fetch(fetchUrl, { signal: ctrl.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function checkSite() {
+      let target = document.getElementById("url").value.trim();
+      if (!target) return setCheckStatus("Paste a Website URL first.");
+      if (!/^https?:\/\//i.test(target)) {
+        target = "https://" + target;
+        document.getElementById("url").value = target;
+      }
+      document.getElementById("preview-box").style.display = "none";
+
+      const relays = [
+        { label: "Relay 1", url: "https://" + RELAY_ONE + "/raw?url=" + encodeURIComponent(target) },
+        { label: "Relay 2", url: "https://" + RELAY_TWO + "/v1/proxy?quest=" + encodeURIComponent(target) }
+      ];
+
+      for (const relay of relays) {
+        setCheckStatus("Checking via " + relay.label + "...");
+        try {
+          const res = await fetchWithTimeout(relay.url, 5000);
+          if (!res.ok) continue;
+          const htmlText = await res.text();
+          if (!htmlText || htmlText.length < 200) continue;
+
+          const doc = new DOMParser().parseFromString(htmlText, "text/html");
+          let bestRule = null;
+          let bestMatches = [];
+          let bestSource = "built-in";
+
+          const pools = [
+            { label: "saved selectors.json", rules: savedSelectors },
+            { label: "built-in", rules: BUILTIN_RULES }
+          ];
+          for (const pool of pools) {
+            for (const rule of pool.rules) {
+              const found = evalRuleOnDoc(doc, target, rule);
+              if (found.length >= 2 && found.length > bestMatches.length) {
+                bestMatches = found;
+                bestRule = rule;
+                bestSource = pool.label;
+              }
+            }
+            if (pool.label === "saved selectors.json" && bestMatches.length >= 3) break;
+          }
+
+          if (bestRule) {
+            const siteName = detectNameFromDoc(doc, target);
+            applyPreviewToForm({
+              name: siteName,
+              output: slugifyName(siteName) + ".xml",
+              container_selector: bestRule.container_selector,
+              link_selector: bestRule.link_selector,
+              summary_selector: bestRule.summary_selector,
+              count: bestMatches.length,
+              source: bestSource + " (" + relay.label + ")",
+              samples: bestMatches.slice(0, 3)
+            });
+            setCheckStatus("Ready! Review the 3 sample titles below, then tap Add Feed.");
+            return;
+          }
+        } catch (e) {
+          // Move automatically to next relay or Option B
+        }
+      }
+
+      const token = localStorage.getItem("gh_rss_token");
+      if (!token) {
+        return setCheckStatus("Fast relays missed. Save your GitHub token in box 1 to enable GitHub Actions fallback.");
+      }
+
+      const reqId = String(Date.now());
+      setCheckStatus("Relays missed—running GitHub Actions curl_cffi fallback (~20–30s)...");
+      try {
+        const disp = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/actions/workflows/preview.yml/dispatches", {
+          method: "POST",
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+          body: JSON.stringify({ ref: "main", inputs: { url: target, request_id: reqId } })
+        });
+        if (!disp.ok) {
+          return setCheckStatus("Fallback dispatch failed (" + disp.status + "). Check Actions Read/Write permission.");
+        }
+
+        for (let attempt = 0; attempt < 12; attempt++) {
+          await new Promise((r) => setTimeout(r, 4000));
+          const pRes = await fetch("https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/preview.json?t=" + Date.now());
+          if (!pRes.ok) continue;
+          const pData = await pRes.json();
+          if (String(pData.request_id) !== reqId) continue;
+
+          if (pData.ok) {
+            applyPreviewToForm({
+              name: pData.name,
+              output: pData.output,
+              container_selector: pData.container_selector,
+              link_selector: pData.link_selector,
+              summary_selector: pData.summary_selector,
+              count: pData.count,
+              source: pData.source + " (GitHub fallback)",
+              samples: pData.samples
+            });
+            setCheckStatus("Ready via GitHub fallback! Review the 3 sample titles below.");
+          } else {
+            if (pData.name) document.getElementById("name").value = pData.name;
+            if (pData.output) document.getElementById("output").value = pData.output;
+            setCheckStatus("Fallback finished: " + (pData.error || "No pattern matched."));
+          }
+          return;
+        }
+        setCheckStatus("GitHub fallback timed out waiting for preview.json. Try again shortly.");
+      } catch (e) {
+        setCheckStatus("Fallback error: " + e.message);
+      }
+    }
 
     function saveToken() {
       const t = document.getElementById("token").value.trim();
+      if (!t) return setStatus("Paste your github_pat_ token first.");
       localStorage.setItem("gh_rss_token", t);
       loadFeeds();
     }
@@ -109,27 +340,87 @@
       setStatus("Token removed from this browser.");
     }
 
+    async function loadSavedSelectors(token) {
+      savedSelectors = [];
+      selectorsSha = "";
+      try {
+        const res = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/" + SELECTORS_PATH + "?t=" + Date.now(), {
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        selectorsSha = data.sha;
+        const clean = data.content.replace(/\n/g, "");
+        const parsed = JSON.parse(decodeURIComponent(escape(atob(clean))));
+        savedSelectors = Array.isArray(parsed)
+          ? parsed.sort((a, b) => (b.hits || 1) - (a.hits || 1))
+          : [];
+      } catch (e) {
+        savedSelectors = [];
+      }
+    }
+
+    async function recordSelectorRule(token, containerSel, linkSel, summarySel) {
+      if (!containerSel || containerSel === "auto" || !linkSel || linkSel === "auto") return;
+      const sumSel = summarySel && summarySel !== "auto" ? summarySel : "p";
+
+      const match = savedSelectors.find((r) =>
+        r.container_selector === containerSel &&
+        r.link_selector === linkSel &&
+        r.summary_selector === sumSel
+      );
+
+      if (match) {
+        match.hits = (match.hits || 1) + 1;
+      } else {
+        savedSelectors.push({
+          container_selector: containerSel,
+          link_selector: linkSel,
+          summary_selector: sumSel,
+          hits: 1
+        });
+      }
+
+      const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(savedSelectors, null, 2) + "\n")));
+      const payload = {
+        message: "Update learned selectors.json",
+        content: encoded
+      };
+      if (selectorsSha) payload.sha = selectorsSha;
+
+      const res = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/" + SELECTORS_PATH, {
+        method: "PUT",
+        headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        const updated = await res.json();
+        selectorsSha = updated.content.sha;
+      }
+    }
+
     async function loadFeeds() {
       const token = localStorage.getItem("gh_rss_token");
       if (!token) return setStatus("Please enter a token first.");
-      setStatus("Loading feeds and health status...");
+      setStatus("Loading feeds, selectors, and status...");
       try {
-        const res = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/contents/${PATH}?t=${Date.now()}`, {
-          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+        const res = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/" + PATH + "?t=" + Date.now(), {
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
         });
         if (!res.ok) {
           const err = await res.json().catch(() => ({}));
-          return setStatus(`Error ${res.status}: ${err.message || "Check token permissions."}`);
+          return setStatus("Error " + res.status + ": " + (err.message || "Check token permissions."));
         }
         const data = await res.json();
         currentSha = data.sha;
         const cleanBase64 = data.content.replace(/\n/g, "");
         currentFeeds = JSON.parse(decodeURIComponent(escape(atob(cleanBase64))));
 
-        // Fetch status.json if available
+        await loadSavedSelectors(token);
+
         statusMap = {};
         document.getElementById("last-run").textContent = "";
-        const stRes = await fetch(`https://${RAW_HOST}/${OWNER}/${REPO}/main/status.json?t=${Date.now()}`);
+        const stRes = await fetch("https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/status.json?t=" + Date.now());
         if (stRes.ok) {
           const stData = await stRes.json();
           statusMap = stData.feeds || {};
@@ -139,7 +430,7 @@
         }
 
         renderFeeds();
-        setStatus("Loaded " + currentFeeds.length + " feeds.");
+        setStatus("Loaded " + currentFeeds.length + " feeds and " + savedSelectors.length + " saved selector rules.");
       } catch (e) {
         setStatus("Network error: " + e.message);
       }
@@ -149,29 +440,28 @@
       const list = document.getElementById("feed-list");
       list.innerHTML = "";
       currentFeeds.forEach((f, idx) => {
-        const rawUrl = `https://${RAW_HOST}/${OWNER}/${REPO}/main/${f.output}`;
+        const rawUrl = "https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/" + f.output;
         const st = statusMap[f.output];
-        let badgeHtml = `<span class="badge pending">Pending run...</span>`;
+        let badgeHtml = '<span class="badge pending">Pending run...</span>';
         if (st) {
           badgeHtml = st.ok
-            ? `<span class="badge ok">${st.message}</span>`
-            : `<span class="badge err">${st.message}</span>`;
+            ? '<span class="badge ok">' + escapeHtml(st.message) + "</span>"
+            : '<span class="badge err">' + escapeHtml(st.message) + "</span>";
         }
 
         const div = document.createElement("div");
         div.className = "feed-item";
-        div.innerHTML = `
-          <div>
-            <strong>${f.name}</strong><br/>
-            <span class="small">${f.url}</span><br/>
-            <span class="small">${rawUrl}</span><br/>
-            ${badgeHtml}
-          </div>
-          <div class="row" style="margin:0;">
-            <button class="secondary" onclick="copyUrl('${rawUrl}')">Copy RSS</button>
-            <button class="danger" onclick="deleteFeed(${idx})">Delete</button>
-          </div>
-        `;
+        div.innerHTML =
+          "<div>" +
+            "<strong>" + escapeHtml(f.name) + "</strong><br/>" +
+            '<span class="small">' + escapeHtml(f.url) + "</span><br/>" +
+            '<span class="small">' + escapeHtml(rawUrl) + "</span><br/>" +
+            badgeHtml +
+          "</div>" +
+          '<div class="row" style="margin:0;">' +
+            '<button type="button" class="secondary" onclick="copyUrl(\'' + rawUrl + '\')">Copy RSS</button>' +
+            '<button type="button" class="danger" onclick="deleteFeed(' + idx + ')">Delete</button>' +
+          "</div>";
         list.appendChild(div);
       });
     }
@@ -181,28 +471,33 @@
       setStatus("Copied RSS URL: " + u);
     }
 
-    async function commitFeeds(message) {
+    async function commitFeeds(message, newRule) {
       const token = localStorage.getItem("gh_rss_token");
       setStatus("Saving to GitHub...");
       try {
         const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(currentFeeds, null, 2) + "\n")));
-        const res = await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/contents/${PATH}`, {
+        const res = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/" + PATH, {
           method: "PUT",
-          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
-          body: JSON.stringify({ message, content: encoded, sha: currentSha })
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+          body: JSON.stringify({ message: message, content: encoded, sha: currentSha })
         });
         if (!res.ok) {
           const err = await res.json().catch(() => ({}));
-          return setStatus(`Save failed (${res.status}): ${err.message || "Check Contents permission."}`);
+          return setStatus("Save failed (" + res.status + "): " + (err.message || "Check Contents permission."));
         }
         const updated = await res.json();
         currentSha = updated.content.sha;
+
+        if (newRule) {
+          await recordSelectorRule(token, newRule.container_selector, newRule.link_selector, newRule.summary_selector);
+        }
+
         renderFeeds();
         setStatus("Saved! Running scraper (auto-checking status in 35s)...");
 
-        await fetch(`https://${API_HOST}/repos/${OWNER}/${REPO}/actions/workflows/update.yml/dispatches`, {
+        await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/actions/workflows/update.yml/dispatches", {
           method: "POST",
-          headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
           body: JSON.stringify({ ref: "main" })
         });
 
@@ -212,14 +507,6 @@
       } catch (e) {
         setStatus("Error: " + e.message);
       }
-    }
-
-    function slugifyName(text) {
-      return text
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "")
-        .slice(0, 40) || "custom-feed";
     }
 
     function addFeed() {
@@ -245,18 +532,27 @@
         output += ".xml";
       }
 
+      const containerSel = document.getElementById("container").value.trim() || "auto";
+      const linkSel = document.getElementById("link").value.trim() || "auto";
+      const summarySel = document.getElementById("summary").value.trim() || "auto";
+
       currentFeeds.push({
-        name,
-        url,
-        output,
-        container_selector: document.getElementById("container").value.trim() || "auto",
-        link_selector: document.getElementById("link").value.trim() || "auto",
-        summary_selector: document.getElementById("summary").value.trim() || "auto",
+        name: name,
+        url: url,
+        output: output,
+        container_selector: containerSel,
+        link_selector: linkSel,
+        summary_selector: summarySel,
         full_text: document.getElementById("fulltext").checked,
         content_selector: "article, .entry-content, .post-content, main",
         max_items: 30
       });
-      commitFeeds("Add feed: " + (rawName || hostSlug));
+
+      commitFeeds("Add feed: " + (rawName || hostSlug), {
+        container_selector: containerSel,
+        link_selector: linkSel,
+        summary_selector: summarySel
+      });
     }
 
     function deleteFeed(idx) {
