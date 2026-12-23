@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 12:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:53:34 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -125,6 +125,13 @@
       <pubDate>Tue, 22 Dec 2026 13:23:25 +0000</pubDate>
     </item>
     <item>
+      <title>So, I rewrote my game in C3</title>
+      <link>https://www.youtube.com/watch?v=Cz3uqZJfPNA</link>
+      <guid>https://www.youtube.com/watch?v=Cz3uqZJfPNA</guid>
+      <description>youtube.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:49:15 +0000</pubDate>
+    </item>
+    <item>
       <title>Only 1024 bytes to reveal your character encoding</title>
       <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
       <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
@@ -207,13 +214,6 @@
       <guid>https://matttproud.com/blog/posts/meteo-counter-cyclical.html</guid>
       <description>matttproud.com</description>
       <pubDate>Tue, 22 Dec 2026 13:37:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Working on Servo and improving the web platform for everyone</title>
-      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
-      <description>blogs.igalia.com</description>
-      <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

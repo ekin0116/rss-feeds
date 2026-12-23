@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 12:44:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:53:32 +0000</lastBuildDate>
     <item>
       <title>Tell HN: Claude Is Stopping My Everything</title>
       <link>https://news.ycombinator.com/item?id=51019938</link>
@@ -27,13 +27,6 @@
       <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
     </item>
     <item>
-      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <description>( github.com/utmapp )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
       <title>The PhD System in Mathematics</title>
       <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
       <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
@@ -41,11 +34,11 @@
       <pubDate>Wed, 23 Dec 2026 10:52:51 +0000</pubDate>
     </item>
     <item>
-      <title>We found two security vulnerabilities in PewDiePie's Odysseus AI workspace</title>
-      <link>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</link>
-      <guid>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</guid>
-      <description>( endorlabs.com )</description>
-      <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
+      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <description>( github.com/utmapp )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>Baldur's Gate II</title>
@@ -104,6 +97,13 @@
       <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
     </item>
     <item>
+      <title>Show HN: Cubicles</title>
+      <link>https://karimmaassen.com/cubicles/</link>
+      <guid>https://karimmaassen.com/cubicles/</guid>
+      <description>( karimmaassen.com )</description>
+      <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
+    </item>
+    <item>
       <title>How the Clipboard Works (2022)</title>
       <link>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</link>
       <guid>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</guid>
@@ -118,10 +118,10 @@
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
-      <title>Building a Flying Whale</title>
-      <link>https://uzupan.com/projects/flying-whale/</link>
-      <guid>https://uzupan.com/projects/flying-whale/</guid>
-      <description>( uzupan.com )</description>
+      <title>Show HN: A benchmark for Libc string/memory functions</title>
+      <link>https://github.com/ClickHouse/libcBench</link>
+      <guid>https://github.com/ClickHouse/libcBench</guid>
+      <description>( github.com/clickhouse )</description>
       <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
     </item>
     <item>
@@ -132,6 +132,13 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
+      <link>https://random.earth/</link>
+      <guid>https://random.earth/</guid>
+      <description>( random.earth )</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Show HN: Rarewords – How rare is your voacbulary?</title>
       <link>https://pzlgames.com/games/rarewords/</link>
       <guid>https://pzlgames.com/games/rarewords/</guid>
@@ -139,18 +146,11 @@
       <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: A benchmark for Libc string/memory functions</title>
-      <link>https://github.com/ClickHouse/libcBench</link>
-      <guid>https://github.com/ClickHouse/libcBench</guid>
-      <description>( github.com/clickhouse )</description>
+      <title>Building a Flying Whale</title>
+      <link>https://uzupan.com/projects/flying-whale/</link>
+      <guid>https://uzupan.com/projects/flying-whale/</guid>
+      <description>( uzupan.com )</description>
       <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
-      <link>https://random.earth/</link>
-      <guid>https://random.earth/</guid>
-      <description>( random.earth )</description>
-      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
     </item>
     <item>
       <title>WebAssembly components define a canonical ABI for cross-language values</title>
@@ -160,18 +160,18 @@
       <pubDate>Wed, 23 Dec 2026 09:41:22 +0000</pubDate>
     </item>
     <item>
+      <title>We found two security vulnerabilities in PewDiePie's Odysseus AI workspace</title>
+      <link>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</link>
+      <guid>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</guid>
+      <description>( endorlabs.com )</description>
+      <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
+    </item>
+    <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
       <link>https://news.ycombinator.com/item?id=51008888</link>
       <guid>https://news.ycombinator.com/item?id=51008888</guid>
       <description>Tell HN: Upvote interesting stories on /newest</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Cubicles</title>
-      <link>https://karimmaassen.com/cubicles/</link>
-      <guid>https://karimmaassen.com/cubicles/</guid>
-      <description>( karimmaassen.com )</description>
-      <pubDate>Wed, 23 Dec 2026 12:44:25 +0000</pubDate>
     </item>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
@@ -188,17 +188,17 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Happy Birthday, London Underground</title>
-      <link>https://plus.maths.org/happy-birthday-london-underground</link>
-      <guid>https://plus.maths.org/happy-birthday-london-underground</guid>
-      <description>( maths.org )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
       <title>The bitter lesson is still upon us</title>
       <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
       <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
       <description>( plicara.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>A woman who mapped the moon</title>
+      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
+      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
+      <description>( themarginalian.org )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
@@ -209,11 +209,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>A woman who mapped the moon</title>
-      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
-      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
-      <description>( themarginalian.org )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+      <title>Tiny Hat Linux – the new distro for old computers</title>
+      <link>https://github.com/xyproto/tinyhat</link>
+      <guid>https://github.com/xyproto/tinyhat</guid>
+      <description>( github.com/xyproto )</description>
+      <pubDate>Wed, 23 Dec 2026 12:53:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
