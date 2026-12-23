@@ -75,7 +75,7 @@ def evaluate_rule(soup, base_url, rule):
     matches = []
     seen = set()
     for box in soup.select(rule["container_selector"]):
-        link_tag = box.select_one(rule["link_selector"])
+        link_tag = box if box.name == "a" else box.select_one(rule["link_selector"])
         if not link_tag:
             continue
         href = (link_tag.get("href") or "").strip()
