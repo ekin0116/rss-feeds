@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:46:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:50:39 +0000</lastBuildDate>
     <item>
       <title>Undocumented Hacker News Features</title>
       <link>https://github.com/minimaxir/hacker-news-undocumented</link>
@@ -55,6 +55,20 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>What Claude 3D Builds produces</title>
+      <link>https://compilecad.com/claude-3d-builds</link>
+      <guid>https://compilecad.com/claude-3d-builds</guid>
+      <description>( compilecad.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making sense of Anthropic's crypto dump</title>
+      <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
+      <guid>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
+      <description>( symbolic.software )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>The UK Web Archive: continuing our work behind the scenes</title>
       <link>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</link>
       <guid>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</guid>
@@ -76,13 +90,6 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Making sense of Anthropic's crypto dump</title>
-      <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
-      <guid>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
-      <description>( symbolic.software )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Ask HN: What is your experience with DeepSeek harness?</title>
       <link>https://news.ycombinator.com/item?id=51021542</link>
       <guid>https://news.ycombinator.com/item?id=51021542</guid>
@@ -97,10 +104,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>The Great AI Freakout Is Coming</title>
-      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-      <guid>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
-      <description>( fortressofdoors.com )</description>
+      <title>Learn You Galois Fields for Great Good</title>
+      <link>https://xorvoid.com/galois_fields_for_great_good_00.html</link>
+      <guid>https://xorvoid.com/galois_fields_for_great_good_00.html</guid>
+      <description>( xorvoid.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid>https://news.ycombinator.com/item?id=51016411</guid>
+      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -111,18 +125,11 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid>https://news.ycombinator.com/item?id=51016411</guid>
-      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
+      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
+      <link>https://mistral.ai/pricing/</link>
+      <guid>https://mistral.ai/pricing/</guid>
+      <description>( mistral.ai )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Learn You Galois Fields for Great Good</title>
-      <link>https://xorvoid.com/galois_fields_for_great_good_00.html</link>
-      <guid>https://xorvoid.com/galois_fields_for_great_good_00.html</guid>
-      <description>( xorvoid.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
       <title>Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)</title>
@@ -132,25 +139,11 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid>https://mistral.ai/pricing/</guid>
-      <description>( mistral.ai )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Using GitHub from IPv6-only hosts</title>
       <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
       <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
       <description>( bitblueten.de )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Claude 3D Builds produces</title>
-      <link>https://compilecad.com/claude-3d-builds</link>
-      <guid>https://compilecad.com/claude-3d-builds</guid>
-      <description>( compilecad.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
       <title>The PhD System in Mathematics</title>
@@ -181,6 +174,13 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>The Great AI Freakout Is Coming</title>
+      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
+      <guid>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
+      <description>( fortressofdoors.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Building a Flying Whale</title>
       <link>https://uzupan.com/projects/flying-whale/</link>
       <guid>https://uzupan.com/projects/flying-whale/</guid>
@@ -202,17 +202,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: A benchmark for Libc string/memory functions</title>
-      <link>https://github.com/ClickHouse/libcBench</link>
-      <guid>https://github.com/ClickHouse/libcBench</guid>
-      <description>( github.com/clickhouse )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
       <link>https://news.ycombinator.com/item?id=51008888</link>
       <guid>https://news.ycombinator.com/item?id=51008888</guid>
       <description>Tell HN: Upvote interesting stories on /newest</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: A benchmark for Libc string/memory functions</title>
+      <link>https://github.com/ClickHouse/libcBench</link>
+      <guid>https://github.com/ClickHouse/libcBench</guid>
+      <description>( github.com/clickhouse )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
   </channel>
