@@ -30,6 +30,9 @@ jobs:
         run: pip install curl_cffi beautifulsoup4
 
       - name: Run scraper
+        env:
+          CF_RELAY_URL: ${{ secrets.CF_RELAY_URL }}
+          CF_RELAY_KEY: ${{ secrets.CF_RELAY_KEY }}
         run: python scrape.py
 
       - name: Commit and push updated XML feeds
