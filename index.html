@@ -49,12 +49,12 @@
     <input id="url" placeholder="https://example.com" />
     <label>Output XML Filename</label>
     <input id="output" placeholder="tech-blog.xml" />
-    <label>Container Selector (CSS)</label>
-    <input id="container" value="article, .post, .item" />
-    <label>Link Selector (CSS)</label>
-    <input id="link" value="h2 a, h3 a, a" />
-    <label>Summary Selector (CSS)</label>
-    <input id="summary" value="p, .excerpt" />
+    <label>Container Selector (CSS - leave "auto" to detect)</label>
+    <input id="container" value="auto" />
+    <label>Link Selector (CSS - leave "auto" to detect)</label>
+    <input id="link" value="auto" />
+    <label>Summary Selector (CSS - leave "auto" to detect)</label>
+    <input id="summary" value="auto" />
     <div class="checkbox-row">
       <input type="checkbox" id="fulltext" checked />
       <label for="fulltext" style="margin:0; color:#f8fafc;">Extract Full Article Text</label>
@@ -222,9 +222,9 @@
         name,
         url,
         output,
-        container_selector: document.getElementById("container").value.trim() || "article, .post",
-        link_selector: document.getElementById("link").value.trim() || "h2 a, h3 a, a",
-        summary_selector: document.getElementById("summary").value.trim() || "p",
+         container_selector: document.getElementById("container").value.trim() || "auto",
+        link_selector: document.getElementById("link").value.trim() || "auto",
+        summary_selector: document.getElementById("summary").value.trim() || "auto",
         full_text: document.getElementById("fulltext").checked,
         content_selector: "article, .entry-content, .post-content, main",
         max_items: 30
