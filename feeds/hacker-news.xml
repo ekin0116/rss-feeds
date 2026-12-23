@@ -4,14 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:28:26 +0000</lastBuildDate>
-    <item>
-      <title>Undocumented Hacker News Features</title>
-      <link>https://github.com/minimaxir/hacker-news-undocumented</link>
-      <guid>https://github.com/minimaxir/hacker-news-undocumented</guid>
-      <description>( github.com/minimaxir )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 17:04:58 +0000</lastBuildDate>
     <item>
       <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
       <link>https://github.com/erfanzar/inferrex</link>
@@ -27,18 +20,32 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Is Technological Stagnation Behind Construction's Poor Productivity?</title>
-      <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
-      <guid>https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
-      <description>( construction-physics.com )</description>
-      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+      <title>Undocumented Hacker News Features</title>
+      <link>https://github.com/minimaxir/hacker-news-undocumented</link>
+      <guid>https://github.com/minimaxir/hacker-news-undocumented</guid>
+      <description>( github.com/minimaxir )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>GLM-5.4 Weights Released</title>
-      <link>https://huggingface.co/zai-org/GLM-5.4</link>
-      <guid>https://huggingface.co/zai-org/GLM-5.4</guid>
-      <description>( huggingface.co )</description>
-      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+      <title>Beating optimized CUDA with ordinary Rust</title>
+      <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>( vectorware.com )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Companies Race to Make Their Cochlear Implants Invisible</title>
+      <link>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</link>
+      <guid>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</guid>
+      <description>( ieee.org )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+      <guid>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
+      <description>( notebookcheck.net )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
       <title>The UK Web Archive: continuing our work behind the scenes</title>
@@ -55,27 +62,6 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Companies Race to Make Their Cochlear Implants Invisible</title>
-      <link>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</link>
-      <guid>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</guid>
-      <description>( ieee.org )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Digikey Dynamic Pricing</title>
-      <link>https://news.ycombinator.com/item?id=51023937</link>
-      <guid>https://news.ycombinator.com/item?id=51023937</guid>
-      <description>Digikey Dynamic Pricing</description>
-      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
-      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-      <guid>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
-      <description>( notebookcheck.net )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
       <link>https://news.ycombinator.com/item?id=51020354</link>
       <guid>https://news.ycombinator.com/item?id=51020354</guid>
@@ -83,24 +69,24 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>What Claude 3D Builds produces</title>
-      <link>https://compilecad.com/claude-3d-builds</link>
-      <guid>https://compilecad.com/claude-3d-builds</guid>
-      <description>( compilecad.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+      <title>C Appreciation: Curl</title>
+      <link>https://aartaka.me/curl.html</link>
+      <guid>https://aartaka.me/curl.html</guid>
+      <description>( aartaka.me )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Air Force shoots down probable drone suspected of violating Finnish airspace</title>
+      <link>https://yle.fi/a/74-20263893</link>
+      <guid>https://yle.fi/a/74-20263893</guid>
+      <description>( yle.fi )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
     </item>
     <item>
       <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
       <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
       <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
       <description>( github.com/utmapp )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making sense of Anthropic's crypto dump</title>
-      <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
-      <guid>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
-      <description>( symbolic.software )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -111,24 +97,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What is your experience with DeepSeek harness?</title>
-      <link>https://news.ycombinator.com/item?id=51021542</link>
-      <guid>https://news.ycombinator.com/item?id=51021542</guid>
-      <description>Ask HN: What is your experience with DeepSeek harness?</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft's 1.4B Buildings</title>
-      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
-      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
-      <description>( marksblogg.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Learn You Galois Fields for Great Good</title>
-      <link>https://xorvoid.com/galois_fields_for_great_good_00.html</link>
-      <guid>https://xorvoid.com/galois_fields_for_great_good_00.html</guid>
-      <description>( xorvoid.com )</description>
+      <title>What Claude 3D Builds produces</title>
+      <link>https://compilecad.com/claude-3d-builds</link>
+      <guid>https://compilecad.com/claude-3d-builds</guid>
+      <description>( compilecad.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
@@ -139,6 +111,48 @@
       <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
     </item>
     <item>
+      <title>Learn You Galois Fields for Great Good</title>
+      <link>https://xorvoid.com/galois_fields_for_great_good_00.html</link>
+      <guid>https://xorvoid.com/galois_fields_for_great_good_00.html</guid>
+      <description>( xorvoid.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>OSS Scanner: Early results and updates</title>
+      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+      <guid>https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
+      <description>( anthropic.com )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What is your experience with DeepSeek harness?</title>
+      <link>https://news.ycombinator.com/item?id=51021542</link>
+      <guid>https://news.ycombinator.com/item?id=51021542</guid>
+      <description>Ask HN: What is your experience with DeepSeek harness?</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rust Tokio Mutex vs. Std Mutex</title>
+      <link>https://pdiffley.dev/blog/rust_tokio_vs_std_mutex</link>
+      <guid>https://pdiffley.dev/blog/rust_tokio_vs_std_mutex</guid>
+      <description>( pdiffley.dev )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's 1.4B Buildings</title>
+      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
+      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
+      <description>( marksblogg.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>GLM-5.4 Weights Released</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid>https://huggingface.co/zai-org/GLM-5.4</guid>
+      <description>( huggingface.co )</description>
+      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+    </item>
+    <item>
       <title>The PhD System in Mathematics</title>
       <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
       <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
@@ -146,10 +160,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Cubicles</title>
-      <link>https://karimmaassen.com/cubicles/</link>
-      <guid>https://karimmaassen.com/cubicles/</guid>
-      <description>( karimmaassen.com )</description>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid>https://news.ycombinator.com/item?id=51016411</guid>
+      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making sense of Anthropic's crypto dump</title>
+      <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
+      <guid>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
+      <description>( symbolic.software )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -160,11 +181,11 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid>https://news.ycombinator.com/item?id=51016411</guid>
-      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+      <title>The Economics of Shitposting</title>
+      <link>https://artificialconfidence.com/p/the-economics-of-shitposting</link>
+      <guid>https://artificialconfidence.com/p/the-economics-of-shitposting</guid>
+      <description>( artificialconfidence.com )</description>
+      <pubDate>Wed, 23 Dec 2026 17:04:58 +0000</pubDate>
     </item>
     <item>
       <title>Using GitHub from IPv6-only hosts</title>
@@ -181,20 +202,6 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>How the Clipboard Works (2022)</title>
-      <link>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</link>
-      <guid>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</guid>
-      <description>( whynothugo.nl )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
-      <description>( doubleai.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
@@ -202,17 +209,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Building a Flying Whale</title>
-      <link>https://uzupan.com/projects/flying-whale/</link>
-      <guid>https://uzupan.com/projects/flying-whale/</guid>
-      <description>( uzupan.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tell HN: Upvote interesting stories on /newest</title>
-      <link>https://news.ycombinator.com/item?id=51008888</link>
-      <guid>https://news.ycombinator.com/item?id=51008888</guid>
-      <description>Tell HN: Upvote interesting stories on /newest</description>
+      <title>How the Clipboard Works (2022)</title>
+      <link>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</link>
+      <guid>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</guid>
+      <description>( whynothugo.nl )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
   </channel>

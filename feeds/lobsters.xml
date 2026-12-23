@@ -4,20 +4,20 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:28:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:05:01 +0000</lastBuildDate>
+    <item>
+      <title>Please just email me security reports</title>
+      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
+      <description>Please just email me security reports</description>
+      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
+    </item>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
       <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
       <description>seanmonstar.com</description>
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
-      <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
-      <guid>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</guid>
-      <description>spritely.institute</description>
-      <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
     </item>
     <item>
       <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
@@ -27,25 +27,11 @@
       <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
     </item>
     <item>
-      <title>AI in programming languages theory: a position paper</title>
-      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
-      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
-      <description>irif.fr</description>
-      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Please just email me security reports</title>
-      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
-      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
-      <description>Please just email me security reports</description>
-      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
-      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
-      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
-      <description>sebsite.pw</description>
-      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
+      <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
+      <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
+      <guid>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</guid>
+      <description>spritely.institute</description>
+      <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
     </item>
     <item>
       <title>Predictive store forwarding on Zen 3</title>
@@ -55,11 +41,25 @@
       <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
     </item>
     <item>
-      <title>Fast ISO Week Date Algorithms</title>
-      <link>https://www.benjoffe.com/fast-iso-week-date</link>
-      <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
-      <description>benjoffe.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
+      <title>AI in programming languages theory: a position paper</title>
+      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
+      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
+      <description>irif.fr</description>
+      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
+      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
+      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
+      <description>sebsite.pw</description>
+      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Linn Rekursiv Story</title>
+      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
+      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
+      <description>merlintec.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
     </item>
     <item>
       <title>Executable PNGs for bare-metal Piet programs</title>
@@ -67,6 +67,13 @@
       <guid>https://goliath32.com/blog/piet.html</guid>
       <description>goliath32.com</description>
       <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast ISO Week Date Algorithms</title>
+      <link>https://www.benjoffe.com/fast-iso-week-date</link>
+      <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
+      <description>benjoffe.com</description>
+      <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
       <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
@@ -83,13 +90,6 @@
       <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
     </item>
     <item>
-      <title>The Linn Rekursiv Story</title>
-      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
-      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
-      <description>merlintec.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
-    </item>
-    <item>
       <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
       <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
       <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
@@ -104,18 +104,18 @@
       <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
     </item>
     <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
-    </item>
-    <item>
       <title>2027 will be a pivotal year for Rust</title>
       <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
       <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
       <description>smallcultfollowing.com</description>
       <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
     </item>
     <item>
       <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
@@ -139,18 +139,18 @@
       <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
     <item>
-      <title>The Death of Flash</title>
-      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
-      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
-      <description>selfawaresoup.com</description>
-      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
-    </item>
-    <item>
       <title>Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements</title>
       <link>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</link>
       <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
       <description>futhark-lang.org</description>
       <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Death of Flash</title>
+      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
+      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
+      <description>selfawaresoup.com</description>
+      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
     </item>
     <item>
       <title>Tree biasing in the Fidget bytecode interpreter</title>
