@@ -163,11 +163,24 @@ def find_native_feed(soup, base_url, extra_headers=None):
     return None
 
 
-def record_native_feed(feed, soup, registry):
+def load_previous_status():
+    if not os.path.exists("status.json"):
+        return {}
+    try:
+        with open("status.json", "r", encoding="utf-8") as f:
+            return json.load(f).get("feeds", {})
+    except Exception:
+        return {}
+
+def record_native_feed(feed, soup, registry, prev_status=None):
     key = feed["output"]
     existing = registry.get(key)
     if existing and existing.get("site_url") == feed["url"]:
         return existing.get("feed_url")
+
+    prev_entry = (prev_status or {}).get(key, {})
+    if prev_entry.get("native_checked") and prev_entry.get("site_url") == feed["url"]:
+        return None
 
     native_url = find_native_feed(soup, feed["url"], feed.get("headers"))
     if native_url:
@@ -277,7 +290,7 @@ def extract_pub_date(container):
     return None
 
 
-def fetch_articles(feed, native_registry=None):
+def fetch_articles(feed, native_registry=None, prev_status=None):
     page_html = smart_get(feed["url"], feed.get("headers"))
     soup = BeautifulSoup(page_html, "html.parser")
     xml_path = os.path.join(FEEDS_DIR, feed["output"])
@@ -289,7 +302,7 @@ def fetch_articles(feed, native_registry=None):
         detected_now = True
 
     if native_registry is not None:
-        native_url = record_native_feed(feed, soup, native_registry)
+        native_url = record_native_feed(feed, soup, native_registry, prev_status)
         if native_url:
             return [], detected_now, native_url
 
@@ -402,6 +415,7 @@ def build_rss(feed, articles):
     tree.write(os.path.join(FEEDS_DIR, feed["output"]), encoding="utf-8", xml_declaration=True)
 
 if __name__ == "__main__":
+    prev_status = load_previous_status()
     status_report = {
         "last_run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "feeds": {},
@@ -413,13 +427,15 @@ if __name__ == "__main__":
     for feed in FEEDS:
         out = feed["output"]
         try:
-            items, detected_now, native_url = fetch_articles(feed, native_registry)
+            items, detected_now, native_url = fetch_articles(feed, native_registry, prev_status)
             if detected_now:
                 feeds_changed = True
             if native_url:
                 print(f"[SKIP] Native RSS available for {feed['name']}: {native_url}")
                 status_report["feeds"][out] = {
                     "ok": True,
+                    "site_url": feed["url"],
+                    "native_checked": True,
                     "native_rss": native_url,
                     "message": f"NATIVE RSS (skipped XML): {native_url}",
                 }
@@ -431,12 +447,16 @@ if __name__ == "__main__":
                     note += f" - auto-saved selector: {feed['container_selector']}"
                 status_report["feeds"][out] = {
                     "ok": True,
+                    "site_url": feed["url"],
+                    "native_checked": True,
                     "message": note,
                 }
             else:
                 print(f"[WARN] No articles matched for {feed['name']}")
                 status_report["feeds"][out] = {
                     "ok": False,
+                    "site_url": feed["url"],
+                    "native_checked": True,
                     "message": "WARN: 0 articles matched (auto-detect failed; set selectors manually)",
                 }
         except Exception as e:
@@ -444,6 +464,7 @@ if __name__ == "__main__":
             print(f"[ERROR] Failed {feed['name']}: {err_msg}")
             status_report["feeds"][out] = {
                 "ok": False,
+                "site_url": feed["url"],
                 "message": f"ERROR: {err_msg}",
             }
 
