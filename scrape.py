@@ -10,8 +10,46 @@ from curl_cffi import requests
 
 with open("feeds.json", "r", encoding="utf-8") as f:
     FEEDS = json.load(f)
-    
+
 IMPERSONATE_PROFILES = ["chrome124", "chrome120", "safari17_0"]
+
+AUTO_CANDIDATES = [
+    {
+        "container_selector": ".entry",
+        "link_selector": "h2 a, h3 a, a",
+        "summary_selector": "p",
+    },
+    {
+        "container_selector": ".athing",
+        "link_selector": ".titleline a",
+        "summary_selector": ".sitebit",
+    },
+    {
+        "container_selector": ".story",
+        "link_selector": ".u-url",
+        "summary_selector": ".domain",
+    },
+    {
+        "container_selector": "article",
+        "link_selector": "h2 a, h3 a, h1 a, .entry-title a, a",
+        "summary_selector": ".entry-summary, .excerpt, .summary, p",
+    },
+    {
+        "container_selector": ".post, .type-post, .blog-post",
+        "link_selector": "h2 a, h3 a, .entry-title a, a",
+        "summary_selector": ".entry-summary, .excerpt, .summary, p",
+    },
+    {
+        "container_selector": ".item, .card, .news-item, .post-item, .article-item",
+        "link_selector": "h2 a, h3 a, h4 a, a",
+        "summary_selector": "p, .summary, .excerpt, .desc",
+    },
+    {
+        "container_selector": "main li, .content li",
+        "link_selector": "a",
+        "summary_selector": "p, span",
+    },
+]
 
 
 def smart_get(url, extra_headers=None):
@@ -31,8 +69,36 @@ def smart_get(url, extra_headers=None):
     raise last_err
 
 
+def needs_auto(value):
+    return not value or str(value).strip().lower() == "auto"
+
+
+def detect_selectors(soup, base_url):
+    best_rule = None
+    best_score = 0
+
+    for rule in AUTO_CANDIDATES:
+        containers = soup.select(rule["container_selector"])
+        seen = set()
+        for box in containers:
+            link_tag = box.select_one(rule["link_selector"])
+            if not link_tag:
+                continue
+            href = (link_tag.get("href") or "").strip()
+            title = link_tag.get_text(" ", strip=True)
+            if not href or href.startswith("#") or len(title) < 8:
+                continue
+            full_url = urljoin(base_url, href)
+            if full_url not in seen:
+                seen.add(full_url)
+
+        if len(seen) >= 2 and len(seen) > best_score:
+            best_score = len(seen)
+            best_rule = rule
+
+    return best_rule
+
 def load_existing_items(output_file):
-    """Preserve previously scraped items so feeds keep history across runs."""
     existing = {}
     if not os.path.exists(output_file):
         return existing
@@ -54,7 +120,6 @@ def load_existing_items(output_file):
 
 
 def clean_article_html(soup_node, base_url):
-    """Strip scripts/styles/navs and convert relative images/links to absolute URLs."""
     for bad in soup_node.select("script, style, nav, footer, header, aside, form, .share, .related, .comments"):
         bad.decompose()
     for tag in soup_node.find_all(["a", "img"]):
@@ -66,7 +131,7 @@ def clean_article_html(soup_node, base_url):
 
 def fetch_full_article(url, content_selector, extra_headers=None):
     try:
-        time.sleep(0.8)  # Polite delay to avoid rate limits
+        time.sleep(0.8)
         page_html = smart_get(url, extra_headers)
         soup = BeautifulSoup(page_html, "html.parser")
         body = soup.select_one(content_selector) or soup.find("article") or soup.find("main")
@@ -95,20 +160,19 @@ def fetch_articles(feed):
     page_html = smart_get(feed["url"], feed.get("headers"))
     soup = BeautifulSoup(page_html, "html.parser")
     existing = load_existing_items(feed["output"])
+    detected_now = False
 
-    # Single-page mode: tracks pages that overwrite themselves in place (e.g. weather/status pages)
     if feed.get("single_page_mode"):
         body = soup.select_one(feed.get("content_selector", "main, body"))
         if not body:
-            return []
-        # Extract the "Issued at" line if present so each bulletin gets a unique ID
+            return [], False
         text = body.get_text("\n", strip=True)
         issued_line = next((line for line in text.splitlines() if "Issued at:" in line), "")
         title = f"{feed['name']} ({issued_line})" if issued_line else f"{feed['name']} ({datetime.date.today()})"
         unique_link = f"{feed['url']}#{issued_line.replace(' ', '_') or datetime.date.today()}"
 
         if unique_link in existing:
-            return list(existing.values())[: feed.get("max_items", 14)]
+            return list(existing.values())[: feed.get("max_items", 14)], False
 
         cleaned_html = clean_article_html(body, feed["url"])
         new_entry = [{
@@ -117,9 +181,22 @@ def fetch_articles(feed):
             "description": cleaned_html,
             "pubDate": datetime.datetime.now(datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000"),
         }]
-        return (new_entry + list(existing.values()))[: feed.get("max_items", 14)]
+        return (new_entry + list(existing.values()))[: feed.get("max_items", 14)], False
 
-    # Standard list mode: extracts multiple article links from a feed/category page
+    if (
+        needs_auto(feed.get("container_selector"))
+        or needs_auto(feed.get("link_selector"))
+        or needs_auto(feed.get("summary_selector"))
+    ):
+        found = detect_selectors(soup, feed["url"])
+        if found:
+            feed["container_selector"] = found["container_selector"]
+            feed["link_selector"] = found["link_selector"]
+            feed["summary_selector"] = found["summary_selector"]
+            detected_now = True
+        else:
+            return [], False
+
     new_articles = []
     seen_links = set()
 
@@ -136,7 +213,6 @@ def fetch_articles(feed):
             continue
         seen_links.add(url)
 
-        # Reuse cached full text if we already scraped this URL in an earlier run
         if url in existing and existing[url].get("description"):
             new_articles.append(existing[url])
             continue
@@ -163,13 +239,11 @@ def fetch_articles(feed):
             "pubDate": pub_date,
         })
 
-    # Merge newly seen articles on top of older archived items
     for link, old_item in existing.items():
         if link not in seen_links:
             new_articles.append(old_item)
 
-    return new_articles[: feed.get("max_items", 30)]
-
+    return new_articles[: feed.get("max_items", 30)], detected_now
 
 def build_rss(feed, articles):
     rss = ET.Element("rss", version="2.0")
@@ -199,33 +273,44 @@ def build_rss(feed, articles):
 if __name__ == "__main__":
     status_report = {
         "last_run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "feeds": {}
+        "feeds": {},
     }
+    feeds_changed = False
 
     for feed in FEEDS:
         out = feed["output"]
         try:
-            items = fetch_articles(feed)
+            items, detected_now = fetch_articles(feed)
+            if detected_now:
+                feeds_changed = True
             if items:
                 build_rss(feed, items)
                 print(f"[OK] Saved {len(items)} items to {out}")
+                note = f"OK ({len(items)} items)"
+                if detected_now:
+                    note += f" - auto-saved selector: {feed['container_selector']}"
                 status_report["feeds"][out] = {
                     "ok": True,
-                    "message": f"OK ({len(items)} items)"
+                    "message": note,
                 }
             else:
                 print(f"[WARN] No articles matched for {feed['name']}")
                 status_report["feeds"][out] = {
                     "ok": False,
-                    "message": "WARN: 0 articles matched (check CSS selectors)"
+                    "message": "WARN: 0 articles matched (auto-detect failed; set selectors manually)",
                 }
         except Exception as e:
             err_msg = str(e).splitlines()[0][:120]
             print(f"[ERROR] Failed {feed['name']}: {err_msg}")
             status_report["feeds"][out] = {
                 "ok": False,
-                "message": f"ERROR: {err_msg}"
+                "message": f"ERROR: {err_msg}",
             }
+
+    if feeds_changed:
+        with open("feeds.json", "w", encoding="utf-8") as f:
+            json.dump(FEEDS, f, indent=2)
+            f.write("\n")
 
     with open("status.json", "w", encoding="utf-8") as sf:
         json.dump(status_report, sf, indent=2)
