@@ -49,16 +49,5 @@
     "full_text": true,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
-  },
-  {
-    "name": "auto",
-    "url": "https://mitchellh.com/writing",
-    "output": "mitchellh-com.xml",
-    "container_selector": "auto",
-    "link_selector": "auto",
-    "summary_selector": "auto",
-    "full_text": true,
-    "content_selector": "article, .entry-content, .post-content, main",
-    "max_items": 30
   }
 ]
