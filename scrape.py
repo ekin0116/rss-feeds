@@ -301,11 +301,6 @@ def fetch_articles(feed, native_registry=None, prev_status=None):
         feed["name"] = detect_site_name(soup, feed["url"])
         detected_now = True
 
-    if native_registry is not None:
-        native_url = record_native_feed(feed, soup, native_registry, prev_status)
-        if native_url:
-            return [], detected_now, native_url
-
     if feed.get("single_page_mode"):
         body = soup.select_one(feed.get("content_selector", "main, body"))
         if not body:
