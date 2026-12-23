@@ -1,29 +1,46 @@
 {
-  "last_run": "2026-12-23 15:28 UTC",
+  "last_run": "2026-12-23 16:05 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
-      "message": "OK (1 items)"
+      "site_url": "https://simonwillison.net",
+      "native_checked": true,
+      "native_rss": "https://simonwillison.net/atom/everything/",
+      "message": "NATIVE RSS (skipped XML): https://simonwillison.net/atom/everything/"
     },
     "hacker-news.xml": {
       "ok": true,
-      "message": "OK (30 items)"
+      "site_url": "https://news.ycombinator.com",
+      "native_checked": true,
+      "native_rss": "https://news.ycombinator.com/rss",
+      "message": "NATIVE RSS (skipped XML): https://news.ycombinator.com/rss"
     },
     "pagasa-weather.xml": {
       "ok": true,
+      "site_url": "https://pagasa.dost.gov.ph/weather",
+      "native_checked": true,
       "message": "OK (1 items)"
     },
     "lobsters.xml": {
       "ok": true,
-      "message": "OK (26 items)"
+      "site_url": "https://lobste.rs",
+      "native_checked": true,
+      "native_rss": "https://lobste.rs/rss",
+      "message": "NATIVE RSS (skipped XML): https://lobste.rs/rss"
     },
     "dropbox-tech.xml": {
       "ok": true,
-      "message": "OK (26 items)"
+      "site_url": "https://dropbox.tech/",
+      "native_checked": true,
+      "native_rss": "https://dropbox.tech/feed/",
+      "message": "NATIVE RSS (skipped XML): https://dropbox.tech/feed/"
     },
     "mitchell-hashimoto.xml": {
       "ok": true,
-      "message": "OK (30 items)"
+      "site_url": "https://mitchellh.com/writing",
+      "native_checked": true,
+      "native_rss": "https://mitchellh.com/feed.xml",
+      "message": "NATIVE RSS (skipped XML): https://mitchellh.com/feed.xml"
     }
   }
 }

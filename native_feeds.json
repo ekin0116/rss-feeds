@@ -1,0 +1,32 @@
+{
+  "dropbox-tech.xml": {
+    "checked_at": "2026-12-23 16:06 UTC",
+    "feed_url": "https://dropbox.tech/feed/",
+    "name": "Dropbox Tech Blog",
+    "site_url": "https://dropbox.tech/"
+  },
+  "hacker-news.xml": {
+    "checked_at": "2026-12-23 16:05 UTC",
+    "feed_url": "https://news.ycombinator.com/rss",
+    "name": "Hacker News Frontpage",
+    "site_url": "https://news.ycombinator.com"
+  },
+  "lobsters.xml": {
+    "checked_at": "2026-12-23 16:06 UTC",
+    "feed_url": "https://lobste.rs/rss",
+    "name": "Lobsters Tech News",
+    "site_url": "https://lobste.rs"
+  },
+  "mitchell-hashimoto.xml": {
+    "checked_at": "2026-12-23 16:06 UTC",
+    "feed_url": "https://mitchellh.com/feed.xml",
+    "name": "Mitchell Hashimoto",
+    "site_url": "https://mitchellh.com/writing"
+  },
+  "simon-willison.xml": {
+    "checked_at": "2026-12-23 16:05 UTC",
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "name": "Simon Willison Weblog",
+    "site_url": "https://simonwillison.net"
+  }
+}
