@@ -167,7 +167,7 @@ def record_native_feed(feed, soup, registry):
     key = feed["output"]
     existing = registry.get(key)
     if existing and existing.get("site_url") == feed["url"]:
-        return False
+        return existing.get("feed_url")
 
     native_url = find_native_feed(soup, feed["url"], feed.get("headers"))
     registry[key] = {
@@ -178,7 +178,7 @@ def record_native_feed(feed, soup, registry):
     }
     if native_url:
         print(f"[NATIVE] Found {key} -> {native_url}")
-    return True
+    return native_url
 
 def detect_site_name(soup, fallback_url):
     meta = soup.select_one('meta[property="og:site_name"], meta[property="og:title"]')
@@ -289,19 +289,21 @@ def fetch_articles(feed, native_registry=None):
         detected_now = True
 
     if native_registry is not None:
-        record_native_feed(feed, soup, native_registry)
+        native_url = record_native_feed(feed, soup, native_registry)
+        if native_url:
+            return [], detected_now, native_url
 
     if feed.get("single_page_mode"):
         body = soup.select_one(feed.get("content_selector", "main, body"))
         if not body:
-            return [], False
+            return [], False, None
         text = body.get_text("\n", strip=True)
         issued_line = next((line for line in text.splitlines() if "Issued at:" in line), "")
         title = f"{feed['name']} ({issued_line})" if issued_line else f"{feed['name']} ({datetime.date.today()})"
         unique_link = f"{feed['url']}#{issued_line.replace(' ', '_') or datetime.date.today()}"
 
         if unique_link in existing:
-            return list(existing.values())[: feed.get("max_items", 14)], False
+            return list(existing.values())[: feed.get("max_items", 14)], False, None
 
         cleaned_html = clean_article_html(body, feed["url"])
         new_entry = [{
@@ -310,7 +312,7 @@ def fetch_articles(feed, native_registry=None):
             "description": cleaned_html,
             "pubDate": datetime.datetime.now(datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000"),
         }]
-        return (new_entry + list(existing.values()))[: feed.get("max_items", 14)], False
+        return (new_entry + list(existing.values()))[: feed.get("max_items", 14)], False, None
 
     if (
         needs_auto(feed.get("container_selector"))
@@ -324,7 +326,7 @@ def fetch_articles(feed, native_registry=None):
             feed["summary_selector"] = found["summary_selector"]
             detected_now = True
         else:
-            return [], False
+            return [], False, None
 
     new_articles = []
     seen_links = set()
@@ -372,7 +374,7 @@ def fetch_articles(feed, native_registry=None):
         if link not in seen_links:
             new_articles.append(old_item)
 
-    return new_articles[: feed.get("max_items", 30)], detected_now
+    return new_articles[: feed.get("max_items", 30)], detected_now, None
 
 def build_rss(feed, articles):
     rss = ET.Element("rss", version="2.0")
@@ -411,10 +413,17 @@ if __name__ == "__main__":
     for feed in FEEDS:
         out = feed["output"]
         try:
-            items, detected_now = fetch_articles(feed, native_registry)
+            items, detected_now, native_url = fetch_articles(feed, native_registry)
             if detected_now:
                 feeds_changed = True
-            if items:
+            if native_url:
+                print(f"[SKIP] Native RSS available for {feed['name']}: {native_url}")
+                status_report["feeds"][out] = {
+                    "ok": True,
+                    "native_rss": native_url,
+                    "message": f"NATIVE RSS (skipped XML): {native_url}",
+                }
+            elif items:
                 build_rss(feed, items)
                 print(f"[OK] Saved {len(items)} items to {out}")
                 note = f"OK ({len(items)} items)"
