@@ -420,9 +420,13 @@
 
         statusMap = {};
         document.getElementById("last-run").textContent = "";
-        const stRes = await fetch("https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/status.json?t=" + Date.now());
+        const stRes = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/status.json?t=" + Date.now(), {
+          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
+        });
         if (stRes.ok) {
-          const stData = await stRes.json();
+          const stMeta = await stRes.json();
+          const stClean = stMeta.content.replace(/\n/g, "");
+          const stData = JSON.parse(decodeURIComponent(escape(atob(stClean))));
           statusMap = stData.feeds || {};
           if (stData.last_run) {
             document.getElementById("last-run").textContent = "Last scraper run: " + stData.last_run;
