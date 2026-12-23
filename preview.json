@@ -1,9 +1,10 @@
 {
-  "request_id": "1798042183023",
-  "updated_at": "2026-12-23 16:09 UTC",
-  "ok": false,
-  "url": "https://kinsta.com/",
-  "name": "Kinsta\u00ae",
-  "output": "kinsta.xml",
-  "error": "No repeating post pattern matched (page may require JavaScript)."
+  "mode": "native",
+  "key": "kinsta.com",
+  "name": "Kinsta®",
+  "site_url": "https://kinsta.com",
+  "feed_url": "https://kinsta.com/feed/",
+  "request_id": "1798045464008",
+  "ok": true,
+  "message": "Native RSS found: https://kinsta.com/feed/"
 }

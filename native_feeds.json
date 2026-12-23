@@ -11,6 +11,12 @@
     "name": "Hacker News Frontpage",
     "site_url": "https://news.ycombinator.com"
   },
+  "kinsta.com": {
+    "checked_at": "2026-12-23 17:04 UTC",
+    "feed_url": "https://kinsta.com/feed/",
+    "name": "Kinsta®",
+    "site_url": "https://kinsta.com"
+  },
   "kinsta.xml": {
     "checked_at": "2026-12-23 16:12 UTC",
     "feed_url": "https://kinsta.com/feed/",
