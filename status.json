@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23 16:05 UTC",
+  "last_run": "2026-12-23 16:12 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
@@ -41,6 +41,13 @@
       "native_checked": true,
       "native_rss": "https://mitchellh.com/feed.xml",
       "message": "NATIVE RSS (skipped XML): https://mitchellh.com/feed.xml"
+    },
+    "kinsta.xml": {
+      "ok": true,
+      "site_url": "https://kinsta.com/",
+      "native_checked": true,
+      "native_rss": "https://kinsta.com/feed/",
+      "message": "NATIVE RSS (skipped XML): https://kinsta.com/feed/"
     }
   }
 }
