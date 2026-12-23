@@ -1,27 +1,7 @@
 {
-  "request_id": "1798023173433",
-  "updated_at": "2026-12-23 10:53 UTC",
-  "ok": true,
-  "url": "https://mitchellh.com/writing",
-  "name": "Mitchell Hashimoto",
-  "output": "mitchell-hashimoto.xml",
-  "source": "saved",
-  "count": 55,
-  "container_selector": "a:has(h1), a:has(h2), a:has(h3)",
-  "link_selector": "a",
-  "summary_selector": "time, p, span",
-  "samples": [
-    {
-      "title": "Libghostty 1.0 November 6, 2026",
-      "link": "https://mitchellh.com/writing/libghostty-1-0"
-    },
-    {
-      "title": "A Terminal Protocol for Program Status (OSC 7501) October 6, 2026",
-      "link": "https://mitchellh.com/writing/program-status-osc7501"
-    },
-    {
-      "title": "Superlogical July 29, 2026",
-      "link": "https://mitchellh.com/writing/superlogical"
-    }
-  ]
+  "request_id": "1798030060964",
+  "updated_at": "2026-12-23 12:48 UTC",
+  "ok": false,
+  "url": "https://immigration.gov.ph/",
+  "error": "HTTP Error 525: "
 }
