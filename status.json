@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23 10:52 UTC",
+  "last_run": "2026-12-23 11:09 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
@@ -20,6 +20,10 @@
     "dropbox-tech.xml": {
       "ok": true,
       "message": "OK (26 items)"
+    },
+    "mitchell-hashimoto.xml": {
+      "ok": true,
+      "message": "OK (30 items)"
     }
   }
 }

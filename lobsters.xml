@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 10:54:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:11:17 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -90,6 +90,20 @@
       <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
     </item>
     <item>
+      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <description>quantamagazine.org</description>
+      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
       <title>The Death of Flash</title>
       <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
       <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
@@ -102,13 +116,6 @@
       <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
       <description>futhark-lang.org</description>
       <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
     </item>
     <item>
       <title>Jiggle physics in Excel</title>
@@ -144,13 +151,6 @@
       <guid>https://www.marginalia.nu/log/19-website-discoverability-crisis</guid>
       <description>marginalia.nu</description>
       <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <description>quantamagazine.org</description>
-      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
     </item>
     <item>
       <title>tufazip: Learning to Compress a Billion Bytes of Wikipedia</title>
