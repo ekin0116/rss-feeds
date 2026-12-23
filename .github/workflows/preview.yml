@@ -30,7 +30,53 @@ jobs:
       - name: Install dependencies
         run: pip install curl_cffi beautifulsoup4
 
+      - name: Check for native RSS first
+        id: native_check
+        env:
+          TARGET_URL: ${{ inputs.url }}
+          REQUEST_ID: ${{ inputs.request_id }}
+          CF_RELAY_URL: ${{ secrets.CF_RELAY_URL }}
+          CF_RELAY_KEY: ${{ secrets.CF_RELAY_KEY }}
+        run: |
+          set +e
+          python check_site.py "$TARGET_URL" > check_output.txt 2>&1
+          code=$?
+          cat check_output.txt
+          if [ "$code" -eq 0 ]; then
+            echo "has_native=true" >> "$GITHUB_OUTPUT"
+            python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          text = Path("check_output.txt").read_text(encoding="utf-8")
+          match = re.search(r"\{[\s\S]*\}\s*$", text)
+          data = json.loads(match.group(0)) if match else {}
+          data["request_id"] = os.environ["REQUEST_ID"]
+          data["ok"] = True
+          data["message"] = f"Native RSS found: {data.get('feed_url', '')}"
+          Path("preview.json").write_text(
+              json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+              encoding="utf-8",
+          )
+          PY
+            {
+              echo "### Native RSS Feed Found"
+              echo '```'
+              cat check_output.txt
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            git config user.name "github-actions[bot]"
+            git config user.email "actions-bot@example.com"
+            git add native_feeds.json preview.json
+            git diff --staged --quiet || (git commit -m "Log native RSS feed" && git pull --rebase -X ours && git push)
+          elif [ "$code" -eq 2 ]; then
+            echo "has_native=false" >> "$GITHUB_OUTPUT"
+          else
+            exit "$code"
+          fi
+
       - name: Run preview detector
+        if: steps.native_check.outputs.has_native == 'false'
         env:
           TARGET_URL: ${{ inputs.url }}
           REQUEST_ID: ${{ inputs.request_id }}
@@ -39,6 +85,7 @@ jobs:
         run: python preview.py
 
       - name: Commit and push preview.json
+        if: steps.native_check.outputs.has_native == 'false'
         run: |
           if [ -f preview.json ]; then
             git config user.name "github-actions[bot]"
