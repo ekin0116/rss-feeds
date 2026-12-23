@@ -1,27 +1,9 @@
 {
-  "request_id": "1798039787465",
-  "updated_at": "2026-12-23 15:29 UTC",
-  "ok": true,
-  "url": "https://kinsta.com/blog/remove-powered-by-wordpress/",
+  "request_id": "1798042183023",
+  "updated_at": "2026-12-23 16:09 UTC",
+  "ok": false,
+  "url": "https://kinsta.com/",
   "name": "Kinsta\u00ae",
   "output": "kinsta.xml",
-  "source": "built-in",
-  "count": 4,
-  "container_selector": "main li, .content li",
-  "link_selector": "a",
-  "summary_selector": "p, span",
-  "samples": [
-    {
-      "title": "Resource Center",
-      "link": "https://kinsta.com/resources/"
-    },
-    {
-      "title": "WordPress Tips",
-      "link": "https://kinsta.com/topic/wordpress-tips/"
-    },
-    {
-      "title": "Web Development",
-      "link": "https://kinsta.com/web-development/"
-    }
-  ]
+  "error": "No repeating post pattern matched (page may require JavaScript)."
 }
