@@ -1,7 +1,9 @@
 {
-  "request_id": "1798030465334",
-  "updated_at": "2026-12-23 12:54 UTC",
+  "request_id": "1798037130779",
+  "updated_at": "2026-12-23 14:45 UTC",
   "ok": false,
-  "url": "https://immigration.gov.ph/category/press-release/",
-  "error": "HTTP Error 525: "
+  "url": "https://www.leiphone.com/",
+  "name": "\u96f7\u5cf0\u7f51_\u8bfb\u61c2\u667a\u80fd&\u672a\u6765",
+  "output": "custom-feed.xml",
+  "error": "No repeating post pattern matched (page may require JavaScript)."
 }
