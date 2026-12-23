@@ -4,19 +4,12 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:26:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:46:59 +0000</lastBuildDate>
     <item>
       <title>Undocumented Hacker News Features</title>
       <link>https://github.com/minimaxir/hacker-news-undocumented</link>
       <guid>https://github.com/minimaxir/hacker-news-undocumented</guid>
       <description>( github.com/minimaxir )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tell HN: Claude Is Stopping My Everything</title>
-      <link>https://news.ycombinator.com/item?id=51019938</link>
-      <guid>https://news.ycombinator.com/item?id=51019938</guid>
-      <description>Tell HN: Claude Is Stopping My Everything</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -27,10 +20,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Moonshot Kimi 3.2 Flash</title>
-      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
-      <guid>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
-      <description>( kimi.ai )</description>
+      <title>Tell HN: Claude Is Stopping My Everything</title>
+      <link>https://news.ycombinator.com/item?id=51019938</link>
+      <guid>https://news.ycombinator.com/item?id=51019938</guid>
+      <description>Tell HN: Claude Is Stopping My Everything</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -41,10 +34,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>The Great AI Freakout Is Coming</title>
-      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-      <guid>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
-      <description>( fortressofdoors.com )</description>
+      <title>Moonshot Kimi 3.2 Flash</title>
+      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
+      <guid>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
+      <description>( kimi.ai )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -76,20 +69,6 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What is your experience with DeepSeek harness?</title>
-      <link>https://news.ycombinator.com/item?id=51021542</link>
-      <guid>https://news.ycombinator.com/item?id=51021542</guid>
-      <description>Ask HN: What is your experience with DeepSeek harness?</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft's 1.4B Buildings</title>
-      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
-      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
-      <description>( marksblogg.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
       <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
       <guid>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
@@ -104,17 +83,31 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>Ask HN: What is your experience with DeepSeek harness?</title>
+      <link>https://news.ycombinator.com/item?id=51021542</link>
+      <guid>https://news.ycombinator.com/item?id=51021542</guid>
+      <description>Ask HN: What is your experience with DeepSeek harness?</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's 1.4B Buildings</title>
+      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
+      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
+      <description>( marksblogg.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Great AI Freakout Is Coming</title>
+      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
+      <guid>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
+      <description>( fortressofdoors.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Show HN: Cubicles</title>
       <link>https://karimmaassen.com/cubicles/</link>
       <guid>https://karimmaassen.com/cubicles/</guid>
       <description>( karimmaassen.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>The PhD System in Mathematics</title>
-      <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
-      <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
-      <description>( xenaproject.wordpress.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -125,17 +118,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>Learn You Galois Fields for Great Good</title>
+      <link>https://xorvoid.com/galois_fields_for_great_good_00.html</link>
+      <guid>https://xorvoid.com/galois_fields_for_great_good_00.html</guid>
+      <description>( xorvoid.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+    </item>
+    <item>
       <title>Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)</title>
       <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</link>
       <guid>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</guid>
       <description>( upcoder.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using GitHub from IPv6-only hosts</title>
-      <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
-      <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
-      <description>( bitblueten.de )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -146,10 +139,24 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>How the Clipboard Works (2022)</title>
-      <link>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</link>
-      <guid>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</guid>
-      <description>( whynothugo.nl )</description>
+      <title>Using GitHub from IPv6-only hosts</title>
+      <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
+      <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
+      <description>( bitblueten.de )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Claude 3D Builds produces</title>
+      <link>https://compilecad.com/claude-3d-builds</link>
+      <guid>https://compilecad.com/claude-3d-builds</guid>
+      <description>( compilecad.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>The PhD System in Mathematics</title>
+      <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
+      <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
+      <description>( xenaproject.wordpress.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -160,6 +167,13 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>How the Clipboard Works (2022)</title>
+      <link>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</link>
+      <guid>https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</guid>
+      <description>( whynothugo.nl )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
@@ -167,17 +181,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: A benchmark for Libc string/memory functions</title>
-      <link>https://github.com/ClickHouse/libcBench</link>
-      <guid>https://github.com/ClickHouse/libcBench</guid>
-      <description>( github.com/clickhouse )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+      <title>Building a Flying Whale</title>
+      <link>https://uzupan.com/projects/flying-whale/</link>
+      <guid>https://uzupan.com/projects/flying-whale/</guid>
+      <description>( uzupan.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Recovering your data from an undocumented file format using only vizbin</title>
-      <link>https://github.com/scottvr/vizbin</link>
-      <guid>https://github.com/scottvr/vizbin</guid>
-      <description>( github.com/scottvr )</description>
+      <title>Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js</title>
+      <link>https://sunfield.dev/alexandria</link>
+      <guid>https://sunfield.dev/alexandria</guid>
+      <description>( sunfield.dev )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -188,10 +202,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
-      <link>https://random.earth/</link>
-      <guid>https://random.earth/</guid>
-      <description>( random.earth )</description>
+      <title>Show HN: A benchmark for Libc string/memory functions</title>
+      <link>https://github.com/ClickHouse/libcBench</link>
+      <guid>https://github.com/ClickHouse/libcBench</guid>
+      <description>( github.com/clickhouse )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -199,20 +213,6 @@
       <link>https://news.ycombinator.com/item?id=51008888</link>
       <guid>https://news.ycombinator.com/item?id=51008888</guid>
       <description>Tell HN: Upvote interesting stories on /newest</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js</title>
-      <link>https://sunfield.dev/alexandria</link>
-      <guid>https://sunfield.dev/alexandria</guid>
-      <description>( sunfield.dev )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
-      <link>https://mistral.ai/news/mistral-discovery/</link>
-      <guid>https://mistral.ai/news/mistral-discovery/</guid>
-      <description>( mistral.ai )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
   </channel>

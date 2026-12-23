@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:26:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:47:02 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -34,18 +34,18 @@
       <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
     </item>
     <item>
-      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
-      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
-      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
-      <description>sebsite.pw</description>
-      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
-    </item>
-    <item>
       <title>Predictive store forwarding on Zen 3</title>
       <link>https://hexrat.cc/pages/blog/2026_12_23</link>
       <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
       <description>hexrat.cc</description>
       <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
+      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
+      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
+      <description>sebsite.pw</description>
+      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
     </item>
     <item>
       <title>Fast ISO Week Date Algorithms</title>
@@ -55,6 +55,13 @@
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
+      <title>Executable PNGs for bare-metal Piet programs</title>
+      <link>https://goliath32.com/blog/piet.html</link>
+      <guid>https://goliath32.com/blog/piet.html</guid>
+      <description>goliath32.com</description>
+      <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
+    </item>
+    <item>
       <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
       <link>https://vimeo.com/127605643</link>
       <guid>https://vimeo.com/127605643</guid>
@@ -62,11 +69,11 @@
       <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
     <item>
-      <title>Executable PNGs for bare-metal Piet programs</title>
-      <link>https://goliath32.com/blog/piet.html</link>
-      <guid>https://goliath32.com/blog/piet.html</guid>
-      <description>goliath32.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
+      <title>Please just email me security reports</title>
+      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
+      <description>Please just email me security reports</description>
+      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
     </item>
     <item>
       <title>Investigating Pangram's false positives and building my own AI detector</title>
