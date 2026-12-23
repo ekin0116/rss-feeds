@@ -194,6 +194,7 @@ def fetch_articles(feed):
     soup = BeautifulSoup(page_html, "html.parser")
     xml_path = os.path.join(FEEDS_DIR, feed["output"])
     existing = load_existing_items(xml_path)
+    detected_now = False
 
     if needs_auto(feed.get("name")):
         feed["name"] = detect_site_name(soup, feed["url"])
