@@ -9,6 +9,10 @@ permissions:
   contents: write
   actions: write
 
+concurrency:
+  group: update-rss-feeds
+  cancel-in-progress: false
+
 jobs:
   build-feed:
     runs-on: ubuntu-latest
