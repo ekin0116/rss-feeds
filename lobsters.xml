@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 07:20:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:45:14 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -27,20 +27,6 @@
       <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
     </item>
     <item>
-      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
-      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
-      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
-      <description>alastair.is</description>
-      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Investigating Pangram's false positives and building my own AI detector</title>
-      <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
-      <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
-      <description>xda-developers.com</description>
-      <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
-    </item>
-    <item>
       <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
       <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
       <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
@@ -48,11 +34,11 @@
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
     </item>
     <item>
-      <title>The Joy of Missing Out</title>
-      <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
-      <guid>https://luminousmen.com/post/the-joy-of-missing-out/</guid>
-      <description>luminousmen.com</description>
-      <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
+      <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+      <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+      <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
+      <description>alastair.is</description>
+      <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
     </item>
     <item>
       <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
@@ -62,6 +48,13 @@
       <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
     <item>
+      <title>Investigating Pangram's false positives and building my own AI detector</title>
+      <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
+      <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
+      <description>xda-developers.com</description>
+      <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
+    </item>
+    <item>
       <title>Executable PNGs for bare-metal Piet programs</title>
       <link>https://goliath32.com/blog/piet.html</link>
       <guid>https://goliath32.com/blog/piet.html</guid>
@@ -69,18 +62,11 @@
       <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
-      <title>2027 will be a pivotal year for Rust</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
-      <link>https://www.alexvear.com/blog/dirigo/</link>
-      <guid>https://www.alexvear.com/blog/dirigo/</guid>
-      <description>alexvear.com</description>
-      <pubDate>Tue, 22 Dec 2026 08:33:20 +0000</pubDate>
+      <title>The Joy of Missing Out</title>
+      <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
+      <guid>https://luminousmen.com/post/the-joy-of-missing-out/</guid>
+      <description>luminousmen.com</description>
+      <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
     </item>
     <item>
       <title>Fast ISO Week Date Algorithms</title>
@@ -90,18 +76,25 @@
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
+      <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
+      <link>https://www.alexvear.com/blog/dirigo/</link>
+      <guid>https://www.alexvear.com/blog/dirigo/</guid>
+      <description>alexvear.com</description>
+      <pubDate>Tue, 22 Dec 2026 08:33:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027 will be a pivotal year for Rust</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
+    </item>
+    <item>
       <title>The Death of Flash</title>
       <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
       <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
       <description>selfawaresoup.com</description>
       <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Only 1024 bytes to reveal your character encoding</title>
-      <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
-      <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
-      <description>pawelgrzybek.com</description>
-      <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
     <item>
       <title>Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements</title>
@@ -111,18 +104,11 @@
       <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
     </item>
     <item>
-      <title>Curl 2026 unwrapped with graphs</title>
-      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
-      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
-      <description>daniel.haxx.se</description>
-      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+      <title>Only 1024 bytes to reveal your character encoding</title>
+      <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
+      <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
+      <description>pawelgrzybek.com</description>
+      <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
     <item>
       <title>Jiggle physics in Excel</title>
@@ -132,11 +118,39 @@
       <pubDate>Tue, 22 Dec 2026 13:23:25 +0000</pubDate>
     </item>
     <item>
+      <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
+      <link>https://libcbench.clickhouse.com/</link>
+      <guid>https://libcbench.clickhouse.com/</guid>
+      <description>libcbench.clickhouse.com</description>
+      <pubDate>Tue, 22 Dec 2026 14:42:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Curl 2026 unwrapped with graphs</title>
+      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
+      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
+      <description>daniel.haxx.se</description>
+      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
+    </item>
+    <item>
       <title>The Small Website Discoverability Crisis</title>
       <link>https://www.marginalia.nu/log/19-website-discoverability-crisis</link>
       <guid>https://www.marginalia.nu/log/19-website-discoverability-crisis</guid>
       <description>marginalia.nu</description>
       <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>tufazip: Learning to Compress a Billion Bytes of Wikipedia</title>
+      <link>https://tufalabs.ai/research/tufazip/</link>
+      <guid>https://tufalabs.ai/research/tufazip/</guid>
+      <description>tufalabs.ai</description>
+      <pubDate>Tue, 22 Dec 2026 16:25:31 +0000</pubDate>
     </item>
     <item>
       <title>Lockfree Programming: A Mental Model (2023)</title>
@@ -158,20 +172,6 @@
       <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
       <description>quantamagazine.org</description>
       <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
-      <link>https://libcbench.clickhouse.com/</link>
-      <guid>https://libcbench.clickhouse.com/</guid>
-      <description>libcbench.clickhouse.com</description>
-      <pubDate>Tue, 22 Dec 2026 14:42:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>tufazip: Learning to Compress a Billion Bytes of Wikipedia</title>
-      <link>https://tufalabs.ai/research/tufazip/</link>
-      <guid>https://tufalabs.ai/research/tufazip/</guid>
-      <description>tufalabs.ai</description>
-      <pubDate>Tue, 22 Dec 2026 16:25:31 +0000</pubDate>
     </item>
     <item>
       <title>Using threads and asynchronous exceptions to solve AoC1.1</title>

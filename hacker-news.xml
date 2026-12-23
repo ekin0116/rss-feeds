@@ -4,20 +4,20 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 07:18:36 +0000</lastBuildDate>
-    <item>
-      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <description>( github.com/utmapp )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 08:43:44 +0000</lastBuildDate>
     <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
       <description>( space.com )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <description>( github.com/utmapp )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -27,18 +27,11 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
-      <link>https://mistral.ai/news/mistral-discovery/</link>
-      <guid>https://mistral.ai/news/mistral-discovery/</guid>
-      <description>( mistral.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenRouter Introduces "Verified ZDR"</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid>https://openrouter.ai/blog/announcements/verified-zdr/</guid>
-      <description>( openrouter.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+      <title>Moonshot Kimi 3.2 Flash</title>
+      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
+      <guid>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
+      <description>( kimi.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
       <title>METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems</title>
@@ -48,10 +41,38 @@
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
     <item>
+      <title>Baldur's Gate II</title>
+      <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
+      <guid>https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
+      <description>( filfre.net )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's 1.4B Buildings</title>
+      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
+      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
+      <description>( marksblogg.com )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenRouter Introduces "Verified ZDR"</title>
+      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
+      <guid>https://openrouter.ai/blog/announcements/verified-zdr/</guid>
+      <description>( openrouter.ai )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
       <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
       <link>https://news.ycombinator.com/item?id=51016411</link>
       <guid>https://news.ycombinator.com/item?id=51016411</guid>
       <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>The bitter lesson is still upon us</title>
+      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
+      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
+      <description>( plicara.ai )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
@@ -62,6 +83,20 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
+      <title>Targeted model compression leads to compute multipliers</title>
+      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
+      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
+      <description>( doubleai.com )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google got Gemini back to the frontier</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+      <description>( blog.google )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
       <title>New York governor vetoes threat to the open web</title>
       <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
       <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
@@ -69,18 +104,18 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Using GitHub from IPv6-only hosts</title>
+      <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
+      <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
+      <description>( bitblueten.de )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
       <title>Happy Birthday, London Underground</title>
       <link>https://plus.maths.org/happy-birthday-london-underground</link>
       <guid>https://plus.maths.org/happy-birthday-london-underground</guid>
       <description>( maths.org )</description>
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>The bitter lesson is still upon us</title>
-      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
-      <description>( plicara.ai )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
       <title>We're probably looking at the end of running "stable versions"</title>
@@ -94,34 +129,6 @@
       <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
       <guid>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
       <description>( nytimes.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-      <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
-      <description>( blog.google )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Finding Shakespeare in a Haystack</title>
-      <link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
-      <guid>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</guid>
-      <description>( resobscura.substack.com )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tiny Hat Linux – the new distro for old computers</title>
-      <link>https://github.com/xyproto/tinyhat</link>
-      <guid>https://github.com/xyproto/tinyhat</guid>
-      <description>( github.com/xyproto )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>A woman who mapped the moon</title>
-      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
-      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
-      <description>( themarginalian.org )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
@@ -139,6 +146,48 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Tiny Hat Linux – the new distro for old computers</title>
+      <link>https://github.com/xyproto/tinyhat</link>
+      <guid>https://github.com/xyproto/tinyhat</guid>
+      <description>( github.com/xyproto )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
+      <link>https://mistral.ai/news/mistral-discovery/</link>
+      <guid>https://mistral.ai/news/mistral-discovery/</guid>
+      <description>( mistral.ai )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>A woman who mapped the moon</title>
+      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
+      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
+      <description>( themarginalian.org )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>New samples for Microsoft Palladium 23 years too late</title>
+      <link>https://strangequery.com/jasonw/palladium/</link>
+      <guid>https://strangequery.com/jasonw/palladium/</guid>
+      <description>( strangequery.com )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
+      <link>https://github.com/otthe/elda</link>
+      <guid>https://github.com/otthe/elda</guid>
+      <description>( github.com/otthe )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera</title>
+      <link>https://github.com/walterjansma/umi-101</link>
+      <guid>https://github.com/walterjansma/umi-101</guid>
+      <description>( github.com/walterjansma )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
       <title>I love you, William Morris</title>
       <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
       <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
@@ -146,32 +195,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>WLBR is born: help us fund GIMP</title>
-      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
-      <guid>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
-      <description>( gimp.org )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Osaka Castle spent 266 years without a keep</title>
-      <link>https://jivx.com/castles</link>
-      <guid>https://jivx.com/castles</guid>
-      <description>( jivx.com )</description>
+      <title>Finding Shakespeare in a Haystack</title>
+      <link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
+      <guid>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</guid>
+      <description>( resobscura.substack.com )</description>
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>A simple trick to fix the data center debate</title>
-      <link>https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</link>
-      <guid>https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</guid>
-      <description>( andymasley.com )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Andreessen Horowitz has invested in 'nudify' apps and sex chatbots</title>
-      <link>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</link>
-      <guid>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</guid>
-      <description>( ft.com )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
@@ -181,39 +209,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>JP Morgan AI Tracker report [pdf]</title>
-      <link>https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf</link>
-      <guid>https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf</guid>
-      <description>( jpmorgan.com )</description>
+      <title>Osaka Castle spent 266 years without a keep</title>
+      <link>https://jivx.com/castles</link>
+      <guid>https://jivx.com/castles</guid>
+      <description>( jivx.com )</description>
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Aurora Beta is here</title>
-      <link>https://aurorasilicon.org/blog/aurora-beta/</link>
-      <guid>https://aurorasilicon.org/blog/aurora-beta/</guid>
-      <description>( aurorasilicon.org )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>BOOX Picco</title>
-      <link>https://shop.boox.com/products/picco</link>
-      <guid>https://shop.boox.com/products/picco</guid>
-      <description>( boox.com )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Next.js now supports Go route handlers</title>
-      <link>https://nextjs.org/docs/app/api-reference/file-conventions/route-go</link>
-      <guid>https://nextjs.org/docs/app/api-reference/file-conventions/route-go</guid>
-      <description>( nextjs.org )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <description>( quantamagazine.org )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
