@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 09:41:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:52:51 +0000</lastBuildDate>
     <item>
       <title>Moonshot Kimi 3.2 Flash</title>
       <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
@@ -20,11 +20,11 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <description>( github.com/utmapp )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+      <title>Tell HN: Claude Is Stopping My Everything</title>
+      <link>https://news.ycombinator.com/item?id=51019938</link>
+      <guid>https://news.ycombinator.com/item?id=51019938</guid>
+      <description>Tell HN: Claude Is Stopping My Everything</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -32,6 +32,27 @@
       <guid>https://news.ycombinator.com/item?id=51008888</guid>
       <description>Tell HN: Upvote interesting stories on /newest</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <description>( github.com/utmapp )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
+      <link>https://news.ycombinator.com/item?id=51020354</link>
+      <guid>https://news.ycombinator.com/item?id=51020354</guid>
+      <description>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>The PhD System in Mathematics</title>
+      <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
+      <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
+      <description>( xenaproject.wordpress.com )</description>
+      <pubDate>Wed, 23 Dec 2026 10:52:51 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft's 1.4B Buildings</title>
@@ -48,11 +69,11 @@
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
-      <title>METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-      <guid>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
-      <description>( metr.org )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+      <title>OpenRouter Introduces "Verified ZDR"</title>
+      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
+      <guid>https://openrouter.ai/blog/announcements/verified-zdr/</guid>
+      <description>( openrouter.ai )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
       <title>Using GitHub from IPv6-only hosts</title>
@@ -62,39 +83,11 @@
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
-      <title>OpenRouter Introduces "Verified ZDR"</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid>https://openrouter.ai/blog/announcements/verified-zdr/</guid>
-      <description>( openrouter.ai )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
-      <description>( doubleai.com )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>The bitter lesson is still upon us</title>
-      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
-      <description>( plicara.ai )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
       <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
       <link>https://news.ycombinator.com/item?id=51016411</link>
       <guid>https://news.ycombinator.com/item?id=51016411</guid>
       <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
-      <link>https://news.ycombinator.com/item?id=51020354</link>
-      <guid>https://news.ycombinator.com/item?id=51020354</guid>
-      <description>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</description>
-      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
     </item>
     <item>
       <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
@@ -111,32 +104,25 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Targeted model compression leads to compute multipliers</title>
+      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
+      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
+      <description>( doubleai.com )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
+      <description>( metr.org )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+    </item>
+    <item>
       <title>New York governor vetoes threat to the open web</title>
       <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
       <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
       <description>( eff.org )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
-      <link>https://random.earth/</link>
-      <guid>https://random.earth/</guid>
-      <description>( random.earth )</description>
-      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tell HN: Claude Is Stopping My Everything</title>
-      <link>https://news.ycombinator.com/item?id=51019938</link>
-      <guid>https://news.ycombinator.com/item?id=51019938</guid>
-      <description>Tell HN: Claude Is Stopping My Everything</description>
-      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>WebAssembly components define a canonical ABI for cross-language values</title>
-      <link>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</link>
-      <guid>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</guid>
-      <description>( github.com/webassembly )</description>
-      <pubDate>Wed, 23 Dec 2026 09:41:22 +0000</pubDate>
     </item>
     <item>
       <title>Happy Birthday, London Underground</title>
@@ -146,11 +132,32 @@
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
     <item>
-      <title>We're probably looking at the end of running "stable versions"</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
-      <description>( utcc.utoronto.ca )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+      <title>The bitter lesson is still upon us</title>
+      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
+      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
+      <description>( plicara.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>WebAssembly components define a canonical ABI for cross-language values</title>
+      <link>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</link>
+      <guid>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</guid>
+      <description>( github.com/webassembly )</description>
+      <pubDate>Wed, 23 Dec 2026 09:41:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
+      <link>https://random.earth/</link>
+      <guid>https://random.earth/</guid>
+      <description>( random.earth )</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Curling Particles – Procedural GPU Patterns</title>
+      <link>https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/</link>
+      <guid>https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/</guid>
+      <description>( catlikecoding.com )</description>
+      <pubDate>Wed, 23 Dec 2026 10:52:51 +0000</pubDate>
     </item>
     <item>
       <title>Ask HN: Best book you read in 2026?</title>
@@ -160,18 +167,18 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>We're probably looking at the end of running "stable versions"</title>
+      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
+      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
+      <description>( utcc.utoronto.ca )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
       <title>Clint Eastwood Dead at 96</title>
       <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
       <guid>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
       <description>( nytimes.com )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
-      <link>https://github.com/otthe/elda</link>
-      <guid>https://github.com/otthe/elda</guid>
-      <description>( github.com/otthe )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
@@ -181,18 +188,18 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
+      <link>https://github.com/otthe/elda</link>
+      <guid>https://github.com/otthe/elda</guid>
+      <description>( github.com/otthe )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
       <title>Blood – Programming Language</title>
       <link>https://github.com/anomalyco/blood</link>
       <guid>https://github.com/anomalyco/blood</guid>
       <description>( github.com/anomalyco )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>A woman who mapped the moon</title>
-      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
-      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
-      <description>( themarginalian.org )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
       <title>Tiny Hat Linux – the new distro for old computers</title>
@@ -202,18 +209,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>I love you, William Morris</title>
-      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
-      <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
-      <description>( deadlanguagesociety.com )</description>
+      <title>A woman who mapped the moon</title>
+      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
+      <guid>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
+      <description>( themarginalian.org )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: What's an active local forum that you still check from time to time?</title>
-      <link>https://news.ycombinator.com/item?id=51020527</link>
-      <guid>https://news.ycombinator.com/item?id=51020527</guid>
-      <description>Ask HN: What's an active local forum that you still check from time to time?</description>
-      <pubDate>Wed, 23 Dec 2026 09:41:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

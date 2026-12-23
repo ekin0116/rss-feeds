@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 09:42:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:54:21 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -41,18 +41,18 @@
       <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
     </item>
     <item>
-      <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
-      <link>https://vimeo.com/127605643</link>
-      <guid>https://vimeo.com/127605643</guid>
-      <description>vimeo.com</description>
-      <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating Pangram's false positives and building my own AI detector</title>
       <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
       <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
       <description>xda-developers.com</description>
       <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
+      <link>https://vimeo.com/127605643</link>
+      <guid>https://vimeo.com/127605643</guid>
+      <description>vimeo.com</description>
+      <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
     <item>
       <title>The Joy of Missing Out</title>
@@ -62,18 +62,18 @@
       <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
     </item>
     <item>
-      <title>Executable PNGs for bare-metal Piet programs</title>
-      <link>https://goliath32.com/blog/piet.html</link>
-      <guid>https://goliath32.com/blog/piet.html</guid>
-      <description>goliath32.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
-    </item>
-    <item>
       <title>Fast ISO Week Date Algorithms</title>
       <link>https://www.benjoffe.com/fast-iso-week-date</link>
       <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
       <description>benjoffe.com</description>
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Executable PNGs for bare-metal Piet programs</title>
+      <link>https://goliath32.com/blog/piet.html</link>
+      <guid>https://goliath32.com/blog/piet.html</guid>
+      <description>goliath32.com</description>
+      <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
       <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
@@ -97,18 +97,18 @@
       <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
     </item>
     <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
-    </item>
-    <item>
       <title>Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements</title>
       <link>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</link>
       <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
       <description>futhark-lang.org</description>
       <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
     </item>
     <item>
       <title>Jiggle physics in Excel</title>
@@ -146,6 +146,13 @@
       <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
     </item>
     <item>
+      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <description>quantamagazine.org</description>
+      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
+    </item>
+    <item>
       <title>tufazip: Learning to Compress a Billion Bytes of Wikipedia</title>
       <link>https://tufalabs.ai/research/tufazip/</link>
       <guid>https://tufalabs.ai/research/tufazip/</guid>
@@ -167,11 +174,11 @@
       <pubDate>Mon, 21 Dec 2026 04:44:11 +0000</pubDate>
     </item>
     <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <description>quantamagazine.org</description>
-      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
+      <title>How fair is the lobste.rs' community regarding self-promo? (2025)</title>
+      <link>https://aneeshdurg.me/posts/2025/06/12-lobsters/</link>
+      <guid>https://aneeshdurg.me/posts/2025/06/12-lobsters/</guid>
+      <description>aneeshdurg.me</description>
+      <pubDate>Tue, 22 Dec 2026 22:42:34 +0000</pubDate>
     </item>
     <item>
       <title>Using threads and asynchronous exceptions to solve AoC1.1</title>
@@ -207,13 +214,6 @@
       <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
       <description>theconsensus.dev</description>
       <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>More Permissive Assignment Expression Grammar</title>
-      <link>https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21</link>
-      <guid>https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21</guid>
-      <description>ziglang.org</description>
-      <pubDate>Mon, 21 Dec 2026 20:30:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
