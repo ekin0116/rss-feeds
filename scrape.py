@@ -3,7 +3,7 @@ import html
 import json
 import os
 import time
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from curl_cffi import requests
@@ -60,14 +60,22 @@ def smart_get(url, extra_headers=None):
                 url,
                 impersonate=profile,
                 headers=extra_headers or {},
-                timeout=30,
+                timeout=12,
             )
             resp.raise_for_status()
             return resp.text
         except Exception as e:
             last_err = e
-    raise last_err
 
+    relay_url = os.environ.get("CF_RELAY_URL", "").strip().rstrip("/")
+    relay_key = os.environ.get("CF_RELAY_KEY", "").strip()
+    if relay_url and relay_key:
+        proxied = f"{relay_url}/?key={quote(relay_key, safe='')}&url={quote(url, safe='')}"
+        resp = requests.get(proxied, timeout=30)
+        resp.raise_for_status()
+        return resp.text
+
+    raise last_err
 
 def needs_auto(value):
     return not value or str(value).strip().lower() == "auto"
