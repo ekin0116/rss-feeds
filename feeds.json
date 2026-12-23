@@ -38,5 +38,16 @@
     "full_text": false,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
+  },
+  {
+    "name": "Dropbox Tech Blog",
+    "url": "https://dropbox.tech/",
+    "output": "dropbox-tech.xml",
+    "container_selector": "auto",
+    "link_selector": "auto",
+    "summary_selector": "auto",
+    "full_text": true,
+    "content_selector": "article, .entry-content, .post-content, main",
+    "max_items": 30
   }
 ]
