@@ -211,25 +211,49 @@
       }
     }
 
+    function slugifyName(text) {
+      return text
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 40) || "custom-feed";
+    }
+
     function addFeed() {
-      const name = document.getElementById("name").value.trim();
-      const url = document.getElementById("url").value.trim();
+      let url = document.getElementById("url").value.trim();
+      if (!url) return setStatus("Website URL is required.");
+      if (!/^https?:\/\//i.test(url)) url = "https://" + url;
+
+      let hostSlug = "custom-feed";
+      try {
+        const parsed = new URL(url);
+        hostSlug = slugifyName(parsed.hostname.replace(/^www\./i, ""));
+      } catch (e) {
+        return setStatus("Please enter a valid website URL.");
+      }
+
+      const rawName = document.getElementById("name").value.trim();
+      const name = rawName || "auto";
+
       let output = document.getElementById("output").value.trim();
-      if (!name || !url || !output) return setStatus("Name, URL, and Output filename are required.");
-      if (!output.endsWith(".xml")) output += ".xml";
+      if (!output) {
+        output = slugifyName(rawName || hostSlug) + ".xml";
+      } else if (!output.endsWith(".xml")) {
+        output += ".xml";
+      }
 
       currentFeeds.push({
         name,
         url,
         output,
-         container_selector: document.getElementById("container").value.trim() || "auto",
+        container_selector: document.getElementById("container").value.trim() || "auto",
         link_selector: document.getElementById("link").value.trim() || "auto",
         summary_selector: document.getElementById("summary").value.trim() || "auto",
         full_text: document.getElementById("fulltext").checked,
         content_selector: "article, .entry-content, .post-content, main",
         max_items: 30
       });
-      commitFeeds("Add feed: " + name);
+      commitFeeds("Add feed: " + (rawName || hostSlug));
     }
 
     function deleteFeed(idx) {
