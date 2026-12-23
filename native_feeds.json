@@ -1,0 +1,38 @@
+{
+  "dropbox-tech.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": "https://dropbox.tech/feed/",
+    "name": "Dropbox Tech Blog",
+    "site_url": "https://dropbox.tech/"
+  },
+  "hacker-news.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": "https://news.ycombinator.com/rss",
+    "name": "Hacker News Frontpage",
+    "site_url": "https://news.ycombinator.com"
+  },
+  "lobsters.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": "https://lobste.rs/rss",
+    "name": "Lobsters Tech News",
+    "site_url": "https://lobste.rs"
+  },
+  "mitchell-hashimoto.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": "https://mitchellh.com/feed.xml",
+    "name": "Mitchell Hashimoto",
+    "site_url": "https://mitchellh.com/writing"
+  },
+  "pagasa-weather.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": null,
+    "name": "PAGASA Daily Weather Forecast",
+    "site_url": "https://pagasa.dost.gov.ph/weather"
+  },
+  "simon-willison.xml": {
+    "checked_at": "2026-12-23 15:28 UTC",
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "name": "Simon Willison Weblog",
+    "site_url": "https://simonwillison.net"
+  }
+}

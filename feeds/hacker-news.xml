@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:50:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:28:26 +0000</lastBuildDate>
     <item>
       <title>Undocumented Hacker News Features</title>
       <link>https://github.com/minimaxir/hacker-news-undocumented</link>
@@ -27,10 +27,24 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Companies Race to Make Their Cochlear Implants Invisible</title>
-      <link>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</link>
-      <guid>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</guid>
-      <description>( ieee.org )</description>
+      <title>Is Technological Stagnation Behind Construction's Poor Productivity?</title>
+      <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
+      <guid>https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
+      <description>( construction-physics.com )</description>
+      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>GLM-5.4 Weights Released</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid>https://huggingface.co/zai-org/GLM-5.4</guid>
+      <description>( huggingface.co )</description>
+      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>The UK Web Archive: continuing our work behind the scenes</title>
+      <link>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</link>
+      <guid>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</guid>
+      <description>( bl.uk )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -41,17 +55,31 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>Companies Race to Make Their Cochlear Implants Invisible</title>
+      <link>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</link>
+      <guid>https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</guid>
+      <description>( ieee.org )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Digikey Dynamic Pricing</title>
+      <link>https://news.ycombinator.com/item?id=51023937</link>
+      <guid>https://news.ycombinator.com/item?id=51023937</guid>
+      <description>Digikey Dynamic Pricing</description>
+      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+      <guid>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
+      <description>( notebookcheck.net )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
       <link>https://news.ycombinator.com/item?id=51020354</link>
       <guid>https://news.ycombinator.com/item?id=51020354</guid>
       <description>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <description>( github.com/utmapp )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -62,6 +90,13 @@
       <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
+      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <description>( github.com/utmapp )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Making sense of Anthropic's crypto dump</title>
       <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
       <guid>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</guid>
@@ -69,24 +104,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>The UK Web Archive: continuing our work behind the scenes</title>
-      <link>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</link>
-      <guid>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</guid>
-      <description>( bl.uk )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Baldur's Gate II</title>
       <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
       <guid>https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
       <description>( filfre.net )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
-      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-      <guid>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
-      <description>( notebookcheck.net )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -111,10 +132,17 @@
       <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid>https://news.ycombinator.com/item?id=51016411</guid>
-      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
+      <title>Calgary Compression Challenge</title>
+      <link>https://mattmahoney.net/dc/calgary.html</link>
+      <guid>https://mattmahoney.net/dc/calgary.html</guid>
+      <description>( mattmahoney.net )</description>
+      <pubDate>Wed, 23 Dec 2026 15:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>The PhD System in Mathematics</title>
+      <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
+      <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
+      <description>( xenaproject.wordpress.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -125,17 +153,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid>https://mistral.ai/pricing/</guid>
-      <description>( mistral.ai )</description>
+      <title>Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js</title>
+      <link>https://sunfield.dev/alexandria</link>
+      <guid>https://sunfield.dev/alexandria</guid>
+      <description>( sunfield.dev )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)</title>
-      <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</link>
-      <guid>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</guid>
-      <description>( upcoder.com )</description>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid>https://news.ycombinator.com/item?id=51016411</guid>
+      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -146,17 +174,10 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>The PhD System in Mathematics</title>
-      <link>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</link>
-      <guid>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</guid>
-      <description>( xenaproject.wordpress.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
-      <description>( doubleai.com )</description>
+      <title>Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)</title>
+      <link>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</link>
+      <guid>https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/</guid>
+      <description>( upcoder.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -167,17 +188,17 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
+      <title>Targeted model compression leads to compute multipliers</title>
+      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
+      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
+      <description>( doubleai.com )</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
       <description>( space.com )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Great AI Freakout Is Coming</title>
-      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-      <guid>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
-      <description>( fortressofdoors.com )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
@@ -188,31 +209,10 @@
       <pubDate>Wed, 23 Dec 2026 14:46:59 +0000</pubDate>
     </item>
     <item>
-      <title>Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js</title>
-      <link>https://sunfield.dev/alexandria</link>
-      <guid>https://sunfield.dev/alexandria</guid>
-      <description>( sunfield.dev )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>WebAssembly components define a canonical ABI for cross-language values</title>
-      <link>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</link>
-      <guid>https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md</guid>
-      <description>( github.com/webassembly )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
       <link>https://news.ycombinator.com/item?id=51008888</link>
       <guid>https://news.ycombinator.com/item?id=51008888</guid>
       <description>Tell HN: Upvote interesting stories on /newest</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: A benchmark for Libc string/memory functions</title>
-      <link>https://github.com/ClickHouse/libcBench</link>
-      <guid>https://github.com/ClickHouse/libcBench</guid>
-      <description>( github.com/clickhouse )</description>
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
   </channel>

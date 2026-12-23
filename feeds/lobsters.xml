@@ -4,20 +4,13 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:50:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:28:52 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
       <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
       <description>seanmonstar.com</description>
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI in programming languages theory: a position paper</title>
-      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
-      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
-      <description>irif.fr</description>
-      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
     </item>
     <item>
       <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
@@ -34,11 +27,18 @@
       <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
     </item>
     <item>
-      <title>Predictive store forwarding on Zen 3</title>
-      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
-      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
-      <description>hexrat.cc</description>
-      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+      <title>AI in programming languages theory: a position paper</title>
+      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
+      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
+      <description>irif.fr</description>
+      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Please just email me security reports</title>
+      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
+      <description>Please just email me security reports</description>
+      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
     </item>
     <item>
       <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
@@ -46,6 +46,13 @@
       <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
       <description>sebsite.pw</description>
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Predictive store forwarding on Zen 3</title>
+      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
+      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
+      <description>hexrat.cc</description>
+      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
     </item>
     <item>
       <title>Fast ISO Week Date Algorithms</title>
@@ -69,18 +76,18 @@
       <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
     <item>
-      <title>Please just email me security reports</title>
-      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
-      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
-      <description>Please just email me security reports</description>
-      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating Pangram's false positives and building my own AI detector</title>
       <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
       <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
       <description>xda-developers.com</description>
       <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Linn Rekursiv Story</title>
+      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
+      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
+      <description>merlintec.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
     </item>
     <item>
       <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
@@ -97,25 +104,18 @@
       <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
     </item>
     <item>
-      <title>2027 will be a pivotal year for Rust</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Linn Rekursiv Story</title>
-      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
-      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
-      <description>merlintec.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
-    </item>
-    <item>
       <title>Bloom: a (wip) design language for agentic development</title>
       <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
       <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
       <description>smallcultfollowing.com</description>
       <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027 will be a pivotal year for Rust</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
     </item>
     <item>
       <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
