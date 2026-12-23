@@ -170,13 +170,13 @@ def record_native_feed(feed, soup, registry):
         return existing.get("feed_url")
 
     native_url = find_native_feed(soup, feed["url"], feed.get("headers"))
-    registry[key] = {
-        "name": feed.get("name") or key,
-        "site_url": feed["url"],
-        "feed_url": native_url,
-        "checked_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-    }
     if native_url:
+        registry[key] = {
+            "name": feed.get("name") or key,
+            "site_url": feed["url"],
+            "feed_url": native_url,
+            "checked_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        }
         print(f"[NATIVE] Found {key} -> {native_url}")
     return native_url
 
