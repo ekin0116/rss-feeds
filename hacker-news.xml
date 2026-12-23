@@ -4,20 +4,20 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:06:29 +0000</lastBuildDate>
-    <item>
-      <title>Starship Caught</title>
-      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
-      <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
-      <description>( space.com )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 07:18:36 +0000</lastBuildDate>
     <item>
       <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
       <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
       <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
       <description>( github.com/utmapp )</description>
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Starship Caught</title>
+      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
+      <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
+      <description>( space.com )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -41,6 +41,13 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</guid>
+      <description>( metr.org )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+    </item>
+    <item>
       <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
       <link>https://news.ycombinator.com/item?id=51016411</link>
       <guid>https://news.ycombinator.com/item?id=51016411</guid>
@@ -62,11 +69,11 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>We're probably looking at the end of running "stable versions"</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
-      <description>( utcc.utoronto.ca )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+      <title>Happy Birthday, London Underground</title>
+      <link>https://plus.maths.org/happy-birthday-london-underground</link>
+      <guid>https://plus.maths.org/happy-birthday-london-underground</guid>
+      <description>( maths.org )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
     <item>
       <title>The bitter lesson is still upon us</title>
@@ -76,10 +83,10 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <description>( quantamagazine.org )</description>
+      <title>We're probably looking at the end of running "stable versions"</title>
+      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
+      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
+      <description>( utcc.utoronto.ca )</description>
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
@@ -97,6 +104,13 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Finding Shakespeare in a Haystack</title>
+      <link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
+      <guid>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</guid>
+      <description>( resobscura.substack.com )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+    </item>
+    <item>
       <title>Tiny Hat Linux – the new distro for old computers</title>
       <link>https://github.com/xyproto/tinyhat</link>
       <guid>https://github.com/xyproto/tinyhat</guid>
@@ -111,18 +125,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>WLBR is born: help us fund GIMP</title>
-      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
-      <guid>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
-      <description>( gimp.org )</description>
-      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>I love you, William Morris</title>
-      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
-      <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
-      <description>( deadlanguagesociety.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+      <title>Ask HN: Best book you read in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51008021</link>
+      <guid>https://news.ycombinator.com/item?id=51008021</guid>
+      <description>Ask HN: Best book you read in 2026?</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
       <title>Blood – Programming Language</title>
@@ -132,18 +139,39 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Can decoding dog DNA explain how genes influence personality?</title>
-      <link>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</link>
-      <guid>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</guid>
-      <description>( arizona.edu )</description>
+      <title>I love you, William Morris</title>
+      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
+      <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
+      <description>( deadlanguagesociety.com )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>WLBR is born: help us fund GIMP</title>
+      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
+      <guid>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
+      <description>( gimp.org )</description>
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Best book you read in 2026?</title>
-      <link>https://news.ycombinator.com/item?id=51008021</link>
-      <guid>https://news.ycombinator.com/item?id=51008021</guid>
-      <description>Ask HN: Best book you read in 2026?</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+      <title>Osaka Castle spent 266 years without a keep</title>
+      <link>https://jivx.com/castles</link>
+      <guid>https://jivx.com/castles</guid>
+      <description>( jivx.com )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>A simple trick to fix the data center debate</title>
+      <link>https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</link>
+      <guid>https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/</guid>
+      <description>( andymasley.com )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Andreessen Horowitz has invested in 'nudify' apps and sex chatbots</title>
+      <link>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</link>
+      <guid>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</guid>
+      <description>( ft.com )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
@@ -151,6 +179,13 @@
       <guid>https://tellviolet.com/</guid>
       <description>( tellviolet.com )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>JP Morgan AI Tracker report [pdf]</title>
+      <link>https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf</link>
+      <guid>https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf</guid>
+      <description>( jpmorgan.com )</description>
+      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
     <item>
       <title>The Aurora Beta is here</title>
@@ -174,46 +209,11 @@
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>A reconstruction of the 1980s "Rekursiv" object-oriented computer, in FPGA</title>
-      <link>https://github.com/rdaum/rekursiv</link>
-      <guid>https://github.com/rdaum/rekursiv</guid>
-      <description>( github.com/rdaum )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Andreessen Horowitz has invested in 'nudify' apps and sex chatbots</title>
-      <link>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</link>
-      <guid>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</guid>
-      <description>( ft.com )</description>
+      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <description>( quantamagazine.org )</description>
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic's Crypto-Notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid>https://github.com/anthropics/crypto-notes</guid>
-      <description>( github.com/anthropics )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>We have Antithesis at home: testing a Raft implementation in Haskell</title>
-      <link>https://laurentrdc.xyz/posts/antithesis-at-home.html</link>
-      <guid>https://laurentrdc.xyz/posts/antithesis-at-home.html</guid>
-      <description>( laurentrdc.xyz )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Forgejo source repository compromised by disgruntled contributor</title>
-      <link>https://social.anoxinon.de/@Codeberg/117831508891479730</link>
-      <guid>https://social.anoxinon.de/@Codeberg/117831508891479730</guid>
-      <description>( anoxinon.de )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>What made Bell Labs special? (2012) [pdf]</title>
-      <link>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</link>
-      <guid>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</guid>
-      <description>( columbia.edu )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
