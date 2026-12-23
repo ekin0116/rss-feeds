@@ -40,7 +40,7 @@ jobs:
           if ls feeds/*.xml 1> /dev/null 2>&1 || [ -f status.json ]; then
             git config user.name "github-actions[bot]"
             git config user.email "actions-bot@example.com"
-            git add "feeds/*.xml" status.json feeds.json
+            git add "feeds/*.xml" status.json feeds.json native_feeds.json
             git diff --staged --quiet || (git commit -m "Update RSS feeds" && git pull --rebase -X ours && git push)
           else
             echo "No XML files generated to commit."
