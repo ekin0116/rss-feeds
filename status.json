@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23 17:04 UTC",
+  "last_run": "2026-12-23 22:26 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
@@ -17,13 +17,13 @@
       "ok": true,
       "site_url": "https://pagasa.dost.gov.ph/weather",
       "native_checked": true,
-      "message": "OK (1 items)"
+      "message": "OK (2 items)"
     },
     "lobsters.xml": {
       "ok": true,
       "site_url": "https://lobste.rs",
       "native_checked": true,
-      "message": "OK (26 items)"
+      "message": "OK (30 items)"
     },
     "dropbox-tech.xml": {
       "ok": true,

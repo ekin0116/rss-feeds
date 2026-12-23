@@ -4,7 +4,14 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 17:05:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:26:19 +0000</lastBuildDate>
+    <item>
+      <title>What the hell happened to SkyMall's IP addresses?</title>
+      <link>https://quin.fyi/posts/skymall.html</link>
+      <guid>https://quin.fyi/posts/skymall.html</guid>
+      <description>quin.fyi</description>
+      <pubDate>Wed, 23 Dec 2026 11:31:31 +0000</pubDate>
+    </item>
     <item>
       <title>Please just email me security reports</title>
       <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
@@ -13,11 +20,39 @@
       <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
     </item>
     <item>
+      <title>Radicle 1.11.0</title>
+      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
+      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
+      <description>radicle.dev</description>
+      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Shellvetica Font Operating System</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid>https://eieio.games/shellvetica/</guid>
+      <description>eieio.games</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Migrating off Gmail in 14 easy steps</title>
+      <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
+      <guid>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</guid>
+      <description>leahneukirchen.org</description>
+      <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
+    </item>
+    <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
       <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
       <description>seanmonstar.com</description>
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Predictive store forwarding on Zen 3</title>
+      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
+      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
+      <description>hexrat.cc</description>
+      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
     </item>
     <item>
       <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
@@ -34,11 +69,11 @@
       <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
     </item>
     <item>
-      <title>Predictive store forwarding on Zen 3</title>
-      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
-      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
-      <description>hexrat.cc</description>
-      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
+      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
+      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
+      <description>sebsite.pw</description>
+      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
     </item>
     <item>
       <title>AI in programming languages theory: a position paper</title>
@@ -48,18 +83,11 @@
       <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
     </item>
     <item>
-      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
-      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
-      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
-      <description>sebsite.pw</description>
-      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Linn Rekursiv Story</title>
-      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
-      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
-      <description>merlintec.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
+      <title>Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <description>pagedout.institute</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
     </item>
     <item>
       <title>Executable PNGs for bare-metal Piet programs</title>
@@ -69,6 +97,13 @@
       <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
+      <title>So, I rewrote my game in C3</title>
+      <link>https://www.youtube.com/watch?v=Cz3uqZJfPNA</link>
+      <guid>https://www.youtube.com/watch?v=Cz3uqZJfPNA</guid>
+      <description>youtube.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:49:15 +0000</pubDate>
+    </item>
+    <item>
       <title>Fast ISO Week Date Algorithms</title>
       <link>https://www.benjoffe.com/fast-iso-week-date</link>
       <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
@@ -76,11 +111,39 @@
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
+      <title>The Linn Rekursiv Story</title>
+      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
+      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
+      <description>merlintec.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
+      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
+      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
+      <description>arstechnica.com</description>
+      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
       <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
       <link>https://vimeo.com/127605643</link>
       <guid>https://vimeo.com/127605643</guid>
       <description>vimeo.com</description>
       <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
+      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>vectorware.com</description>
+      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
     </item>
     <item>
       <title>Investigating Pangram's false positives and building my own AI detector</title>
@@ -109,13 +172,6 @@
       <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
       <description>smallcultfollowing.com</description>
       <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
     </item>
     <item>
       <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
@@ -158,34 +214,6 @@
       <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
       <description>mattkeeter.com</description>
       <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>So, I rewrote my game in C3</title>
-      <link>https://www.youtube.com/watch?v=Cz3uqZJfPNA</link>
-      <guid>https://www.youtube.com/watch?v=Cz3uqZJfPNA</guid>
-      <description>youtube.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:49:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
-      <link>https://libcbench.clickhouse.com/</link>
-      <guid>https://libcbench.clickhouse.com/</guid>
-      <description>libcbench.clickhouse.com</description>
-      <pubDate>Tue, 22 Dec 2026 14:42:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Curl 2026 unwrapped with graphs</title>
-      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
-      <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
-      <description>daniel.haxx.se</description>
-      <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Small Website Discoverability Crisis (2021)</title>
-      <link>https://www.marginalia.nu/log/19-website-discoverability-crisis</link>
-      <guid>https://www.marginalia.nu/log/19-website-discoverability-crisis</guid>
-      <description>marginalia.nu</description>
-      <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
