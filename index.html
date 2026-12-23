@@ -214,6 +214,25 @@
       }
     }
 
+    function showNativeFeedFound(info) {
+      document.getElementById("name").value = "";
+      document.getElementById("output").value = "";
+      document.getElementById("container").value = "auto";
+      document.getElementById("link").value = "auto";
+      document.getElementById("summary").value = "auto";
+
+      const box = document.getElementById("preview-box");
+      const safeFeed = escapeHtml(info.feed_url);
+      const safeName = escapeHtml(info.name || info.site_url);
+      box.innerHTML =
+        '<div class="small"><strong>Native RSS found</strong> for <strong>' + safeName + "</strong> (logged to <code>native_feeds.json</code>; no scraper entry needed):</div>" +
+        '<div class="row" style="margin-top:8px;">' +
+          '<a href="' + safeFeed + '" target="_blank" rel="noopener" class="small" style="flex:1;">' + safeFeed + "</a>" +
+          '<button type="button" class="secondary" onclick="copyUrl(\'' + safeFeed.replace(/'/g, "\\'") + '\')">Copy Native RSS</button>' +
+        "</div>";
+      box.style.display = "block";
+    }
+
     async function checkSite() {
       let target = document.getElementById("url").value.trim();
       if (!target) return setCheckStatus("Paste a Website URL first.");
@@ -223,13 +242,69 @@
       }
       document.getElementById("preview-box").style.display = "none";
 
+      const token = localStorage.getItem("gh_rss_token");
+      if (token) {
+        const reqId = String(Date.now());
+        setCheckStatus("Checking for native RSS first via GitHub Actions (~15–25s)...");
+        try {
+          const disp = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/actions/workflows/preview.yml/dispatches", {
+            method: "POST",
+            headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+            body: JSON.stringify({ ref: "main", inputs: { url: target, request_id: reqId } })
+          });
+          if (!disp.ok) {
+            return setCheckStatus("Check dispatch failed (" + disp.status + "). Check Actions Read/Write permission.");
+          }
+
+          for (let attempt = 0; attempt < 22; attempt++) {
+            await new Promise((r) => setTimeout(r, 4000));
+            const pRes = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/preview.json?t=" + Date.now(), {
+              headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
+            });
+            if (!pRes.ok) continue;
+            const pMeta = await pRes.json();
+            const pClean = pMeta.content.replace(/\n/g, "");
+            const pData = JSON.parse(decodeURIComponent(escape(atob(pClean))));
+            if (String(pData.request_id) !== reqId) continue;
+
+            if (pData.mode === "native" && pData.feed_url) {
+              showNativeFeedFound(pData);
+              setCheckStatus("Native RSS found and saved to native_feeds.json. Skipped scraper setup.");
+              return;
+            }
+
+            if (pData.ok) {
+              applyPreviewToForm({
+                name: pData.name,
+                output: pData.output,
+                container_selector: pData.container_selector,
+                link_selector: pData.link_selector,
+                summary_selector: pData.summary_selector,
+                count: pData.count,
+                source: pData.source + " (no native RSS)",
+                samples: pData.samples
+              });
+              setCheckStatus("No native RSS found. Review the 3 sample titles below, then tap Add Feed.");
+            } else {
+              if (pData.name) document.getElementById("name").value = pData.name;
+              if (pData.output) document.getElementById("output").value = pData.output;
+              setCheckStatus("No native RSS found. Selector check finished: " + (pData.error || "No pattern matched."));
+            }
+            return;
+          }
+          return setCheckStatus("Timed out waiting for preview.json. Try again shortly.");
+        } catch (e) {
+          return setCheckStatus("Check error: " + e.message);
+        }
+      }
+
       const relays = [
         { label: "Relay 1", url: "https://" + RELAY_ONE + "/raw?url=" + encodeURIComponent(target) },
         { label: "Relay 2", url: "https://" + RELAY_TWO + "/v1/proxy?quest=" + encodeURIComponent(target) }
       ];
 
       for (const relay of relays) {
-        setCheckStatus("Checking via " + relay.label + "...");
+        setCheckStatus("No token saved—checking via " + relay.label + "...");
         try {
           const res = await fetchWithTimeout(relay.url, 5000);
           if (!res.ok) continue;
@@ -273,61 +348,11 @@
             return;
           }
         } catch (e) {
-          // Move automatically to next relay or Option B
+          // Move automatically to next relay
         }
       }
 
-      const token = localStorage.getItem("gh_rss_token");
-      if (!token) {
-        return setCheckStatus("Fast relays missed. Save your GitHub token in box 1 to enable GitHub Actions fallback.");
-      }
-
-      const reqId = String(Date.now());
-      setCheckStatus("Relays missed—running GitHub Actions curl_cffi fallback (~20–30s)...");
-      try {
-        const disp = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/actions/workflows/preview.yml/dispatches", {
-          method: "POST",
-          headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
-          body: JSON.stringify({ ref: "main", inputs: { url: target, request_id: reqId } })
-        });
-        if (!disp.ok) {
-          return setCheckStatus("Fallback dispatch failed (" + disp.status + "). Check Actions Read/Write permission.");
-        }
-
-        for (let attempt = 0; attempt < 22; attempt++) {
-          await new Promise((r) => setTimeout(r, 4000));
-          const pRes = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/preview.json?t=" + Date.now(), {
-            headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
-          });
-          if (!pRes.ok) continue;
-          const pMeta = await pRes.json();
-          const pClean = pMeta.content.replace(/\n/g, "");
-          const pData = JSON.parse(decodeURIComponent(escape(atob(pClean))));
-          if (String(pData.request_id) !== reqId) continue;
-
-          if (pData.ok) {
-            applyPreviewToForm({
-              name: pData.name,
-              output: pData.output,
-              container_selector: pData.container_selector,
-              link_selector: pData.link_selector,
-              summary_selector: pData.summary_selector,
-              count: pData.count,
-              source: pData.source + " (GitHub fallback)",
-              samples: pData.samples
-            });
-            setCheckStatus("Ready via GitHub fallback! Review the 3 sample titles below.");
-          } else {
-            if (pData.name) document.getElementById("name").value = pData.name;
-            if (pData.output) document.getElementById("output").value = pData.output;
-            setCheckStatus("Fallback finished: " + (pData.error || "No pattern matched."));
-          }
-          return;
-        }
-        setCheckStatus("GitHub fallback timed out waiting for preview.json. Try again shortly.");
-      } catch (e) {
-        setCheckStatus("Fallback error: " + e.message);
-      }
+      setCheckStatus("Save your GitHub token in box 1 to run native RSS detection first.");
     }
 
     function saveToken() {
