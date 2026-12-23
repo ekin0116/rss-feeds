@@ -13,6 +13,8 @@ with open("feeds.json", "r", encoding="utf-8") as f:
 
 IMPERSONATE_PROFILES = ["chrome124", "chrome120", "safari17_0"]
 
+FEEDS_DIR = "feeds"
+
 AUTO_CANDIDATES = [
     {
         "container_selector": ".entry",
@@ -190,8 +192,8 @@ def extract_pub_date(container):
 def fetch_articles(feed):
     page_html = smart_get(feed["url"], feed.get("headers"))
     soup = BeautifulSoup(page_html, "html.parser")
-    existing = load_existing_items(feed["output"])
-    detected_now = False
+    xml_path = os.path.join(FEEDS_DIR, feed["output"])
+    existing = load_existing_items(xml_path)
 
     if needs_auto(feed.get("name")):
         feed["name"] = detect_site_name(soup, feed["url"])
@@ -302,8 +304,8 @@ def build_rss(feed, articles):
 
     tree = ET.ElementTree(rss)
     ET.indent(tree, space="  ")
-    tree.write(feed["output"], encoding="utf-8", xml_declaration=True)
-
+    os.makedirs(FEEDS_DIR, exist_ok=True)
+    tree.write(os.path.join(FEEDS_DIR, feed["output"]), encoding="utf-8", xml_declaration=True)
 
 if __name__ == "__main__":
     status_report = {
