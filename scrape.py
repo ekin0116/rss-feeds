@@ -92,6 +92,94 @@ def load_saved_selectors():
     except Exception:
         return []
 
+NATIVE_FEEDS_FILE = "native_feeds.json"
+
+FEED_LINK_TYPES = (
+    "application/rss+xml",
+    "application/atom+xml",
+    "application/feed+json",
+    "application/json",
+)
+
+COMMON_FEED_PATHS = (
+    "/feed/",
+    "/feed",
+    "/rss.xml",
+    "/rss",
+    "/atom.xml",
+    "/index.xml",
+    "/feed.xml",
+    "/?feed=rss2",
+)
+
+
+def load_native_feeds():
+    if not os.path.exists(NATIVE_FEEDS_FILE):
+        return {}
+    try:
+        with open(NATIVE_FEEDS_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_native_feeds(registry):
+    with open(NATIVE_FEEDS_FILE, "w", encoding="utf-8") as f:
+        json.dump(registry, f, indent=2, ensure_ascii=False, sort_keys=True)
+        f.write("\n")
+
+
+def looks_like_feed_body(body):
+    head = (body or "").lstrip()[:400].lower()
+    return (
+        head.startswith("<?xml")
+        or "<rss" in head
+        or "<feed" in head
+        or "jsonfeed.org" in head
+    )
+
+
+def find_native_feed(soup, base_url, extra_headers=None):
+    candidates = []
+    for tag in soup.select('link[rel~="alternate"][href]'):
+        link_type = (tag.get("type") or "").lower()
+        if any(ft in link_type for ft in FEED_LINK_TYPES):
+            candidates.append(urljoin(base_url, tag["href"].strip()))
+
+    for path in COMMON_FEED_PATHS:
+        candidates.append(urljoin(base_url, path))
+
+    seen = set()
+    for candidate in candidates:
+        if candidate in seen:
+            continue
+        seen.add(candidate)
+        try:
+            body = smart_get(candidate, extra_headers)
+            if looks_like_feed_body(body):
+                return candidate
+        except Exception:
+            continue
+    return None
+
+
+def record_native_feed(feed, soup, registry):
+    key = feed["output"]
+    existing = registry.get(key)
+    if existing and existing.get("site_url") == feed["url"]:
+        return False
+
+    native_url = find_native_feed(soup, feed["url"], feed.get("headers"))
+    registry[key] = {
+        "name": feed.get("name") or key,
+        "site_url": feed["url"],
+        "feed_url": native_url,
+        "checked_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    }
+    if native_url:
+        print(f"[NATIVE] Found {key} -> {native_url}")
+    return True
+
 def detect_site_name(soup, fallback_url):
     meta = soup.select_one('meta[property="og:site_name"], meta[property="og:title"]')
     raw = (meta.get("content") or "").strip() if meta else ""
@@ -189,7 +277,7 @@ def extract_pub_date(container):
     return None
 
 
-def fetch_articles(feed):
+def fetch_articles(feed, native_registry=None):
     page_html = smart_get(feed["url"], feed.get("headers"))
     soup = BeautifulSoup(page_html, "html.parser")
     xml_path = os.path.join(FEEDS_DIR, feed["output"])
@@ -199,6 +287,9 @@ def fetch_articles(feed):
     if needs_auto(feed.get("name")):
         feed["name"] = detect_site_name(soup, feed["url"])
         detected_now = True
+
+    if native_registry is not None:
+        record_native_feed(feed, soup, native_registry)
 
     if feed.get("single_page_mode"):
         body = soup.select_one(feed.get("content_selector", "main, body"))
@@ -314,11 +405,13 @@ if __name__ == "__main__":
         "feeds": {},
     }
     feeds_changed = False
+    native_registry = load_native_feeds()
+    native_before = json.dumps(native_registry, sort_keys=True)
 
     for feed in FEEDS:
         out = feed["output"]
         try:
-            items, detected_now = fetch_articles(feed)
+            items, detected_now = fetch_articles(feed, native_registry)
             if detected_now:
                 feeds_changed = True
             if items:
@@ -349,6 +442,9 @@ if __name__ == "__main__":
         with open("feeds.json", "w", encoding="utf-8") as f:
             json.dump(FEEDS, f, indent=2)
             f.write("\n")
+
+    if json.dumps(native_registry, sort_keys=True) != native_before:
+        save_native_feeds(native_registry)
 
     with open("status.json", "w", encoding="utf-8") as sf:
         json.dump(status_report, sf, indent=2)
