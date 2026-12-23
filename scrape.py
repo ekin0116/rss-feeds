@@ -72,6 +72,19 @@ def smart_get(url, extra_headers=None):
 def needs_auto(value):
     return not value or str(value).strip().lower() == "auto"
 
+def detect_site_name(soup, fallback_url):
+    meta = soup.select_one('meta[property="og:site_name"], meta[property="og:title"]')
+    raw = (meta.get("content") or "").strip() if meta else ""
+    if not raw and soup.title and soup.title.string:
+        raw = soup.title.string.strip()
+    if raw:
+        for sep in [" | ", " — ", " – ", " - "]:
+            if sep in raw:
+                raw = raw.split(sep)[0].strip()
+                break
+        if raw:
+            return raw[:60]
+    return fallback_url
 
 def detect_selectors(soup, base_url):
     best_rule = None
@@ -161,6 +174,10 @@ def fetch_articles(feed):
     soup = BeautifulSoup(page_html, "html.parser")
     existing = load_existing_items(feed["output"])
     detected_now = False
+
+    if needs_auto(feed.get("name")):
+        feed["name"] = detect_site_name(soup, feed["url"])
+        detected_now = True
 
     if feed.get("single_page_mode"):
         body = soup.select_one(feed.get("content_selector", "main, body"))
