@@ -1,0 +1,9 @@
+{
+  "request_id": "1798015311915",
+  "updated_at": "2026-12-23 08:42 UTC",
+  "ok": false,
+  "url": "https://mitchellh.com/writing",
+  "name": "Mitchell Hashimoto",
+  "output": "mitchell-hashimoto.xml",
+  "error": "No repeating post pattern matched (page may require JavaScript)."
+}
