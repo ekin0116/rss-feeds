@@ -4,13 +4,20 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 04:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:06:29 +0000</lastBuildDate>
     <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
       <description>( space.com )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid>https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
+      <description>( github.com/utmapp )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -48,6 +55,34 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
+      <title>New York governor vetoes threat to the open web</title>
+      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
+      <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
+      <description>( eff.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>We're probably looking at the end of running "stable versions"</title>
+      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
+      <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
+      <description>( utcc.utoronto.ca )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>The bitter lesson is still upon us</title>
+      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
+      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
+      <description>( plicara.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <description>( quantamagazine.org )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
       <title>Clint Eastwood Dead at 96</title>
       <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
       <guid>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
@@ -55,10 +90,10 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>New York governor vetoes threat to the open web</title>
-      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
-      <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
-      <description>( eff.org )</description>
+      <title>Google got Gemini back to the frontier</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+      <description>( blog.google )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
@@ -76,11 +111,18 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Google got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-      <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
-      <description>( blog.google )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+      <title>WLBR is born: help us fund GIMP</title>
+      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
+      <guid>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
+      <description>( gimp.org )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>I love you, William Morris</title>
+      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
+      <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
+      <description>( deadlanguagesociety.com )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
       <title>Blood – Programming Language</title>
@@ -90,10 +132,17 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Linux on Apple Silicon M1-M6</title>
-      <link>https://aurorasilicon.org/</link>
-      <guid>https://aurorasilicon.org/</guid>
-      <description>( aurorasilicon.org )</description>
+      <title>Can decoding dog DNA explain how genes influence personality?</title>
+      <link>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</link>
+      <guid>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</guid>
+      <description>( arizona.edu )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Best book you read in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51008021</link>
+      <guid>https://news.ycombinator.com/item?id=51008021</guid>
+      <description>Ask HN: Best book you read in 2026?</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
@@ -104,25 +153,25 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: AI Labs, are there adults in the room?</title>
-      <link>https://news.ycombinator.com/item?id=51017485</link>
-      <guid>https://news.ycombinator.com/item?id=51017485</guid>
-      <description>Ask HN: AI Labs, are there adults in the room?</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+      <title>The Aurora Beta is here</title>
+      <link>https://aurorasilicon.org/blog/aurora-beta/</link>
+      <guid>https://aurorasilicon.org/blog/aurora-beta/</guid>
+      <description>( aurorasilicon.org )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Best book you read in 2026?</title>
-      <link>https://news.ycombinator.com/item?id=51008021</link>
-      <guid>https://news.ycombinator.com/item?id=51008021</guid>
-      <description>Ask HN: Best book you read in 2026?</description>
+      <title>BOOX Picco</title>
+      <link>https://shop.boox.com/products/picco</link>
+      <guid>https://shop.boox.com/products/picco</guid>
+      <description>( boox.com )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>2027 will be a pivotal year for Rust</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</guid>
-      <description>( smallcultfollowing.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+      <title>Next.js now supports Go route handlers</title>
+      <link>https://nextjs.org/docs/app/api-reference/file-conventions/route-go</link>
+      <guid>https://nextjs.org/docs/app/api-reference/file-conventions/route-go</guid>
+      <description>( nextjs.org )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
       <title>A reconstruction of the 1980s "Rekursiv" object-oriented computer, in FPGA</title>
@@ -132,17 +181,17 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Endometriosis: A cancer-like phenomenon</title>
-      <link>https://www.intechopen.com/chapters/1241764</link>
-      <guid>https://www.intechopen.com/chapters/1241764</guid>
-      <description>( intechopen.com )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+      <title>Andreessen Horowitz has invested in 'nudify' apps and sex chatbots</title>
+      <link>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</link>
+      <guid>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</guid>
+      <description>( ft.com )</description>
+      <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>BOOX Picco</title>
-      <link>https://shop.boox.com/products/picco</link>
-      <guid>https://shop.boox.com/products/picco</guid>
-      <description>( boox.com )</description>
+      <title>Anthropic's Crypto-Notes</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid>https://github.com/anthropics/crypto-notes</guid>
+      <description>( github.com/anthropics )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
@@ -153,34 +202,6 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>I love you, William Morris</title>
-      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
-      <guid>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
-      <description>( deadlanguagesociety.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic's Crypto-Notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid>https://github.com/anthropics/crypto-notes</guid>
-      <description>( github.com/anthropics )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>What made Bell Labs special? (2012) [pdf]</title>
-      <link>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</link>
-      <guid>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</guid>
-      <description>( columbia.edu )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>An update on OpenAI's approach to safety cases</title>
-      <link>https://openai.com/index/openai-safety-cases-update/</link>
-      <guid>https://openai.com/index/openai-safety-cases-update/</guid>
-      <description>( openai.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
       <title>Forgejo source repository compromised by disgruntled contributor</title>
       <link>https://social.anoxinon.de/@Codeberg/117831508891479730</link>
       <guid>https://social.anoxinon.de/@Codeberg/117831508891479730</guid>
@@ -188,31 +209,10 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>My challenge to everyone making TLA+ model checkers</title>
-      <link>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</link>
-      <guid>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</guid>
-      <description>( buttondown.com/hillelwayne )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Melbourne, One Tram Stop at a Time</title>
-      <link>https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/</link>
-      <guid>https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/</guid>
-      <description>( teddyaryono.dev )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bike Around NYC</title>
-      <link>https://bikenyc.netlify.app/</link>
-      <guid>https://bikenyc.netlify.app/</guid>
-      <description>( bikenyc.netlify.app )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>The bitter lesson is still upon us</title>
-      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-      <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
-      <description>( plicara.ai )</description>
+      <title>What made Bell Labs special? (2012) [pdf]</title>
+      <link>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</link>
+      <guid>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</guid>
+      <description>( columbia.edu )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
   </channel>

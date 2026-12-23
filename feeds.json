@@ -43,9 +43,9 @@
     "name": "Dropbox Tech Blog",
     "url": "https://dropbox.tech/",
     "output": "dropbox-tech.xml",
-    "container_selector": "auto",
-    "link_selector": "auto",
-    "summary_selector": "auto",
+    "container_selector": "main li, .content li",
+    "link_selector": "a",
+    "summary_selector": "p, span",
     "full_text": true,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
