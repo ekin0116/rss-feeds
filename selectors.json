@@ -1,0 +1,26 @@
+[
+  {
+    "container_selector": ".entry",
+    "link_selector": "h2 a, h3 a, a",
+    "summary_selector": "p",
+    "hits": 1
+  },
+  {
+    "container_selector": ".athing",
+    "link_selector": ".titleline a",
+    "summary_selector": ".sitebit",
+    "hits": 1
+  },
+  {
+    "container_selector": ".story",
+    "link_selector": ".u-url",
+    "summary_selector": ".domain",
+    "hits": 1
+  },
+  {
+    "container_selector": "main h1, main h2, main h3",
+    "link_selector": "a",
+    "summary_selector": "time, p, span",
+    "hits": 1
+  }
+]
