@@ -294,11 +294,15 @@
           return setCheckStatus("Fallback dispatch failed (" + disp.status + "). Check Actions Read/Write permission.");
         }
 
-        for (let attempt = 0; attempt < 12; attempt++) {
+        for (let attempt = 0; attempt < 22; attempt++) {
           await new Promise((r) => setTimeout(r, 4000));
-          const pRes = await fetch("https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/preview.json?t=" + Date.now());
+          const pRes = await fetch("https://" + API_HOST + "/repos/" + OWNER + "/" + REPO + "/contents/preview.json?t=" + Date.now(), {
+            headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" }
+          });
           if (!pRes.ok) continue;
-          const pData = await pRes.json();
+          const pMeta = await pRes.json();
+          const pClean = pMeta.content.replace(/\n/g, "");
+          const pData = JSON.parse(decodeURIComponent(escape(atob(pClean))));
           if (String(pData.request_id) !== reqId) continue;
 
           if (pData.ok) {
