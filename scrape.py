@@ -104,7 +104,7 @@ def detect_selectors(soup, base_url):
         containers = soup.select(rule["container_selector"])
         seen = set()
         for box in containers:
-            link_tag = box.select_one(rule["link_selector"])
+            link_tag = box if box.name == "a" else box.select_one(rule["link_selector"])
             if not link_tag:
                 continue
             href = (link_tag.get("href") or "").strip()
@@ -228,7 +228,7 @@ def fetch_articles(feed):
     seen_links = set()
 
     for container in soup.select(feed["container_selector"]):
-        link_tag = container.select_one(feed["link_selector"])
+        link_tag = container if container.name == "a" else container.select_one(feed["link_selector"])
         if not link_tag:
             continue
 
