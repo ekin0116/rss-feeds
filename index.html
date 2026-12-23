@@ -49,12 +49,15 @@
     <input id="name" placeholder="Leave blank to auto-detect" />
     <label>Output XML Filename (optional - auto-named if blank)</label>
     <input id="output" placeholder="Leave blank for default .xml" />
-    <label>Container Selector (CSS - leave "auto" to detect)</label>
-    <input id="container" value="auto" />
-    <label>Link Selector (CSS - leave "auto" to detect)</label>
-    <input id="link" value="auto" />
-    <label>Summary Selector (CSS - leave "auto" to detect)</label>
-    <input id="summary" value="auto" />
+    <details style="margin-top: 12px;">
+      <summary style="cursor: pointer; font-size: 13px; color: #94a3b8;">Advanced selectors (auto by default)</summary>
+      <label>Container Selector (CSS - leave "auto" to detect)</label>
+      <input id="container" value="auto" />
+      <label>Link Selector (CSS - leave "auto" to detect)</label>
+      <input id="link" value="auto" />
+      <label>Summary Selector (CSS - leave "auto" to detect)</label>
+      <input id="summary" value="auto" />
+    </details>
     <div class="checkbox-row">
       <input type="checkbox" id="fulltext" checked />
       <label for="fulltext" style="margin:0; color:#f8fafc;">Extract Full Article Text</label>
