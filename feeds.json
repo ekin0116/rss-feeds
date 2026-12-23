@@ -22,7 +22,7 @@
   },
   {
     "name": "PAGASA Daily Weather Forecast",
-    "url": "https://dost.gov.ph",
+    "url": "https://pagasa.dost.gov.ph/weather",
     "output": "pagasa-weather.xml",
     "single_page_mode": true,
     "content_selector": ".daily-weather-forecast, .main-content, main, body",
