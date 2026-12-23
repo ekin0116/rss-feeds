@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 11:11:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:44:28 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -27,11 +27,25 @@
       <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
     </item>
     <item>
+      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <description>quantamagazine.org</description>
+      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
+    </item>
+    <item>
       <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
       <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
       <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
       <description>sebsite.pw</description>
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast ISO Week Date Algorithms</title>
+      <link>https://www.benjoffe.com/fast-iso-week-date</link>
+      <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
+      <description>benjoffe.com</description>
+      <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
       <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
@@ -62,25 +76,11 @@
       <pubDate>Mon, 21 Dec 2026 23:42:17 +0000</pubDate>
     </item>
     <item>
-      <title>Fast ISO Week Date Algorithms</title>
-      <link>https://www.benjoffe.com/fast-iso-week-date</link>
-      <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
-      <description>benjoffe.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
-    </item>
-    <item>
       <title>Executable PNGs for bare-metal Piet programs</title>
       <link>https://goliath32.com/blog/piet.html</link>
       <guid>https://goliath32.com/blog/piet.html</guid>
       <description>goliath32.com</description>
       <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
-      <link>https://www.alexvear.com/blog/dirigo/</link>
-      <guid>https://www.alexvear.com/blog/dirigo/</guid>
-      <description>alexvear.com</description>
-      <pubDate>Tue, 22 Dec 2026 08:33:20 +0000</pubDate>
     </item>
     <item>
       <title>2027 will be a pivotal year for Rust</title>
@@ -90,18 +90,18 @@
       <pubDate>Tue, 22 Dec 2026 08:51:38 +0000</pubDate>
     </item>
     <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <description>quantamagazine.org</description>
-      <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
-    </item>
-    <item>
       <title>Bloom: a (wip) design language for agentic development</title>
       <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
       <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
       <description>smallcultfollowing.com</description>
       <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dirigo: A fast and small Clojure HTTP request router engine</title>
+      <link>https://www.alexvear.com/blog/dirigo/</link>
+      <guid>https://www.alexvear.com/blog/dirigo/</guid>
+      <description>alexvear.com</description>
+      <pubDate>Tue, 22 Dec 2026 08:33:20 +0000</pubDate>
     </item>
     <item>
       <title>The Death of Flash</title>
@@ -132,11 +132,11 @@
       <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
     <item>
-      <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
-      <link>https://libcbench.clickhouse.com/</link>
-      <guid>https://libcbench.clickhouse.com/</guid>
-      <description>libcbench.clickhouse.com</description>
-      <pubDate>Tue, 22 Dec 2026 14:42:13 +0000</pubDate>
+      <title>The Linn Rekursiv Story</title>
+      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
+      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
+      <description>merlintec.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
     </item>
     <item>
       <title>Curl 2026 unwrapped with graphs</title>
@@ -144,6 +144,13 @@
       <guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
       <description>daniel.haxx.se</description>
       <pubDate>Mon, 21 Dec 2026 22:35:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
+      <link>https://libcbench.clickhouse.com/</link>
+      <guid>https://libcbench.clickhouse.com/</guid>
+      <description>libcbench.clickhouse.com</description>
+      <pubDate>Tue, 22 Dec 2026 14:42:13 +0000</pubDate>
     </item>
     <item>
       <title>The Small Website Discoverability Crisis</title>
@@ -160,6 +167,13 @@
       <pubDate>Tue, 22 Dec 2026 16:25:31 +0000</pubDate>
     </item>
     <item>
+      <title>How fair is the lobste.rs' community regarding self-promo? (2025)</title>
+      <link>https://aneeshdurg.me/posts/2025/06/12-lobsters/</link>
+      <guid>https://aneeshdurg.me/posts/2025/06/12-lobsters/</guid>
+      <description>aneeshdurg.me</description>
+      <pubDate>Tue, 22 Dec 2026 22:42:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Lockfree Programming: A Mental Model (2023)</title>
       <link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
       <guid>https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
@@ -172,13 +186,6 @@
       <guid>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</guid>
       <description>I want to write good documentation, how do I become a better technical writer?</description>
       <pubDate>Mon, 21 Dec 2026 04:44:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>How fair is the lobste.rs' community regarding self-promo? (2025)</title>
-      <link>https://aneeshdurg.me/posts/2025/06/12-lobsters/</link>
-      <guid>https://aneeshdurg.me/posts/2025/06/12-lobsters/</guid>
-      <description>aneeshdurg.me</description>
-      <pubDate>Tue, 22 Dec 2026 22:42:34 +0000</pubDate>
     </item>
     <item>
       <title>Using threads and asynchronous exceptions to solve AoC1.1</title>
@@ -207,13 +214,6 @@
       <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
       <description>blogs.igalia.com</description>
       <pubDate>Mon, 21 Dec 2026 04:14:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>How well does your favorite database simplify a WHERE filter?</title>
-      <link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
-      <guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
-      <description>theconsensus.dev</description>
-      <pubDate>Mon, 21 Dec 2026 08:10:09 +0000</pubDate>
     </item>
   </channel>
 </rss>

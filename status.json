@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23 11:09 UTC",
+  "last_run": "2026-12-23 12:44 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
@@ -10,8 +10,8 @@
       "message": "OK (30 items)"
     },
     "pagasa-weather.xml": {
-      "ok": false,
-      "message": "ERROR: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-error"
+      "ok": true,
+      "message": "OK (1 items)"
     },
     "lobsters.xml": {
       "ok": true,
