@@ -38,7 +38,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "actions-bot@example.com"
             git add "*.xml" status.json feeds.json
-            git diff --staged --quiet || (git commit -m "Update RSS feeds" && git pull --rebase && git push)
+            git diff --staged --quiet || (git commit -m "Update RSS feeds" && git pull --rebase -X ours && git push)
           else
             echo "No XML files generated to commit."
           fi
