@@ -448,7 +448,7 @@
       const list = document.getElementById("feed-list");
       list.innerHTML = "";
       currentFeeds.forEach((f, idx) => {
-        const rawUrl = "https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/" + f.output;
+        const rawUrl = "https://" + RAW_HOST + "/" + OWNER + "/" + REPO + "/main/feeds/" + f.output;
         const st = statusMap[f.output];
         let badgeHtml = '<span class="badge pending">Pending run...</span>';
         if (st) {
