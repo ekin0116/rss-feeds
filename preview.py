@@ -2,7 +2,7 @@ import datetime
 import json
 import os
 import re
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 from bs4 import BeautifulSoup
 from curl_cffi import requests
 
@@ -31,15 +31,29 @@ BUILTIN_CANDIDATES = [
 
 IMPERSONATE_PROFILES = ["chrome124", "chrome120", "safari17_0"]
 
-def smart_get(url):
+def smart_get(url, extra_headers=None):
     last_err = None
     for profile in IMPERSONATE_PROFILES:
         try:
-            resp = requests.get(url, impersonate=profile, timeout=25)
+            resp = requests.get(
+                url,
+                impersonate=profile,
+                headers=extra_headers or {},
+                timeout=12,
+            )
             resp.raise_for_status()
             return resp.text
         except Exception as e:
             last_err = e
+
+    relay_url = os.environ.get("CF_RELAY_URL", "").strip().rstrip("/")
+    relay_key = os.environ.get("CF_RELAY_KEY", "").strip()
+    if relay_url and relay_key:
+        proxied = f"{relay_url}/?key={quote(relay_key, safe='')}&url={quote(url, safe='')}"
+        resp = requests.get(proxied, timeout=30)
+        resp.raise_for_status()
+        return resp.text
+
     raise last_err
 
 def load_saved_selectors():
