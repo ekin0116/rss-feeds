@@ -13,15 +13,22 @@ from scrape import (
 )
 
 
+def normalize_url(raw_url: str) -> str:
+    url = raw_url.strip()
+    if not url.startswith(("http://", "https://")):
+        url = f"https://{url}"
+    return url
+
+
 def make_site_key(url: str) -> str:
-    parsed = urlparse(url.strip())
+    parsed = urlparse(url)
     host = parsed.netloc.lower().removeprefix("www.")
     path = parsed.path.rstrip("/")
     return f"{host}{path}" if path else host
 
 
-def check_site(site_url: str, extra_headers=None) -> dict:
-    site_url = site_url.strip()
+def check_site(raw_url: str, extra_headers=None) -> dict:
+    site_url = normalize_url(raw_url)
     page_html = smart_get(site_url, extra_headers)
     soup = BeautifulSoup(page_html, "html.parser")
     site_name = detect_site_name(soup, site_url)
@@ -62,5 +69,8 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python check_site.py <site_url>")
         sys.exit(1)
+
     result = check_site(sys.argv[1])
     print(json.dumps(result, indent=2, ensure_ascii=False))
+    if result["mode"] == "scrape":
+        sys.exit(2)
