@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 08:45:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:21:04 +0000</lastBuildDate>
     <item>
       <title>The Rising Cost of Securing hyper</title>
       <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
@@ -97,6 +97,13 @@
       <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
     </item>
     <item>
+      <title>Bloom: a (wip) design language for agentic development</title>
+      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
+      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
+      <description>smallcultfollowing.com</description>
+      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
+    </item>
+    <item>
       <title>Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements</title>
       <link>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</link>
       <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
@@ -104,18 +111,18 @@
       <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
     </item>
     <item>
-      <title>Only 1024 bytes to reveal your character encoding</title>
-      <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
-      <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
-      <description>pawelgrzybek.com</description>
-      <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
-    </item>
-    <item>
       <title>Jiggle physics in Excel</title>
       <link>https://www.youtube.com/watch?v=2v4gI2tIaNg</link>
       <guid>https://www.youtube.com/watch?v=2v4gI2tIaNg</guid>
       <description>youtube.com</description>
       <pubDate>Tue, 22 Dec 2026 13:23:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Only 1024 bytes to reveal your character encoding</title>
+      <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
+      <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
+      <description>pawelgrzybek.com</description>
+      <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
     <item>
       <title>libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms</title>
@@ -137,13 +144,6 @@
       <guid>https://www.marginalia.nu/log/19-website-discoverability-crisis</guid>
       <description>marginalia.nu</description>
       <pubDate>Tue, 22 Dec 2026 02:52:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
     </item>
     <item>
       <title>tufazip: Learning to Compress a Billion Bytes of Wikipedia</title>

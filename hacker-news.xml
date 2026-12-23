@@ -4,7 +4,14 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 23 Dec 2026 08:43:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:19:34 +0000</lastBuildDate>
+    <item>
+      <title>Moonshot Kimi 3.2 Flash</title>
+      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
+      <guid>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
+      <description>( kimi.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
     <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
@@ -27,10 +34,10 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Moonshot Kimi 3.2 Flash</title>
-      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
-      <guid>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
-      <description>( kimi.ai )</description>
+      <title>Microsoft's 1.4B Buildings</title>
+      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
+      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
+      <description>( marksblogg.com )</description>
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
@@ -48,10 +55,17 @@
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft's 1.4B Buildings</title>
-      <link>https://tech.marksblogg.com/ms-buildings-2026-11.html</link>
-      <guid>https://tech.marksblogg.com/ms-buildings-2026-11.html</guid>
-      <description>( marksblogg.com )</description>
+      <title>Using GitHub from IPv6-only hosts</title>
+      <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
+      <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
+      <description>( bitblueten.de )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Targeted model compression leads to compute multipliers</title>
+      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
+      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
+      <description>( doubleai.com )</description>
       <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
@@ -62,17 +76,17 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid>https://news.ycombinator.com/item?id=51016411</guid>
-      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
       <title>The bitter lesson is still upon us</title>
       <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
       <guid>https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
       <description>( plicara.ai )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid>https://news.ycombinator.com/item?id=51016411</guid>
+      <description>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
@@ -83,32 +97,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid>https://www.doubleai.com/research/compression-and-mechanistic-intervention</guid>
-      <description>( doubleai.com )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
-    </item>
-    <item>
       <title>Google got Gemini back to the frontier</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
       <guid>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
       <description>( blog.google )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>New York governor vetoes threat to the open web</title>
-      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
-      <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
-      <description>( eff.org )</description>
-      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using GitHub from IPv6-only hosts</title>
-      <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
-      <guid>https://bitblueten.de/posts/2026-01-24-github-ipv6/</guid>
-      <description>( bitblueten.de )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
       <title>Happy Birthday, London Underground</title>
@@ -118,18 +111,32 @@
       <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
     <item>
+      <title>New York governor vetoes threat to the open web</title>
+      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
+      <guid>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
+      <description>( eff.org )</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
+      <link>https://random.earth/</link>
+      <guid>https://random.earth/</guid>
+      <description>( random.earth )</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
+      <link>https://github.com/otthe/elda</link>
+      <guid>https://github.com/otthe/elda</guid>
+      <description>( github.com/otthe )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+    </item>
+    <item>
       <title>We're probably looking at the end of running "stable versions"</title>
       <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
       <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
       <description>( utcc.utoronto.ca )</description>
       <pubDate>Wed, 23 Dec 2026 06:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clint Eastwood Dead at 96</title>
-      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
-      <guid>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
-      <description>( nytimes.com )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
       <title>Ask HN: Best book you read in 2026?</title>
@@ -139,18 +146,25 @@
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
     </item>
     <item>
+      <title>Clint Eastwood Dead at 96</title>
+      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
+      <guid>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
+      <description>( nytimes.com )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
+      <link>https://news.ycombinator.com/item?id=51020354</link>
+      <guid>https://news.ycombinator.com/item?id=51020354</guid>
+      <description>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Blood – Programming Language</title>
       <link>https://github.com/anomalyco/blood</link>
       <guid>https://github.com/anomalyco/blood</guid>
       <description>( github.com/anomalyco )</description>
       <pubDate>Tue, 22 Dec 2026 22:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tiny Hat Linux – the new distro for old computers</title>
-      <link>https://github.com/xyproto/tinyhat</link>
-      <guid>https://github.com/xyproto/tinyhat</guid>
-      <description>( github.com/xyproto )</description>
-      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
@@ -167,25 +181,18 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>New samples for Microsoft Palladium 23 years too late</title>
-      <link>https://strangequery.com/jasonw/palladium/</link>
-      <guid>https://strangequery.com/jasonw/palladium/</guid>
-      <description>( strangequery.com )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+      <title>Tiny Hat Linux – the new distro for old computers</title>
+      <link>https://github.com/xyproto/tinyhat</link>
+      <guid>https://github.com/xyproto/tinyhat</guid>
+      <description>( github.com/xyproto )</description>
+      <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
-      <link>https://github.com/otthe/elda</link>
-      <guid>https://github.com/otthe/elda</guid>
-      <description>( github.com/otthe )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera</title>
-      <link>https://github.com/walterjansma/umi-101</link>
-      <guid>https://github.com/walterjansma/umi-101</guid>
-      <description>( github.com/walterjansma )</description>
-      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
+      <title>Tell HN: Claude Is Stopping My Everything</title>
+      <link>https://news.ycombinator.com/item?id=51019938</link>
+      <guid>https://news.ycombinator.com/item?id=51019938</guid>
+      <description>Tell HN: Claude Is Stopping My Everything</description>
+      <pubDate>Wed, 23 Dec 2026 09:19:34 +0000</pubDate>
     </item>
     <item>
       <title>I love you, William Morris</title>
@@ -195,11 +202,11 @@
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
     </item>
     <item>
-      <title>Finding Shakespeare in a Haystack</title>
-      <link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
-      <guid>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</guid>
-      <description>( resobscura.substack.com )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
+      <title>Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera</title>
+      <link>https://github.com/walterjansma/umi-101</link>
+      <guid>https://github.com/walterjansma/umi-101</guid>
+      <description>( github.com/walterjansma )</description>
+      <pubDate>Wed, 23 Dec 2026 08:43:44 +0000</pubDate>
     </item>
     <item>
       <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
@@ -207,13 +214,6 @@
       <guid>https://tellviolet.com/</guid>
       <description>( tellviolet.com )</description>
       <pubDate>Wed, 23 Dec 2026 04:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Osaka Castle spent 266 years without a keep</title>
-      <link>https://jivx.com/castles</link>
-      <guid>https://jivx.com/castles</guid>
-      <description>( jivx.com )</description>
-      <pubDate>Wed, 23 Dec 2026 07:18:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
