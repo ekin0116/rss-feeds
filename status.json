@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-23 14:15 UTC",
+  "last_run": "2026-12-23 14:26 UTC",
   "feeds": {
     "simon-willison.xml": {
-      "ok": false,
-      "message": "ERROR: cannot access local variable 'detected_now' where it is not associated with a value"
+      "ok": true,
+      "message": "OK (1 items)"
     },
     "hacker-news.xml": {
-      "ok": false,
-      "message": "ERROR: cannot access local variable 'detected_now' where it is not associated with a value"
+      "ok": true,
+      "message": "OK (30 items)"
     },
     "pagasa-weather.xml": {
       "ok": true,
       "message": "OK (1 items)"
     },
     "lobsters.xml": {
-      "ok": false,
-      "message": "ERROR: cannot access local variable 'detected_now' where it is not associated with a value"
+      "ok": true,
+      "message": "OK (25 items)"
     },
     "dropbox-tech.xml": {
-      "ok": false,
-      "message": "ERROR: cannot access local variable 'detected_now' where it is not associated with a value"
+      "ok": true,
+      "message": "OK (26 items)"
     },
     "mitchell-hashimoto.xml": {
-      "ok": false,
-      "message": "ERROR: cannot access local variable 'detected_now' where it is not associated with a value"
+      "ok": true,
+      "message": "OK (30 items)"
     }
   }
 }

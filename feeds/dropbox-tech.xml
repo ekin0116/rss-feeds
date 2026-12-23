@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Dropbox Tech Blog</title>
+    <link>https://dropbox.tech/</link>
+    <description>Automated RSS feed for Dropbox Tech Blog</description>
+    <lastBuildDate>Wed, 23 Dec 2026 14:26:39 +0000</lastBuildDate>
+    <item>
+      <title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
+      <link>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</link>
+      <guid>https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi</guid>
+      <description>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI-assisted development helped us build the new Dropbox experience</title>
+      <link>https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience</link>
+      <guid>https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience</guid>
+      <description>How AI-assisted development helped us build the new Dropbox experience</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>How two engineer side projects became the agent taking action inside Dropbox</title>
+      <link>https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox</link>
+      <guid>https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox</guid>
+      <description>How two engineer side projects became the agent taking action inside Dropbox</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI Protected helps creators share their work with an invisible watermark</title>
+      <link>https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</link>
+      <guid>https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark</guid>
+      <description>How AI Protected helps creators share their work with an invisible watermark</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evolving our calendar assistant Reclaim to be AI-native without starting over</title>
+      <link>https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native</link>
+      <guid>https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native</guid>
+      <description>Evolving our calendar assistant Reclaim to be AI-native without starting over</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dropbox CTO Ali Dasdan on moving from AI adoption to transformation</title>
+      <link>https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale</link>
+      <guid>https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale</guid>
+      <description>Dropbox CTO Ali Dasdan on moving from AI adoption to transformation</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing our new Dropbox API documentation</title>
+      <link>https://dropbox.tech/developers/new-dropbox-api-documentation</link>
+      <guid>https://dropbox.tech/developers/new-dropbox-api-documentation</guid>
+      <description>Introducing our new Dropbox API documentation</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Customizing scopes in the OAuth app authorization flow</title>
+      <link>https://dropbox.tech/developers/customizing-scopes-in-oauth-flow</link>
+      <guid>https://dropbox.tech/developers/customizing-scopes-in-oauth-flow</guid>
+      <description>Customizing scopes in the OAuth app authorization flow</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dropbox API server root certificate changes coming in 2026</title>
+      <link>https://dropbox.tech/developers/api-server-certificate-changes</link>
+      <guid>https://dropbox.tech/developers/api-server-certificate-changes</guid>
+      <description>Dropbox API server root certificate changes coming in 2026</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fighting the forces of clock skew when syncing password payloads</title>
+      <link>https://dropbox.tech/application/dropbox-passwords-clock-skew-payload-sync-merge</link>
+      <guid>https://dropbox.tech/application/dropbox-passwords-clock-skew-payload-sync-merge</guid>
+      <description>Fighting the forces of clock skew when syncing password payloads</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Dropbox Replay keeps everyone in sync</title>
+      <link>https://dropbox.tech/application/how-dropbox-replay-keeps-everyone-in-sync</link>
+      <guid>https://dropbox.tech/application/how-dropbox-replay-keeps-everyone-in-sync</guid>
+      <description>How Dropbox Replay keeps everyone in sync</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why we built a custom Rust library for Capture</title>
+      <link>https://dropbox.tech/application/why-we-built-a-custom-rust-library-for-capture</link>
+      <guid>https://dropbox.tech/application/why-we-built-a-custom-rust-library-for-capture</guid>
+      <description>Why we built a custom Rust library for Capture</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we reduced the size of our JavaScript bundles by 33%</title>
+      <link>https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent</link>
+      <guid>https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent</guid>
+      <description>How we reduced the size of our JavaScript bundles by 33%</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investigating the impact of HTTP3 on network latency for search</title>
+      <link>https://dropbox.tech/frontend/investigating-the-impact-of-http3-on-network-latency-for-search</link>
+      <guid>https://dropbox.tech/frontend/investigating-the-impact-of-http3-on-network-latency-for-search</guid>
+      <description>Investigating the impact of HTTP3 on network latency for search</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Edison is helping us build a faster, more powerful Dropbox on the web</title>
+      <link>https://dropbox.tech/frontend/edison-webserver-a-faster-more-powerful-dropbox-on-the-web</link>
+      <guid>https://dropbox.tech/frontend/edison-webserver-a-faster-more-powerful-dropbox-on-the-web</guid>
+      <description>How Edison is helping us build a faster, more powerful Dropbox on the web</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Improving infrastructure efficiency for growing demand in the age of AI</title>
+      <link>https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai</link>
+      <guid>https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai</guid>
+      <description>Improving infrastructure efficiency for growing demand in the age of AI</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>How our universal content processing platform Riviera evolved for AI and beyond</title>
+      <link>https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond</link>
+      <guid>https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond</guid>
+      <description>How our universal content processing platform Riviera evolved for AI and beyond</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Improving storage efficiency in Magic Pocket, our immutable blob store</title>
+      <link>https://dropbox.tech/infrastructure/improving-storage-efficiency-in-magic-pocket-our-immutable-blob-store</link>
+      <guid>https://dropbox.tech/infrastructure/improving-storage-efficiency-in-magic-pocket-our-immutable-blob-store</guid>
+      <description>Improving storage efficiency in Magic Pocket, our immutable blob store</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Focus, a new open source Gradle plugin</title>
+      <link>https://dropbox.tech/mobile/introducing-focus-a-new-open-source-gradle-plugin</link>
+      <guid>https://dropbox.tech/mobile/introducing-focus-a-new-open-source-gradle-plugin</guid>
+      <description>Introducing Focus, a new open source Gradle plugin</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making camera uploads for Android faster and more reliable</title>
+      <link>https://dropbox.tech/mobile/making-camera-uploads-for-android-faster-and-more-reliable</link>
+      <guid>https://dropbox.tech/mobile/making-camera-uploads-for-android-faster-and-more-reliable</guid>
+      <description>Making camera uploads for Android faster and more reliable</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Detecting memory leaks in Android applications</title>
+      <link>https://dropbox.tech/mobile/detecting-memory-leaks-in-android-applications</link>
+      <guid>https://dropbox.tech/mobile/detecting-memory-leaks-in-android-applications</guid>
+      <description>Detecting memory leaks in Android applications</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Testing cookie behavior across hundreds of web surfaces with our in-house auditor</title>
+      <link>https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces</link>
+      <guid>https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces</guid>
+      <description>Testing cookie behavior across hundreds of web surfaces with our in-house auditor</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Dropbox uses MCP and Dash to close the design-to-code security gap</title>
+      <link>https://dropbox.tech/security/dropbox-mcp-dash-design-code-security</link>
+      <guid>https://dropbox.tech/security/dropbox-mcp-dash-design-code-security</guid>
+      <description>How Dropbox uses MCP and Dash to close the design-to-code security gap</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making file encryption fast and secure for teams with advanced key management</title>
+      <link>https://dropbox.tech/security/file-encryption-teams-advanced-key-management</link>
+      <guid>https://dropbox.tech/security/file-encryption-teams-advanced-key-management</guid>
+      <description>Making file encryption fast and secure for teams with advanced key management</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beyond code generation: rethinking engineering productivity in the age of AI agents</title>
+      <link>https://dropbox.tech/culture/beyond-code-generation-rethinking-engineering-productivity-in-the-age-of-ai-agents</link>
+      <guid>https://dropbox.tech/culture/beyond-code-generation-rethinking-engineering-productivity-in-the-age-of-ai-agents</guid>
+      <description>Beyond code generation: rethinking engineering productivity in the age of AI agents</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Insights from our executive roundtable on AI and engineering productivity</title>
+      <link>https://dropbox.tech/culture/insights-from-our-executive-roundtable-on-ai-and-engineering-productivity</link>
+      <guid>https://dropbox.tech/culture/insights-from-our-executive-roundtable-on-ai-and-engineering-productivity</guid>
+      <description>Insights from our executive roundtable on AI and engineering productivity</description>
+      <pubDate>Wed, 23 Dec 2026 14:26:39 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
