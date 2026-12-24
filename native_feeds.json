@@ -40,5 +40,11 @@
     "feed_url": "https://simonwillison.net/atom/everything/",
     "name": "Simon Willison Weblog",
     "site_url": "https://simonwillison.net"
+  },
+  "simonwillison.net": {
+    "checked_at": "2026-12-24 02:00 UTC",
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "name": "Simon Willison’s Weblog",
+    "site_url": "https://simonwillison.net"
   }
 }

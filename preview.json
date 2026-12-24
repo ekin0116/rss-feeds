@@ -1,9 +1,10 @@
 {
-  "request_id": "1798077246607",
-  "updated_at": "2026-12-24 01:55 UTC",
-  "ok": false,
-  "url": "https://pagasa.dost.gov.ph/weather#daily-weather-forecast",
-  "name": "PAGASA",
-  "output": "pagasa.xml",
-  "error": "No repeating post pattern matched (page may require JavaScript)."
+  "mode": "native",
+  "key": "simonwillison.net",
+  "name": "Simon Willison’s Weblog",
+  "site_url": "https://simonwillison.net",
+  "feed_url": "https://simonwillison.net/atom/everything/",
+  "request_id": "1798077604020",
+  "ok": true,
+  "message": "Native RSS found: https://simonwillison.net/atom/everything/"
 }
