@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24 01:56 UTC",
+  "last_run": "2026-12-24 01:59 UTC",
   "feeds": {
     "simon-willison.xml": {
       "ok": true,
@@ -36,12 +36,6 @@
       "site_url": "https://mitchellh.com/writing",
       "native_checked": true,
       "message": "OK (30 items)"
-    },
-    "pagasa.xml": {
-      "ok": false,
-      "site_url": "https://pagasa.dost.gov.ph/weather#daily-weather-forecast",
-      "native_checked": true,
-      "message": "WARN: 0 articles matched (auto-detect failed; set selectors manually)"
     }
   }
 }

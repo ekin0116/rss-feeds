@@ -4,7 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:59:26 +0000</lastBuildDate>
     <item>
       <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
       <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
@@ -13,18 +13,18 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B</title>
-      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</link>
-      <guid>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</guid>
-      <description>( huggingface.co )</description>
-      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
-    </item>
-    <item>
       <title>We are entering the software singularity</title>
       <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
       <guid>https://borischerny.com/ai/2026/12/21/software-singularity.html</guid>
       <description>( borischerny.com )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B</title>
+      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</link>
+      <guid>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</guid>
+      <description>( huggingface.co )</description>
+      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
       <title>Shellvetica</title>
@@ -41,18 +41,18 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
-      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
-      <guid>https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
-      <description>( adriankrebs.ch )</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
-    </item>
-    <item>
       <title>Neon vs. Opus: we measured what benchmarks can't tell you</title>
       <link>https://devin.ai/blog/neon-vs-opus</link>
       <guid>https://devin.ai/blog/neon-vs-opus</guid>
       <description>( devin.ai )</description>
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid>https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+      <description>( adriankrebs.ch )</description>
+      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
       <title>DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</title>
@@ -132,6 +132,13 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
+      <title>Where the joules go in verified code: Rattle's zlib, measured</title>
+      <link>https://chakibbelgaid.com/writing/rattle-zlib-energy/</link>
+      <guid>https://chakibbelgaid.com/writing/rattle-zlib-energy/</guid>
+      <description>( chakibbelgaid.com )</description>
+      <pubDate>Thu, 24 Dec 2026 01:59:26 +0000</pubDate>
+    </item>
+    <item>
       <title>What happened to SkyMall's IP addresses?</title>
       <link>https://quin.fyi/posts/skymall.html</link>
       <guid>https://quin.fyi/posts/skymall.html</guid>
@@ -153,17 +160,17 @@
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Ironies of Automation [pdf]</title>
-      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
-      <guid>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</guid>
-      <description>( ckrybus.com )</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
-    </item>
-    <item>
       <title>The Technobenedictine Way</title>
       <link>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</link>
       <guid>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</guid>
       <description>( longnow.org )</description>
+      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ironies of Automation [pdf]</title>
+      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
+      <guid>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</guid>
+      <description>( ckrybus.com )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
@@ -207,13 +214,6 @@
       <guid>https://www.oled-info.com/oled-inkjet-printing</guid>
       <description>( oled-info.com )</description>
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Books where one page holds what took you years to learn?</title>
-      <link>https://news.ycombinator.com/item?id=51028704</link>
-      <guid>https://news.ycombinator.com/item?id=51028704</guid>
-      <description>Ask HN: Books where one page holds what took you years to learn?</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
