@@ -4,27 +4,13 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:26:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:56:03 +0000</lastBuildDate>
     <item>
       <title>What the hell happened to SkyMall's IP addresses?</title>
       <link>https://quin.fyi/posts/skymall.html</link>
       <guid>https://quin.fyi/posts/skymall.html</guid>
       <description>quin.fyi</description>
       <pubDate>Wed, 23 Dec 2026 11:31:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Please just email me security reports</title>
-      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
-      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
-      <description>Please just email me security reports</description>
-      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Radicle 1.11.0</title>
-      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
-      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
-      <description>radicle.dev</description>
-      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
     </item>
     <item>
       <title>The Shellvetica Font Operating System</title>
@@ -34,11 +20,32 @@
       <pubDate>Wed, 23 Dec 2026 14:00:34 +0000</pubDate>
     </item>
     <item>
+      <title>Radicle 1.11.0</title>
+      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
+      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
+      <description>radicle.dev</description>
+      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Please just email me security reports</title>
+      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
+      <description>Please just email me security reports</description>
+      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
+    </item>
+    <item>
       <title>Migrating off Gmail in 14 easy steps</title>
       <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
       <guid>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</guid>
       <description>leahneukirchen.org</description>
       <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Predictive store forwarding on Zen 3</title>
+      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
+      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
+      <description>hexrat.cc</description>
+      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
     </item>
     <item>
       <title>The Rising Cost of Securing hyper</title>
@@ -48,11 +55,11 @@
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
     </item>
     <item>
-      <title>Predictive store forwarding on Zen 3</title>
-      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
-      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
-      <description>hexrat.cc</description>
-      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+      <title>Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <description>pagedout.institute</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
     </item>
     <item>
       <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
@@ -76,6 +83,13 @@
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
     </item>
     <item>
+      <title>Standing on the shoulders of giants</title>
+      <link>https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/</link>
+      <guid>https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/</guid>
+      <description>paulox.net</description>
+      <pubDate>Wed, 23 Dec 2026 19:45:53 +0000</pubDate>
+    </item>
+    <item>
       <title>AI in programming languages theory: a position paper</title>
       <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
       <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
@@ -83,11 +97,11 @@
       <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
     </item>
     <item>
-      <title>Paged Out! Issue #10</title>
-      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
-      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
-      <description>pagedout.institute</description>
-      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
+      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
+      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
+      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
+      <description>arstechnica.com</description>
+      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
     </item>
     <item>
       <title>Executable PNGs for bare-metal Piet programs</title>
@@ -111,18 +125,18 @@
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
+      <title>Tree biasing in the Fidget bytecode interpreter</title>
+      <link>https://mattkeeter.com/blog/2026-12-22-tree-biasing</link>
+      <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
+      <description>mattkeeter.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
+    </item>
+    <item>
       <title>The Linn Rekursiv Story</title>
       <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
       <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
       <description>merlintec.com</description>
       <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
-      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
-      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
-      <description>arstechnica.com</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
     </item>
     <item>
       <title>Bloom: a (wip) design language for agentic development</title>
@@ -139,13 +153,6 @@
       <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
     <item>
-      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
-      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>vectorware.com</description>
-      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating Pangram's false positives and building my own AI detector</title>
       <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
       <guid>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</guid>
@@ -153,11 +160,25 @@
       <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
     </item>
     <item>
+      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
+      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>vectorware.com</description>
+      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
+    </item>
+    <item>
       <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
       <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
       <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
       <description>alastair.is</description>
       <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>If You Give a Module a Subtype</title>
+      <link>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</link>
+      <guid>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</guid>
+      <description>blog.polybdenum.com</description>
+      <pubDate>Wed, 23 Dec 2026 19:50:45 +0000</pubDate>
     </item>
     <item>
       <title>The Joy of Missing Out</title>
@@ -193,27 +214,6 @@
       <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
       <description>pawelgrzybek.com</description>
       <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements</title>
-      <link>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</link>
-      <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
-      <description>futhark-lang.org</description>
-      <pubDate>Tue, 22 Dec 2026 11:10:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Death of Flash</title>
-      <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
-      <guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
-      <description>selfawaresoup.com</description>
-      <pubDate>Mon, 21 Dec 2026 17:11:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tree biasing in the Fidget bytecode interpreter</title>
-      <link>https://mattkeeter.com/blog/2026-12-22-tree-biasing</link>
-      <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
-      <description>mattkeeter.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
