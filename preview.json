@@ -1,10 +1,9 @@
 {
-  "mode": "native",
-  "key": "kinsta.com",
-  "name": "Kinsta®",
-  "site_url": "https://kinsta.com",
-  "feed_url": "https://kinsta.com/feed/",
-  "request_id": "1798045503380",
-  "ok": true,
-  "message": "Native RSS found: https://kinsta.com/feed/"
+  "request_id": "1798077246607",
+  "updated_at": "2026-12-24 01:55 UTC",
+  "ok": false,
+  "url": "https://pagasa.dost.gov.ph/weather#daily-weather-forecast",
+  "name": "PAGASA",
+  "output": "pagasa.xml",
+  "error": "No repeating post pattern matched (page may require JavaScript)."
 }
