@@ -60,5 +60,16 @@
     "full_text": true,
     "content_selector": "article, .entry-content, .post-content, main",
     "max_items": 30
+  },
+  {
+    "name": "PAGASA",
+    "url": "https://pagasa.dost.gov.ph/weather#daily-weather-forecast",
+    "output": "pagasa.xml",
+    "container_selector": "auto",
+    "link_selector": "auto",
+    "summary_selector": "auto",
+    "full_text": true,
+    "content_selector": "article, .entry-content, .post-content, main",
+    "max_items": 30
   }
 ]
