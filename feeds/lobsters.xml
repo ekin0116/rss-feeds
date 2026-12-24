@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:59:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:09:39 +0000</lastBuildDate>
     <item>
       <title>What the hell happened to SkyMall's IP addresses?</title>
       <link>https://quin.fyi/posts/skymall.html</link>
@@ -41,6 +41,13 @@
       <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
     </item>
     <item>
+      <title>Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <description>pagedout.institute</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
+    </item>
+    <item>
       <title>Predictive store forwarding on Zen 3</title>
       <link>https://hexrat.cc/pages/blog/2026_12_23</link>
       <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
@@ -53,13 +60,6 @@
       <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
       <description>seanmonstar.com</description>
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Paged Out! Issue #10</title>
-      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
-      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
-      <description>pagedout.institute</description>
-      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
     </item>
     <item>
       <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
@@ -81,6 +81,13 @@
       <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
       <description>sebsite.pw</description>
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>If You Give a Module a Subtype</title>
+      <link>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</link>
+      <guid>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</guid>
+      <description>blog.polybdenum.com</description>
+      <pubDate>Wed, 23 Dec 2026 19:50:45 +0000</pubDate>
     </item>
     <item>
       <title>Standing on the shoulders of giants</title>
@@ -118,6 +125,13 @@
       <pubDate>Wed, 23 Dec 2026 06:49:15 +0000</pubDate>
     </item>
     <item>
+      <title>Super VGA and the edge of yesterday</title>
+      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</link>
+      <guid>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</guid>
+      <description>bumbershootsoft.wordpress.com</description>
+      <pubDate>Wed, 23 Dec 2026 21:27:20 +0000</pubDate>
+    </item>
+    <item>
       <title>Fast ISO Week Date Algorithms</title>
       <link>https://www.benjoffe.com/fast-iso-week-date</link>
       <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
@@ -125,18 +139,25 @@
       <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
     </item>
     <item>
-      <title>Tree biasing in the Fidget bytecode interpreter</title>
-      <link>https://mattkeeter.com/blog/2026-12-22-tree-biasing</link>
-      <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
-      <description>mattkeeter.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
-    </item>
-    <item>
       <title>The Linn Rekursiv Story</title>
       <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
       <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
       <description>merlintec.com</description>
       <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
+      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>vectorware.com</description>
+      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tree biasing in the Fidget bytecode interpreter</title>
+      <link>https://mattkeeter.com/blog/2026-12-22-tree-biasing</link>
+      <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
+      <description>mattkeeter.com</description>
+      <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
     </item>
     <item>
       <title>Bloom: a (wip) design language for agentic development</title>
@@ -160,25 +181,11 @@
       <pubDate>Tue, 22 Dec 2026 04:13:44 +0000</pubDate>
     </item>
     <item>
-      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
-      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>vectorware.com</description>
-      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
-    </item>
-    <item>
       <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
       <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
       <guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
       <description>alastair.is</description>
       <pubDate>Mon, 21 Dec 2026 18:26:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>If You Give a Module a Subtype</title>
-      <link>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</link>
-      <guid>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html</guid>
-      <description>blog.polybdenum.com</description>
-      <pubDate>Wed, 23 Dec 2026 19:50:45 +0000</pubDate>
     </item>
     <item>
       <title>The Joy of Missing Out</title>
@@ -207,13 +214,6 @@
       <guid>https://www.youtube.com/watch?v=2v4gI2tIaNg</guid>
       <description>youtube.com</description>
       <pubDate>Tue, 22 Dec 2026 13:23:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Only 1024 bytes to reveal your character encoding</title>
-      <link>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</link>
-      <guid>https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/</guid>
-      <description>pawelgrzybek.com</description>
-      <pubDate>Tue, 22 Dec 2026 13:15:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

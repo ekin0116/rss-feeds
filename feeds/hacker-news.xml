@@ -4,14 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:59:26 +0000</lastBuildDate>
-    <item>
-      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
-      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
-      <guid>https://micjm.com/blog/opus-5.6-most-condescending/</guid>
-      <description>( micjm.com )</description>
-      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 04:09:34 +0000</lastBuildDate>
     <item>
       <title>We are entering the software singularity</title>
       <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
@@ -20,18 +13,25 @@
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B</title>
-      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</link>
-      <guid>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</guid>
-      <description>( huggingface.co )</description>
-      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Shellvetica</title>
       <link>https://eieio.games/shellvetica/</link>
       <guid>https://eieio.games/shellvetica/</guid>
       <description>( eieio.games )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>The PalmPilot was a software wonderland–no app store required</title>
+      <link>https://www.fastcompany.com/91648185/palmpilot-apps</link>
+      <guid>https://www.fastcompany.com/91648185/palmpilot-apps</guid>
+      <description>( fastcompany.com )</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid>https://micjm.com/blog/opus-5.6-most-condescending/</guid>
+      <description>( micjm.com )</description>
+      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
       <title>I Stand with ASML</title>
@@ -48,6 +48,13 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <guid>https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
+      <description>( openai.com )</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
       <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
       <guid>https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
@@ -60,6 +67,13 @@
       <guid>https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</guid>
       <description>( jamanetwork.com )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51031812</link>
+      <guid>https://news.ycombinator.com/item?id=51031812</guid>
+      <description>Warn HN: Vultr server down for 3 days, support unreachable</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
     </item>
     <item>
       <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
@@ -104,10 +118,10 @@
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Ono-Sendai Model 7</title>
-      <link>https://runbeyondreality.com/</link>
-      <guid>https://runbeyondreality.com/</guid>
-      <description>( runbeyondreality.com )</description>
+      <title>Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
+      <link>https://nissestyrelsen.dk/en/index.html</link>
+      <guid>https://nissestyrelsen.dk/en/index.html</guid>
+      <description>( nissestyrelsen.dk )</description>
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
@@ -118,11 +132,11 @@
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid>https://github.com/erfanzar/inferrex</guid>
-      <description>( github.com/erfanzar )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
+      <title>Unflattening a singleton array to one with (2^63-1)^2 elements</title>
+      <link>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</link>
+      <guid>https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html</guid>
+      <description>( futhark-lang.org )</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
     </item>
     <item>
       <title>The Tragedy of WebRTC</title>
@@ -132,18 +146,11 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>Where the joules go in verified code: Rattle's zlib, measured</title>
-      <link>https://chakibbelgaid.com/writing/rattle-zlib-energy/</link>
-      <guid>https://chakibbelgaid.com/writing/rattle-zlib-energy/</guid>
-      <description>( chakibbelgaid.com )</description>
-      <pubDate>Thu, 24 Dec 2026 01:59:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>What happened to SkyMall's IP addresses?</title>
-      <link>https://quin.fyi/posts/skymall.html</link>
-      <guid>https://quin.fyi/posts/skymall.html</guid>
-      <description>( quin.fyi )</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+      <title>Ono-Sendai Model 7</title>
+      <link>https://runbeyondreality.com/</link>
+      <guid>https://runbeyondreality.com/</guid>
+      <description>( runbeyondreality.com )</description>
+      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
       <title>Deterministic GPU training and inference with integers instead of floats</title>
@@ -153,6 +160,13 @@
       <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
     </item>
     <item>
+      <title>What happened to SkyMall's IP addresses?</title>
+      <link>https://quin.fyi/posts/skymall.html</link>
+      <guid>https://quin.fyi/posts/skymall.html</guid>
+      <description>( quin.fyi )</description>
+      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+    </item>
+    <item>
       <title>Perplexity for Engineering</title>
       <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
       <guid>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
@@ -160,18 +174,11 @@
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>The Technobenedictine Way</title>
-      <link>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</link>
-      <guid>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</guid>
-      <description>( longnow.org )</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ironies of Automation [pdf]</title>
-      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
-      <guid>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</guid>
-      <description>( ckrybus.com )</description>
-      <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
+      <title>DOSember 2026: Super VGA and the Edge of Yesterday</title>
+      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</link>
+      <guid>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</guid>
+      <description>( bumbershootsoft.wordpress.com )</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
     </item>
     <item>
       <title>Moonshot Kimi 3.2 Flash</title>
@@ -181,39 +188,32 @@
       <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
     </item>
     <item>
-      <title>Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
-      <link>https://nissestyrelsen.dk/en/index.html</link>
-      <guid>https://nissestyrelsen.dk/en/index.html</guid>
-      <description>( nissestyrelsen.dk )</description>
-      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</title>
-      <link>https://github.com/manurueda/dardo</link>
-      <guid>https://github.com/manurueda/dardo</guid>
-      <description>( github.com/manurueda )</description>
+      <title>The Technobenedictine Way</title>
+      <link>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</link>
+      <guid>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</guid>
+      <description>( longnow.org )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Inference engineering for decision models</title>
-      <link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link>
-      <guid>https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
-      <description>( baseten.co )</description>
+      <title>Where the joules go in verified code: Rattle's zlib, measured</title>
+      <link>https://chakibbelgaid.com/writing/rattle-zlib-energy/</link>
+      <guid>https://chakibbelgaid.com/writing/rattle-zlib-energy/</guid>
+      <description>( chakibbelgaid.com )</description>
+      <pubDate>Thu, 24 Dec 2026 01:59:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ironies of Automation [pdf]</title>
+      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
+      <guid>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</guid>
+      <description>( ckrybus.com )</description>
       <pubDate>Wed, 23 Dec 2026 22:26:17 +0000</pubDate>
     </item>
     <item>
-      <title>Baldur's Gate II</title>
-      <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
-      <guid>https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
-      <description>( filfre.net )</description>
-      <pubDate>Wed, 23 Dec 2026 14:26:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>OLED ink jet printing: introduction and market status (2025)</title>
-      <link>https://www.oled-info.com/oled-inkjet-printing</link>
-      <guid>https://www.oled-info.com/oled-inkjet-printing</guid>
-      <description>( oled-info.com )</description>
-      <pubDate>Thu, 24 Dec 2026 01:56:00 +0000</pubDate>
+      <title>Ask HN: Books where one page holds what took you years to learn?</title>
+      <link>https://news.ycombinator.com/item?id=51028704</link>
+      <guid>https://news.ycombinator.com/item?id=51028704</guid>
+      <description>Ask HN: Books where one page holds what took you years to learn?</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
