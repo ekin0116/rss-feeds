@@ -4,7 +4,56 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Thu, 24 Dec 2026 12:57:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:21:06 +0000</lastBuildDate>
+    <item>
+      <title>Happy Holidays to you and all of your folks</title>
+      <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
+      <guid>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</guid>
+      <description>Happy Holidays to you and all of your folks</description>
+      <pubDate>Thu, 24 Dec 2026 09:44:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Futhark 1.0 released</title>
+      <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
+      <guid>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</guid>
+      <description>futhark-lang.org</description>
+      <pubDate>Thu, 24 Dec 2026 05:49:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <description>openwall.com</description>
+      <pubDate>Thu, 24 Dec 2026 14:11:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Announcing Rust 1.101.0</title>
+      <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
+      <guid>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</guid>
+      <description>blog.rust-lang.org</description>
+      <pubDate>Thu, 24 Dec 2026 09:13:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gram 3.8.0 released</title>
+      <link>https://gram-editor.com/posts/release-3.8.0/</link>
+      <guid>https://gram-editor.com/posts/release-3.8.0/</guid>
+      <description>gram-editor.com</description>
+      <pubDate>Thu, 24 Dec 2026 07:23:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
+      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
+      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
+      <description>mkir.ch</description>
+      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>mGBA 0.11.0</title>
+      <link>https://mgba.io/2026/12/23/mgba-0.11.0/</link>
+      <guid>https://mgba.io/2026/12/23/mgba-0.11.0/</guid>
+      <description>mgba.io</description>
+      <pubDate>Thu, 24 Dec 2026 07:03:34 +0000</pubDate>
+    </item>
     <item>
       <title>The Shellvetica Font Operating System</title>
       <link>https://eieio.games/shellvetica/</link>
@@ -20,25 +69,11 @@
       <pubDate>Wed, 23 Dec 2026 11:31:31 +0000</pubDate>
     </item>
     <item>
-      <title>Futhark 1.0 released</title>
-      <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
-      <guid>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</guid>
-      <description>futhark-lang.org</description>
-      <pubDate>Thu, 24 Dec 2026 05:49:05 +0000</pubDate>
-    </item>
-    <item>
       <title>Hundreds of papers include randomly generated data (follow-up)</title>
       <link>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</link>
       <guid>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</guid>
       <description>arstechnica.com</description>
       <pubDate>Wed, 23 Dec 2026 23:58:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Radicle 1.11.0</title>
-      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
-      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
-      <description>radicle.dev</description>
-      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
     </item>
     <item>
       <title>Migrating off Gmail in 14 easy steps</title>
@@ -48,11 +83,25 @@
       <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
     </item>
     <item>
-      <title>Please just email me security reports</title>
-      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
-      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
-      <description>Please just email me security reports</description>
-      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
+      <title>Rendering HTML with SXML and GNU Guile (2015)</title>
+      <link>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html</link>
+      <guid>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html</guid>
+      <description>dthompson.dev</description>
+      <pubDate>Thu, 24 Dec 2026 07:05:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>TheA1200 from a power user's perspective</title>
+      <link>https://datagubbe.se/emu1200/</link>
+      <guid>https://datagubbe.se/emu1200/</guid>
+      <description>datagubbe.se</description>
+      <pubDate>Thu, 24 Dec 2026 14:23:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Radicle 1.11.0</title>
+      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
+      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
+      <description>radicle.dev</description>
+      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
     </item>
     <item>
       <title>Paged Out! Issue #10</title>
@@ -62,18 +111,11 @@
       <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
     </item>
     <item>
-      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
-      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
-      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
-      <description>mkir.ch</description>
-      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Predictive store forwarding on Zen 3</title>
-      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
-      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
-      <description>hexrat.cc</description>
-      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+      <title>Please just email me security reports</title>
+      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
+      <description>Please just email me security reports</description>
+      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
     </item>
     <item>
       <title>If You Give a Module a Subtype</title>
@@ -83,6 +125,13 @@
       <pubDate>Wed, 23 Dec 2026 19:50:45 +0000</pubDate>
     </item>
     <item>
+      <title>Predictive store forwarding on Zen 3</title>
+      <link>https://hexrat.cc/pages/blog/2026_12_23</link>
+      <guid>https://hexrat.cc/pages/blog/2026_12_23</guid>
+      <description>hexrat.cc</description>
+      <pubDate>Wed, 23 Dec 2026 08:20:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Standing on the shoulders of giants</title>
       <link>https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/</link>
       <guid>https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/</guid>
@@ -90,11 +139,11 @@
       <pubDate>Wed, 23 Dec 2026 19:45:53 +0000</pubDate>
     </item>
     <item>
-      <title>The Rising Cost of Securing hyper</title>
-      <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
-      <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
-      <description>seanmonstar.com</description>
-      <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
+      <title>Unlocking the power of SQLite with coffi (JDK 22 FFI)</title>
+      <link>https://www.youtube.com/watch?v=xZ8RDsTFksg</link>
+      <guid>https://www.youtube.com/watch?v=xZ8RDsTFksg</guid>
+      <description>youtube.com</description>
+      <pubDate>Thu, 24 Dec 2026 07:19:01 +0000</pubDate>
     </item>
     <item>
       <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
@@ -104,11 +153,11 @@
       <pubDate>Tue, 22 Dec 2026 23:52:57 +0000</pubDate>
     </item>
     <item>
-      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
-      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
-      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
-      <description>arstechnica.com</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
+      <title>The Rising Cost of Securing hyper</title>
+      <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
+      <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
+      <description>seanmonstar.com</description>
+      <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
     </item>
     <item>
       <title>Super VGA and the edge of yesterday</title>
@@ -116,6 +165,27 @@
       <guid>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</guid>
       <description>bumbershootsoft.wordpress.com</description>
       <pubDate>Wed, 23 Dec 2026 21:27:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idno 2.0: A community platform for the modern open web</title>
+      <link>https://werd.io/introducing-idno-2-0/</link>
+      <guid>https://werd.io/introducing-idno-2-0/</guid>
+      <description>werd.io</description>
+      <pubDate>Wed, 23 Dec 2026 20:10:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
+      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>vectorware.com</description>
+      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
+      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
+      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
+      <description>arstechnica.com</description>
+      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
     </item>
     <item>
       <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
@@ -132,13 +202,6 @@
       <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
     </item>
     <item>
-      <title>Idno 2.0: A community platform for the modern open web</title>
-      <link>https://werd.io/introducing-idno-2-0/</link>
-      <guid>https://werd.io/introducing-idno-2-0/</guid>
-      <description>werd.io</description>
-      <pubDate>Wed, 23 Dec 2026 20:10:27 +0000</pubDate>
-    </item>
-    <item>
       <title>AI in programming languages theory: a position paper</title>
       <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
       <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
@@ -146,74 +209,11 @@
       <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
     </item>
     <item>
-      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
-      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>vectorware.com</description>
-      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
-    </item>
-    <item>
       <title>The Scene web-series</title>
       <link>https://archive.org/details/the_scene_season_1</link>
       <guid>https://archive.org/details/the_scene_season_1</guid>
       <description>archive.org</description>
       <pubDate>Thu, 24 Dec 2026 05:33:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>So, I rewrote my game in C3</title>
-      <link>https://www.youtube.com/watch?v=Cz3uqZJfPNA</link>
-      <guid>https://www.youtube.com/watch?v=Cz3uqZJfPNA</guid>
-      <description>youtube.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:49:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Executable PNGs for bare-metal Piet programs</title>
-      <link>https://goliath32.com/blog/piet.html</link>
-      <guid>https://goliath32.com/blog/piet.html</guid>
-      <description>goliath32.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:02:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Database theory in Lean · DBLib</title>
-      <link>https://databasetheory.github.io/DBLib/</link>
-      <guid>https://databasetheory.github.io/DBLib/</guid>
-      <description>databasetheory.github.io</description>
-      <pubDate>Thu, 24 Dec 2026 05:33:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fast ISO Week Date Algorithms</title>
-      <link>https://www.benjoffe.com/fast-iso-week-date</link>
-      <guid>https://www.benjoffe.com/fast-iso-week-date</guid>
-      <description>benjoffe.com</description>
-      <pubDate>Tue, 22 Dec 2026 21:05:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Linn Rekursiv Story</title>
-      <link>https://www.merlintec.com/old-self-interest/msg00259.html</link>
-      <guid>https://www.merlintec.com/old-self-interest/msg00259.html</guid>
-      <description>merlintec.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:30:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tree biasing in the Fidget bytecode interpreter</title>
-      <link>https://mattkeeter.com/blog/2026-12-22-tree-biasing</link>
-      <guid>https://mattkeeter.com/blog/2026-12-22-tree-biasing</guid>
-      <description>mattkeeter.com</description>
-      <pubDate>Wed, 23 Dec 2026 06:54:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bloom: a (wip) design language for agentic development</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</link>
-      <guid>https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/</guid>
-      <description>smallcultfollowing.com</description>
-      <pubDate>Tue, 22 Dec 2026 23:29:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)</title>
-      <link>https://vimeo.com/127605643</link>
-      <guid>https://vimeo.com/127605643</guid>
-      <description>vimeo.com</description>
-      <pubDate>Tue, 22 Dec 2026 11:46:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
