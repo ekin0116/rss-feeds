@@ -4,7 +4,14 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Fri, 25 Dec 2026 12:50:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:18:54 +0000</lastBuildDate>
+    <item>
+      <title>The Grug Brained AI-Developer: An LLM appendix</title>
+      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+      <guid>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
+      <description>blog.remote-mcp.com</description>
+      <pubDate>Fri, 25 Dec 2026 09:10:08 +0000</pubDate>
+    </item>
     <item>
       <title>backdoor in upstream anacron since Dec 2025</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
@@ -27,11 +34,11 @@
       <pubDate>Thu, 24 Dec 2026 16:47:48 +0000</pubDate>
     </item>
     <item>
-      <title>Futhark 1.0 released</title>
-      <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
-      <guid>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</guid>
-      <description>futhark-lang.org</description>
-      <pubDate>Thu, 24 Dec 2026 05:49:05 +0000</pubDate>
+      <title>My vibe-coded Go WiFi supplicant gets me online</title>
+      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
+      <guid>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
+      <description>michael.stapelberg.ch</description>
+      <pubDate>Fri, 25 Dec 2026 02:41:55 +0000</pubDate>
     </item>
     <item>
       <title>IRC docs and links</title>
@@ -41,18 +48,11 @@
       <pubDate>Thu, 24 Dec 2026 23:03:31 +0000</pubDate>
     </item>
     <item>
-      <title>Roc is sans-io</title>
-      <link>https://arjunbajaj.com/roc-is-sans-io/</link>
-      <guid>https://arjunbajaj.com/roc-is-sans-io/</guid>
-      <description>arjunbajaj.com</description>
-      <pubDate>Thu, 24 Dec 2026 17:17:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>My vibe-coded Go WiFi supplicant gets me online</title>
-      <link>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</link>
-      <guid>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/</guid>
-      <description>michael.stapelberg.ch</description>
-      <pubDate>Fri, 25 Dec 2026 02:41:55 +0000</pubDate>
+      <title>What are you doing this weekend?</title>
+      <link>https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend</link>
+      <guid>https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend</guid>
+      <description>What are you doing this weekend?</description>
+      <pubDate>Fri, 25 Dec 2026 10:41:37 +0000</pubDate>
     </item>
     <item>
       <title>New "Tokamak" Visual Style Shown For KDE Plasma - Phoronix</title>
@@ -62,39 +62,32 @@
       <pubDate>Thu, 24 Dec 2026 20:30:13 +0000</pubDate>
     </item>
     <item>
-      <title>Announcing Rust 1.101.0</title>
-      <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
-      <guid>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</guid>
-      <description>blog.rust-lang.org</description>
-      <pubDate>Thu, 24 Dec 2026 09:13:31 +0000</pubDate>
+      <title>Futhark 1.0 released</title>
+      <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
+      <guid>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</guid>
+      <description>futhark-lang.org</description>
+      <pubDate>Thu, 24 Dec 2026 05:49:05 +0000</pubDate>
     </item>
     <item>
-      <title>Gram 3.8.0 released</title>
-      <link>https://gram-editor.com/posts/release-3.8.0/</link>
-      <guid>https://gram-editor.com/posts/release-3.8.0/</guid>
-      <description>gram-editor.com</description>
-      <pubDate>Thu, 24 Dec 2026 07:23:53 +0000</pubDate>
+      <title>Ruby 4.1.0 Released</title>
+      <link>https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</link>
+      <guid>https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</guid>
+      <description>ruby-lang.org</description>
+      <pubDate>Fri, 25 Dec 2026 07:56:29 +0000</pubDate>
     </item>
     <item>
-      <title>ZeroTier data security incident</title>
-      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-      <guid>https://status.zerotier.com/posts/details/PEAUZTB</guid>
-      <description>status.zerotier.com</description>
-      <pubDate>Fri, 25 Dec 2026 01:32:57 +0000</pubDate>
+      <title>Roc is sans-io</title>
+      <link>https://arjunbajaj.com/roc-is-sans-io/</link>
+      <guid>https://arjunbajaj.com/roc-is-sans-io/</guid>
+      <description>arjunbajaj.com</description>
+      <pubDate>Thu, 24 Dec 2026 17:17:34 +0000</pubDate>
     </item>
     <item>
-      <title>mGBA 0.11.0</title>
-      <link>https://mgba.io/2026/12/23/mgba-0.11.0/</link>
-      <guid>https://mgba.io/2026/12/23/mgba-0.11.0/</guid>
-      <description>mgba.io</description>
-      <pubDate>Thu, 24 Dec 2026 07:03:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>AirDrop Me If You Can</title>
-      <link>https://calif.io/research/airdrop</link>
-      <guid>https://calif.io/research/airdrop</guid>
-      <description>calif.io</description>
-      <pubDate>Thu, 24 Dec 2026 16:22:00 +0000</pubDate>
+      <title>Dev Mystery Hunt</title>
+      <link>https://www.youtube.com/watch?v=GLnhonvVacE</link>
+      <guid>https://www.youtube.com/watch?v=GLnhonvVacE</guid>
+      <description>youtube.com</description>
+      <pubDate>Fri, 25 Dec 2026 12:02:55 +0000</pubDate>
     </item>
     <item>
       <title>What if I told you Matrix can be 100% metadata private?</title>
@@ -104,18 +97,46 @@
       <pubDate>Thu, 24 Dec 2026 16:39:19 +0000</pubDate>
     </item>
     <item>
-      <title>New Floating Point Parsing/Formatting Implementation</title>
-      <link>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</link>
-      <guid>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</guid>
-      <description>ziglang.org</description>
-      <pubDate>Thu, 24 Dec 2026 17:47:34 +0000</pubDate>
+      <title>Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage</title>
+      <link>https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders</link>
+      <guid>https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders</guid>
+      <description>tomshardware.com</description>
+      <pubDate>Fri, 25 Dec 2026 09:02:41 +0000</pubDate>
     </item>
     <item>
-      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
-      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
-      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
-      <description>mkir.ch</description>
-      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
+      <title>Distrobox 2.0.0 released (rewritten in Go)</title>
+      <link>https://www.phoronix.com/news/Distrobox-2.0-Released</link>
+      <guid>https://www.phoronix.com/news/Distrobox-2.0-Released</guid>
+      <description>phoronix.com</description>
+      <pubDate>Fri, 25 Dec 2026 06:41:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>What makes a Quantum Programming Language?</title>
+      <link>https://abhamra.com/blog/what-makes-a-quantum-pl/</link>
+      <guid>https://abhamra.com/blog/what-makes-a-quantum-pl/</guid>
+      <description>abhamra.com</description>
+      <pubDate>Fri, 25 Dec 2026 11:32:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Announcing Rust 1.101.0</title>
+      <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
+      <guid>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</guid>
+      <description>blog.rust-lang.org</description>
+      <pubDate>Thu, 24 Dec 2026 09:13:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Writing an ASan Runtime in Zig #0</title>
+      <link>https://dzfrias.dev/blog/asan-zig-0/</link>
+      <guid>https://dzfrias.dev/blog/asan-zig-0/</guid>
+      <description>dzfrias.dev</description>
+      <pubDate>Thu, 24 Dec 2026 22:55:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gram 3.8.0 released</title>
+      <link>https://gram-editor.com/posts/release-3.8.0/</link>
+      <guid>https://gram-editor.com/posts/release-3.8.0/</guid>
+      <description>gram-editor.com</description>
+      <pubDate>Thu, 24 Dec 2026 07:23:53 +0000</pubDate>
     </item>
     <item>
       <title>Scheme Index (R7RS large + SRFIs)</title>
@@ -125,18 +146,53 @@
       <pubDate>Thu, 24 Dec 2026 21:20:52 +0000</pubDate>
     </item>
     <item>
+      <title>ZeroTier data security incident</title>
+      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
+      <guid>https://status.zerotier.com/posts/details/PEAUZTB</guid>
+      <description>status.zerotier.com</description>
+      <pubDate>Fri, 25 Dec 2026 01:32:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Floating Point Parsing/Formatting Implementation</title>
+      <link>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</link>
+      <guid>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</guid>
+      <description>ziglang.org</description>
+      <pubDate>Thu, 24 Dec 2026 17:47:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>mGBA 0.11.0</title>
+      <link>https://mgba.io/2026/12/23/mgba-0.11.0/</link>
+      <guid>https://mgba.io/2026/12/23/mgba-0.11.0/</guid>
+      <description>mgba.io</description>
+      <pubDate>Thu, 24 Dec 2026 07:03:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI agents look a lot like malware</title>
+      <link>https://www.youtube.com/watch?v=YgsgyhA4LpU</link>
+      <guid>https://www.youtube.com/watch?v=YgsgyhA4LpU</guid>
+      <description>youtube.com</description>
+      <pubDate>Thu, 24 Dec 2026 16:23:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>AirDrop Me If You Can</title>
+      <link>https://calif.io/research/airdrop</link>
+      <guid>https://calif.io/research/airdrop</guid>
+      <description>calif.io</description>
+      <pubDate>Thu, 24 Dec 2026 16:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
+      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
+      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
+      <description>mkir.ch</description>
+      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
+    </item>
+    <item>
       <title>I built a live commentator for my kids' table hockey game</title>
       <link>https://simedw.com/2026/12/23/tinyrink-ice-hockey/</link>
       <guid>https://simedw.com/2026/12/23/tinyrink-ice-hockey/</guid>
       <description>simedw.com</description>
       <pubDate>Fri, 25 Dec 2026 05:55:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Writing an ASan Runtime in Zig #0</title>
-      <link>https://dzfrias.dev/blog/asan-zig-0/</link>
-      <guid>https://dzfrias.dev/blog/asan-zig-0/</guid>
-      <description>dzfrias.dev</description>
-      <pubDate>Thu, 24 Dec 2026 22:55:09 +0000</pubDate>
     </item>
     <item>
       <title>The Shellvetica Font Operating System</title>
@@ -158,62 +214,6 @@
       <guid>https://quin.fyi/posts/skymall.html</guid>
       <description>quin.fyi</description>
       <pubDate>Wed, 23 Dec 2026 11:31:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hundreds of papers include randomly generated data (follow-up)</title>
-      <link>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</link>
-      <guid>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</guid>
-      <description>arstechnica.com</description>
-      <pubDate>Wed, 23 Dec 2026 23:58:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Distrobox 2.0.0 released (rewritten in Go)</title>
-      <link>https://www.phoronix.com/news/Distrobox-2.0-Released</link>
-      <guid>https://www.phoronix.com/news/Distrobox-2.0-Released</guid>
-      <description>phoronix.com</description>
-      <pubDate>Fri, 25 Dec 2026 06:41:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rendering HTML with SXML and GNU Guile (2015)</title>
-      <link>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html</link>
-      <guid>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html</guid>
-      <description>dthompson.dev</description>
-      <pubDate>Thu, 24 Dec 2026 07:05:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anacron was backdoored, what now</title>
-      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
-      <guid>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
-      <description>codon.org.uk</description>
-      <pubDate>Thu, 24 Dec 2026 20:58:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Migrating off Gmail in 14 easy steps</title>
-      <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
-      <guid>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</guid>
-      <description>leahneukirchen.org</description>
-      <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI agents look a lot like malware</title>
-      <link>https://www.youtube.com/watch?v=YgsgyhA4LpU</link>
-      <guid>https://www.youtube.com/watch?v=YgsgyhA4LpU</guid>
-      <description>youtube.com</description>
-      <pubDate>Thu, 24 Dec 2026 16:23:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Radicle 1.11.0</title>
-      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
-      <guid>https://radicle.dev/2026/12/23/radicle-1.11.0.html</guid>
-      <description>radicle.dev</description>
-      <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Please just email me security reports</title>
-      <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
-      <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
-      <description>Please just email me security reports</description>
-      <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
