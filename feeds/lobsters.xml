@@ -4,7 +4,14 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:21:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:53:41 +0000</lastBuildDate>
+    <item>
+      <title>backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <description>openwall.com</description>
+      <pubDate>Thu, 24 Dec 2026 14:11:52 +0000</pubDate>
+    </item>
     <item>
       <title>Happy Holidays to you and all of your folks</title>
       <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
@@ -20,11 +27,11 @@
       <pubDate>Thu, 24 Dec 2026 05:49:05 +0000</pubDate>
     </item>
     <item>
-      <title>backdoor in upstream anacron since Dec 2025</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-      <description>openwall.com</description>
-      <pubDate>Thu, 24 Dec 2026 14:11:52 +0000</pubDate>
+      <title>I Got an E-Ink Keychain Thing</title>
+      <link>https://abhi.now/blog/an-eink-keychain-thing/</link>
+      <guid>https://abhi.now/blog/an-eink-keychain-thing/</guid>
+      <description>abhi.now</description>
+      <pubDate>Thu, 24 Dec 2026 16:47:48 +0000</pubDate>
     </item>
     <item>
       <title>Announcing Rust 1.101.0</title>
@@ -41,11 +48,11 @@
       <pubDate>Thu, 24 Dec 2026 07:23:53 +0000</pubDate>
     </item>
     <item>
-      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
-      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
-      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
-      <description>mkir.ch</description>
-      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
+      <title>Roc is sans-io</title>
+      <link>https://arjunbajaj.com/roc-is-sans-io/</link>
+      <guid>https://arjunbajaj.com/roc-is-sans-io/</guid>
+      <description>arjunbajaj.com</description>
+      <pubDate>Thu, 24 Dec 2026 17:17:34 +0000</pubDate>
     </item>
     <item>
       <title>mGBA 0.11.0</title>
@@ -53,6 +60,13 @@
       <guid>https://mgba.io/2026/12/23/mgba-0.11.0/</guid>
       <description>mgba.io</description>
       <pubDate>Thu, 24 Dec 2026 07:03:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lock SSH keys to your laptop by using its Trusted Platform Module</title>
+      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
+      <guid>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</guid>
+      <description>mkir.ch</description>
+      <pubDate>Thu, 24 Dec 2026 02:18:22 +0000</pubDate>
     </item>
     <item>
       <title>The Shellvetica Font Operating System</title>
@@ -76,11 +90,25 @@
       <pubDate>Wed, 23 Dec 2026 23:58:33 +0000</pubDate>
     </item>
     <item>
-      <title>Migrating off Gmail in 14 easy steps</title>
-      <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
-      <guid>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</guid>
-      <description>leahneukirchen.org</description>
-      <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
+      <title>TheA1200 from a power user's perspective</title>
+      <link>https://datagubbe.se/emu1200/</link>
+      <guid>https://datagubbe.se/emu1200/</guid>
+      <description>datagubbe.se</description>
+      <pubDate>Thu, 24 Dec 2026 14:23:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anacron was backdoored, what now</title>
+      <link>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</link>
+      <guid>https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</guid>
+      <description>codon.org.uk</description>
+      <pubDate>Thu, 24 Dec 2026 20:58:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>AirDrop Me If You Can</title>
+      <link>https://calif.io/research/airdrop</link>
+      <guid>https://calif.io/research/airdrop</guid>
+      <description>calif.io</description>
+      <pubDate>Thu, 24 Dec 2026 16:22:00 +0000</pubDate>
     </item>
     <item>
       <title>Rendering HTML with SXML and GNU Guile (2015)</title>
@@ -90,11 +118,39 @@
       <pubDate>Thu, 24 Dec 2026 07:05:37 +0000</pubDate>
     </item>
     <item>
-      <title>TheA1200 from a power user's perspective</title>
-      <link>https://datagubbe.se/emu1200/</link>
-      <guid>https://datagubbe.se/emu1200/</guid>
-      <description>datagubbe.se</description>
-      <pubDate>Thu, 24 Dec 2026 14:23:55 +0000</pubDate>
+      <title>Migrating off Gmail in 14 easy steps</title>
+      <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
+      <guid>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</guid>
+      <description>leahneukirchen.org</description>
+      <pubDate>Wed, 23 Dec 2026 15:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Floating Point Parsing/Formatting Implementation</title>
+      <link>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</link>
+      <guid>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</guid>
+      <description>ziglang.org</description>
+      <pubDate>Thu, 24 Dec 2026 17:47:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>What if I told you Matrix can be 100% metadata private?</title>
+      <link>https://matrix.org/blog/2026/12/24/metadata-private-matrix/</link>
+      <guid>https://matrix.org/blog/2026/12/24/metadata-private-matrix/</guid>
+      <description>matrix.org</description>
+      <pubDate>Thu, 24 Dec 2026 16:39:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scheme Index (R7RS large + SRFIs)</title>
+      <link>https://scheme-index.aartaka.me/r7rs_all.html</link>
+      <guid>https://scheme-index.aartaka.me/r7rs_all.html</guid>
+      <description>scheme-index.aartaka.me</description>
+      <pubDate>Thu, 24 Dec 2026 21:20:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI agents look a lot like malware</title>
+      <link>https://www.youtube.com/watch?v=YgsgyhA4LpU</link>
+      <guid>https://www.youtube.com/watch?v=YgsgyhA4LpU</guid>
+      <description>youtube.com</description>
+      <pubDate>Thu, 24 Dec 2026 16:23:47 +0000</pubDate>
     </item>
     <item>
       <title>Radicle 1.11.0</title>
@@ -104,18 +160,18 @@
       <pubDate>Wed, 23 Dec 2026 12:58:47 +0000</pubDate>
     </item>
     <item>
-      <title>Paged Out! Issue #10</title>
-      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
-      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
-      <description>pagedout.institute</description>
-      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
-    </item>
-    <item>
       <title>Please just email me security reports</title>
       <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
       <guid>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</guid>
       <description>Please just email me security reports</description>
       <pubDate>Wed, 23 Dec 2026 08:38:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid>https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <description>pagedout.institute</description>
+      <pubDate>Wed, 23 Dec 2026 13:59:45 +0000</pubDate>
     </item>
     <item>
       <title>If You Give a Module a Subtype</title>
@@ -158,62 +214,6 @@
       <guid>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</guid>
       <description>seanmonstar.com</description>
       <pubDate>Tue, 22 Dec 2026 12:05:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Super VGA and the edge of yesterday</title>
-      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</link>
-      <guid>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</guid>
-      <description>bumbershootsoft.wordpress.com</description>
-      <pubDate>Wed, 23 Dec 2026 21:27:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Idno 2.0: A community platform for the modern open web</title>
-      <link>https://werd.io/introducing-idno-2-0/</link>
-      <guid>https://werd.io/introducing-idno-2-0/</guid>
-      <description>werd.io</description>
-      <pubDate>Wed, 23 Dec 2026 20:10:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
-      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>vectorware.com</description>
-      <pubDate>Wed, 23 Dec 2026 14:32:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>An 8-year-old Linux kernel flaw gives attackers root access</title>
-      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
-      <guid>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</guid>
-      <description>arstechnica.com</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
-      <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
-      <guid>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</guid>
-      <description>spritely.institute</description>
-      <pubDate>Tue, 22 Dec 2026 15:30:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>why c can get away with incomplete arrays being a "real type" but hare can't</title>
-      <link>https://sebsite.pw/w/20260910-incompletearrays.html</link>
-      <guid>https://sebsite.pw/w/20260910-incompletearrays.html</guid>
-      <description>sebsite.pw</description>
-      <pubDate>Tue, 22 Dec 2026 23:12:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI in programming languages theory: a position paper</title>
-      <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
-      <guid>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</guid>
-      <description>irif.fr</description>
-      <pubDate>Tue, 22 Dec 2026 04:59:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Scene web-series</title>
-      <link>https://archive.org/details/the_scene_season_1</link>
-      <guid>https://archive.org/details/the_scene_season_1</guid>
-      <description>archive.org</description>
-      <pubDate>Thu, 24 Dec 2026 05:33:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
