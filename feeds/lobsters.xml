@@ -4,13 +4,69 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:08:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:13:52 +0000</lastBuildDate>
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://alexwlchan.net/2026/static-git/</link>
+      <guid>https://alexwlchan.net/2026/static-git/</guid>
+      <description>alexwlchan.net</description>
+      <pubDate>Sat, 26 Dec 2026 07:41:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Glibc cbrt is not monotonic</title>
+      <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
+      <guid>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</guid>
+      <description>nick-black.com</description>
+      <pubDate>Sat, 26 Dec 2026 09:02:29 +0000</pubDate>
+    </item>
     <item>
       <title>Freenet 1.0</title>
       <link>https://freenet.org/about/news/freenet-1-0/</link>
       <guid>https://freenet.org/about/news/freenet-1-0/</guid>
       <description>freenet.org</description>
       <pubDate>Fri, 25 Dec 2026 22:30:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moonotype, a font that runs Lua</title>
+      <link>https://moonotype.jross.dev/</link>
+      <guid>https://moonotype.jross.dev/</guid>
+      <description>moonotype.jross.dev</description>
+      <pubDate>Sat, 26 Dec 2026 09:50:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)</title>
+      <link>https://www.ralfj.de/blog/2026/12/22/dnssec.html</link>
+      <guid>https://www.ralfj.de/blog/2026/12/22/dnssec.html</guid>
+      <description>ralfj.de</description>
+      <pubDate>Sat, 26 Dec 2026 10:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building A Skateboard That Talks Trash When You Don’t Land Your Tricks</title>
+      <link>https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/</link>
+      <guid>https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/</guid>
+      <description>makeartwithpython.com</description>
+      <pubDate>Sat, 26 Dec 2026 12:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Static site hosting, only slightly overengineered</title>
+      <link>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</link>
+      <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
+      <description>overengineer.dev</description>
+      <pubDate>Sat, 26 Dec 2026 04:22:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</title>
+      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
+      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
+      <description>media.mit.edu</description>
+      <pubDate>Sat, 26 Dec 2026 13:56:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>How BART works</title>
+      <link>https://gaissmai.github.io/bart/</link>
+      <guid>https://gaissmai.github.io/bart/</guid>
+      <description>github.com/gaissmai</description>
+      <pubDate>Sat, 26 Dec 2026 08:38:31 +0000</pubDate>
     </item>
     <item>
       <title>The Grug Brained AI-Developer: An LLM appendix</title>
@@ -20,11 +76,11 @@
       <pubDate>Fri, 25 Dec 2026 09:10:08 +0000</pubDate>
     </item>
     <item>
-      <title>backdoor in upstream anacron since Dec 2025</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
-      <description>openwall.com</description>
-      <pubDate>Thu, 24 Dec 2026 14:11:52 +0000</pubDate>
+      <title>Comparing parallel functional array languages: Programming and performance</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S074373152600153X</link>
+      <guid>https://www.sciencedirect.com/science/article/pii/S074373152600153X</guid>
+      <description>sciencedirect.com</description>
+      <pubDate>Fri, 25 Dec 2026 22:50:51 +0000</pubDate>
     </item>
     <item>
       <title>My vibe-coded Go WiFi supplicant gets me online</title>
@@ -34,18 +90,18 @@
       <pubDate>Fri, 25 Dec 2026 02:41:55 +0000</pubDate>
     </item>
     <item>
-      <title>Comparing parallel functional array languages: Programming and performance</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S074373152600153X</link>
-      <guid>https://www.sciencedirect.com/science/article/pii/S074373152600153X</guid>
-      <description>sciencedirect.com</description>
-      <pubDate>Fri, 25 Dec 2026 22:50:51 +0000</pubDate>
-    </item>
-    <item>
       <title>C3 0.8.7 Released</title>
       <link>https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/</link>
       <guid>https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/</guid>
       <description>c3-lang.org</description>
       <pubDate>Sat, 26 Dec 2026 03:41:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>10-411: Compilers for Machine Learning</title>
+      <link>https://10-411.com/</link>
+      <guid>https://10-411.com/</guid>
+      <description>10-411.com</description>
+      <pubDate>Sat, 26 Dec 2026 05:55:25 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage</title>
@@ -55,11 +111,18 @@
       <pubDate>Fri, 25 Dec 2026 09:02:41 +0000</pubDate>
     </item>
     <item>
-      <title>Happy Holidays to you and all of your folks</title>
-      <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
-      <guid>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</guid>
-      <description>Happy Holidays to you and all of your folks</description>
-      <pubDate>Thu, 24 Dec 2026 09:44:49 +0000</pubDate>
+      <title>backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <description>openwall.com</description>
+      <pubDate>Thu, 24 Dec 2026 14:11:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>A protocol for malleable software</title>
+      <link>https://stevekrouse.com/fabric</link>
+      <guid>https://stevekrouse.com/fabric</guid>
+      <description>stevekrouse.com</description>
+      <pubDate>Sat, 26 Dec 2026 13:28:34 +0000</pubDate>
     </item>
     <item>
       <title>I Got an E-Ink Keychain Thing</title>
@@ -67,6 +130,13 @@
       <guid>https://abhi.now/blog/an-eink-keychain-thing/</guid>
       <description>abhi.now</description>
       <pubDate>Thu, 24 Dec 2026 16:47:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Happy Holidays to you and all of your folks</title>
+      <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
+      <guid>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</guid>
+      <description>Happy Holidays to you and all of your folks</description>
+      <pubDate>Thu, 24 Dec 2026 09:44:49 +0000</pubDate>
     </item>
     <item>
       <title>What are you doing this weekend?</title>
@@ -83,11 +153,11 @@
       <pubDate>Fri, 25 Dec 2026 07:56:29 +0000</pubDate>
     </item>
     <item>
-      <title>New "Tokamak" Visual Style Shown For KDE Plasma - Phoronix</title>
-      <link>https://www.phoronix.com/news/KDE-Tokamak-Design-Style</link>
-      <guid>https://www.phoronix.com/news/KDE-Tokamak-Design-Style</guid>
-      <description>phoronix.com</description>
-      <pubDate>Thu, 24 Dec 2026 20:30:13 +0000</pubDate>
+      <title>Dev Mystery Hunt</title>
+      <link>https://www.youtube.com/watch?v=GLnhonvVacE</link>
+      <guid>https://www.youtube.com/watch?v=GLnhonvVacE</guid>
+      <description>youtube.com</description>
+      <pubDate>Fri, 25 Dec 2026 12:02:55 +0000</pubDate>
     </item>
     <item>
       <title>IRC docs and links</title>
@@ -97,13 +167,6 @@
       <pubDate>Thu, 24 Dec 2026 23:03:31 +0000</pubDate>
     </item>
     <item>
-      <title>Dev Mystery Hunt</title>
-      <link>https://www.youtube.com/watch?v=GLnhonvVacE</link>
-      <guid>https://www.youtube.com/watch?v=GLnhonvVacE</guid>
-      <description>youtube.com</description>
-      <pubDate>Fri, 25 Dec 2026 12:02:55 +0000</pubDate>
-    </item>
-    <item>
       <title>What makes a Quantum Programming Language?</title>
       <link>https://abhamra.com/blog/what-makes-a-quantum-pl/</link>
       <guid>https://abhamra.com/blog/what-makes-a-quantum-pl/</guid>
@@ -111,11 +174,11 @@
       <pubDate>Fri, 25 Dec 2026 11:32:22 +0000</pubDate>
     </item>
     <item>
-      <title>Static site hosting, only slightly overengineered</title>
-      <link>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</link>
-      <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
-      <description>overengineer.dev</description>
-      <pubDate>Sat, 26 Dec 2026 04:22:50 +0000</pubDate>
+      <title>New "Tokamak" Visual Style Shown For KDE Plasma - Phoronix</title>
+      <link>https://www.phoronix.com/news/KDE-Tokamak-Design-Style</link>
+      <guid>https://www.phoronix.com/news/KDE-Tokamak-Design-Style</guid>
+      <description>phoronix.com</description>
+      <pubDate>Thu, 24 Dec 2026 20:30:13 +0000</pubDate>
     </item>
     <item>
       <title>Futhark 1.0 released</title>
@@ -146,74 +209,11 @@
       <pubDate>Thu, 24 Dec 2026 16:39:19 +0000</pubDate>
     </item>
     <item>
-      <title>10-411: Compilers for Machine Learning</title>
-      <link>https://10-411.com/</link>
-      <guid>https://10-411.com/</guid>
-      <description>10-411.com</description>
-      <pubDate>Sat, 26 Dec 2026 05:55:25 +0000</pubDate>
-    </item>
-    <item>
       <title>Handwritten Digit Recognition</title>
       <link>https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition</link>
       <guid>https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition</guid>
       <description>code.jsoftware.com</description>
       <pubDate>Fri, 25 Dec 2026 22:51:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Writing an ASan Runtime in Zig #0</title>
-      <link>https://dzfrias.dev/blog/asan-zig-0/</link>
-      <guid>https://dzfrias.dev/blog/asan-zig-0/</guid>
-      <description>dzfrias.dev</description>
-      <pubDate>Thu, 24 Dec 2026 22:55:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Announcing Rust 1.101.0</title>
-      <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
-      <guid>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</guid>
-      <description>blog.rust-lang.org</description>
-      <pubDate>Thu, 24 Dec 2026 09:13:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scheme Index (R7RS large + SRFIs)</title>
-      <link>https://scheme-index.aartaka.me/r7rs_all.html</link>
-      <guid>https://scheme-index.aartaka.me/r7rs_all.html</guid>
-      <description>scheme-index.aartaka.me</description>
-      <pubDate>Thu, 24 Dec 2026 21:20:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>ZeroTier data security incident</title>
-      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-      <guid>https://status.zerotier.com/posts/details/PEAUZTB</guid>
-      <description>status.zerotier.com</description>
-      <pubDate>Fri, 25 Dec 2026 01:32:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gram 3.8.0 released</title>
-      <link>https://gram-editor.com/posts/release-3.8.0/</link>
-      <guid>https://gram-editor.com/posts/release-3.8.0/</guid>
-      <description>gram-editor.com</description>
-      <pubDate>Thu, 24 Dec 2026 07:23:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Floating Point Parsing/Formatting Implementation</title>
-      <link>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</link>
-      <guid>https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24</guid>
-      <description>ziglang.org</description>
-      <pubDate>Thu, 24 Dec 2026 17:47:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI agents look a lot like malware</title>
-      <link>https://www.youtube.com/watch?v=YgsgyhA4LpU</link>
-      <guid>https://www.youtube.com/watch?v=YgsgyhA4LpU</guid>
-      <description>youtube.com</description>
-      <pubDate>Thu, 24 Dec 2026 16:23:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>AirDrop Me If You Can</title>
-      <link>https://calif.io/research/airdrop</link>
-      <guid>https://calif.io/research/airdrop</guid>
-      <description>calif.io</description>
-      <pubDate>Thu, 24 Dec 2026 16:22:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
