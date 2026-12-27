@@ -4,12 +4,152 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Sun, 27 Dec 2026 03:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:22:21 +0000</lastBuildDate>
+    <item>
+      <title>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</title>
+      <link>https://eprint.iacr.org/2026/3595</link>
+      <guid>https://eprint.iacr.org/2026/3595</guid>
+      <description>( iacr.org )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asahi Linux Progress Linux 7.4</title>
+      <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
+      <guid>https://asahilinux.org/2026/12/progress-report-7-4/</guid>
+      <description>( asahilinux.org )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dav1d 1.6.0 Concorde</title>
+      <link>https://jbkempf.com/blog/2026/dav1d-1.6.0/</link>
+      <guid>https://jbkempf.com/blog/2026/dav1d-1.6.0/</guid>
+      <description>( jbkempf.com )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
     <item>
       <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
       <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
       <guid>https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
       <description>( epoch.ai )</description>
+      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
+      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
+      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
+      <description>( media.mit.edu )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>I spent 4 days trying to fake a human mouse</title>
+      <link>https://sylvestre.dev/blog/human-mouse-movement</link>
+      <guid>https://sylvestre.dev/blog/human-mouse-movement</guid>
+      <description>( sylvestre.dev )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+      <link>https://www.nippon.com/en/articles/-/58275</link>
+      <guid>https://www.nippon.com/en/articles/-/58275</guid>
+      <description>( nippon.com )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta-review identifies what works and what doesn't, to reduce crime and violence</title>
+      <link>https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</link>
+      <guid>https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</guid>
+      <description>( umd.edu )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/</link>
+      <guid>https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/</guid>
+      <description>( saasmag.com )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dither is a programming language for creative coding</title>
+      <link>https://dither-lang.netlify.app/</link>
+      <guid>https://dither-lang.netlify.app/</guid>
+      <description>( dither-lang.netlify.app )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>"I Built a Camera Lens That Works Like the Human Eye" [video]</title>
+      <link>https://www.youtube.com/watch?v=C0heNYbhG3s</link>
+      <guid>https://www.youtube.com/watch?v=C0heNYbhG3s</guid>
+      <description>( youtube.com )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+      <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+      <guid>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
+      <description>( intel.com )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>WorldFlow – Large-scale Text-to-Video Generation in Representation Space</title>
+      <link>https://tianxingwu.github.io/pages/WorldFlow/</link>
+      <guid>https://tianxingwu.github.io/pages/WorldFlow/</guid>
+      <description>( tianxingwu.github.io )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stryker – What is mutation testing?</title>
+      <link>https://stryker-mutator.io/docs/</link>
+      <guid>https://stryker-mutator.io/docs/</guid>
+      <description>( stryker-mutator.io )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pill designed to remove radioactive metals well tolerated in first human trial</title>
+      <link>https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</link>
+      <guid>https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</guid>
+      <description>( michiganmedicine.org )</description>
+      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>ClassicTraffic – traffic camera timelapses from across the United States</title>
+      <link>https://classictraffic.fyi/</link>
+      <guid>https://classictraffic.fyi/</guid>
+      <description>( classictraffic.fyi )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Revisiting Windows NT circa April 1991</title>
+      <link>https://www.pcjs.org/blog/2026/12/21/</link>
+      <guid>https://www.pcjs.org/blog/2026/12/21/</guid>
+      <description>( pcjs.org )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>UK Pirate Radio – the archive of British pirate radio stations</title>
+      <link>https://ukpirateradio.co.uk/</link>
+      <guid>https://ukpirateradio.co.uk/</guid>
+      <description>( ukpirateradio.co.uk )</description>
+      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unraveling the Iridescence of Bird Feathers</title>
+      <link>https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/</link>
+      <guid>https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/</guid>
+      <description>( fau.eu )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Experimental Rust verifier for the SHRINCS signature scheme</title>
+      <link>https://github.com/yuvadm/shrincs</link>
+      <guid>https://github.com/yuvadm/shrincs</guid>
+      <description>( github.com/yuvadm )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>The bitter lesson of biology: Compute doesn’t always win</title>
+      <link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
+      <guid>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</guid>
+      <description>( aaronfeller.substack.com )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
@@ -20,151 +160,11 @@
       <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: An ESP32 Car Gauge</title>
-      <link>https://github.com/zhengnanli/round-gauge</link>
-      <guid>https://github.com/zhengnanli/round-gauge</guid>
-      <description>( github.com/zhengnanli )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tell HN: Everyone is building something and no one is using anything</title>
-      <link>https://news.ycombinator.com/item?id=51061881</link>
-      <guid>https://news.ycombinator.com/item?id=51061881</guid>
-      <description>Tell HN: Everyone is building something and no one is using anything</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>UK Pirate Radio – the archive of British pirate radio stations</title>
-      <link>https://ukpirateradio.co.uk/</link>
-      <guid>https://ukpirateradio.co.uk/</guid>
-      <description>( ukpirateradio.co.uk )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pill designed to remove radioactive metals well tolerated in first human trial</title>
-      <link>https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</link>
-      <guid>https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</guid>
-      <description>( michiganmedicine.org )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Art of the Holzhausen</title>
-      <link>https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</link>
-      <guid>https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</guid>
-      <description>( slate.com )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
-      <description>( media.mit.edu )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>How BART Works</title>
-      <link>https://gaissmai.github.io/bart/</link>
-      <guid>https://gaissmai.github.io/bart/</guid>
-      <description>( gaissmai.github.io )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: How Would AI Smell?</title>
-      <link>https://news.ycombinator.com/item?id=51069669</link>
-      <guid>https://news.ycombinator.com/item?id=51069669</guid>
-      <description>Ask HN: How Would AI Smell?</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>The bitter lesson of biology: Compute doesn’t always win</title>
-      <link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
-      <guid>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</guid>
-      <description>( aaronfeller.substack.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
       <title>Pebble mosaic found at the school where Aristotle taught Alexander the Great</title>
       <link>https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/</link>
       <guid>https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/</guid>
       <description>( archaeologymag.com )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>We Built the Saturn V</title>
-      <link>https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/</link>
-      <guid>https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/</guid>
-      <description>( smithsonianmag.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Roughly Here: Finds where you are from network delay alone</title>
-      <link>https://roughlyhere.com/</link>
-      <guid>https://roughlyhere.com/</guid>
-      <description>( roughlyhere.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-      <description>( stepsecurity.io )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rethinking the Linux desktop as a terminal multiplexer</title>
-      <link>https://ratspace.io/</link>
-      <guid>https://ratspace.io/</guid>
-      <description>( ratspace.io )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Project Skymetal: Incrementally Porting Bazel from Java to Rust</title>
-      <link>https://github.com/bazelbuild/bazel/issues/32824</link>
-      <guid>https://github.com/bazelbuild/bazel/issues/32824</guid>
-      <description>( github.com/bazelbuild )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chia Amisola: There Are No Gardens on the Internet</title>
-      <link>https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet</link>
-      <guid>https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet</guid>
-      <description>( hyundai.com )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)</title>
-      <link>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</link>
-      <guid>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</guid>
-      <description>( github.com/carsonboo )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simpler, Faster, Alternative to Nix</title>
-      <link>https://namios.dev/</link>
-      <guid>https://namios.dev/</guid>
-      <description>( namios.dev )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base</title>
-      <link>https://github.com/Pinchloaf/compute-on-demand-mainnet</link>
-      <guid>https://github.com/Pinchloaf/compute-on-demand-mainnet</guid>
-      <description>( github.com/pinchloaf )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reflections on Gandhi (1949)</title>
-      <link>https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</link>
-      <guid>https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</guid>
-      <description>( orwellfoundation.com )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why milk comes in bags in parts of Canada (2020)</title>
-      <link>https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420</link>
-      <guid>https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420</guid>
-      <description>( cbc.ca )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
       <title>Kioxia develops firmware-based SSD recovery for radiation errors in orbit</title>
@@ -174,46 +174,46 @@
       <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
-      <title>Toyota says its all-solid-state EV batteries are coming in 2027 or 2028</title>
-      <link>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</link>
-      <guid>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</guid>
-      <description>( electrek.co )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midnight in Hanoi</title>
-      <link>https://vincecoppola.substack.com/p/midnight-in-hanoi</link>
-      <guid>https://vincecoppola.substack.com/p/midnight-in-hanoi</guid>
-      <description>( vincecoppola.substack.com )</description>
+      <title>Roughly Here: Finds where you are from network delay alone</title>
+      <link>https://roughlyhere.com/</link>
+      <guid>https://roughlyhere.com/</guid>
+      <description>( roughlyhere.com )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>CosyAI: Cooperative Self-Hosting</title>
-      <link>https://cosyai.org/cooperative-self-hosting/</link>
-      <guid>https://cosyai.org/cooperative-self-hosting/</guid>
-      <description>( cosyai.org )</description>
+      <title>State of Obsidian 2026</title>
+      <link>https://obsidian.md/2026/</link>
+      <guid>https://obsidian.md/2026/</guid>
+      <description>( obsidian.md )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
+      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+      <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+      <description>( stepsecurity.io )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Static site hosting, only slightly overengineered</title>
-      <link>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</link>
-      <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
-      <description>( overengineer.dev )</description>
+      <title>Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)</title>
+      <link>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</link>
+      <guid>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</guid>
+      <description>( github.com/carsonboo )</description>
       <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
-      <title>London's facial recognition cameras blur the lines between security and privacy</title>
-      <link>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</link>
-      <guid>https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</guid>
-      <description>( cnn.com )</description>
-      <pubDate>Sat, 26 Dec 2026 12:08:35 +0000</pubDate>
+      <title>OSAI Defense</title>
+      <link>https://osaidefense.org/</link>
+      <guid>https://osaidefense.org/</guid>
+      <description>( osaidefense.org )</description>
+      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
     </item>
     <item>
-      <title>Is by humans, for humans and about humans – statement of purpose</title>
-      <link>https://sic.pm/about/purpose/</link>
-      <guid>https://sic.pm/about/purpose/</guid>
-      <description>( sic.pm )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+      <title>We Built the Saturn V</title>
+      <link>https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/</link>
+      <guid>https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/</guid>
+      <description>( smithsonianmag.com )</description>
+      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
