@@ -4,12 +4,33 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Sat, 26 Dec 2026 21:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:29:08 +0000</lastBuildDate>
     <item>
       <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
       <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
       <guid>https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
       <description>( epoch.ai )</description>
+      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is buffer overflow detection already clean in Qwen3-32B?</title>
+      <link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
+      <guid>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</guid>
+      <description>( lesswrong.com )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: An ESP32 Car Gauge</title>
+      <link>https://github.com/zhengnanli/round-gauge</link>
+      <guid>https://github.com/zhengnanli/round-gauge</guid>
+      <description>( github.com/zhengnanli )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tell HN: Everyone is building something and no one is using anything</title>
+      <link>https://news.ycombinator.com/item?id=51061881</link>
+      <guid>https://news.ycombinator.com/item?id=51061881</guid>
+      <description>Tell HN: Everyone is building something and no one is using anything</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
@@ -27,17 +48,38 @@
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Tell HN: Everyone is building something and no one is using anything</title>
-      <link>https://news.ycombinator.com/item?id=51061881</link>
-      <guid>https://news.ycombinator.com/item?id=51061881</guid>
-      <description>Tell HN: Everyone is building something and no one is using anything</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+      <title>The Art of the Holzhausen</title>
+      <link>https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</link>
+      <guid>https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</guid>
+      <description>( slate.com )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
-      <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-      <description>( stepsecurity.io )</description>
+      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
+      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
+      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
+      <description>( media.mit.edu )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>How BART Works</title>
+      <link>https://gaissmai.github.io/bart/</link>
+      <guid>https://gaissmai.github.io/bart/</guid>
+      <description>( gaissmai.github.io )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: How Would AI Smell?</title>
+      <link>https://news.ycombinator.com/item?id=51069669</link>
+      <guid>https://news.ycombinator.com/item?id=51069669</guid>
+      <description>Ask HN: How Would AI Smell?</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>The bitter lesson of biology: Compute doesn’t always win</title>
+      <link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
+      <guid>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</guid>
+      <description>( aaronfeller.substack.com )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
@@ -55,13 +97,6 @@
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>The bitter lesson of biology: Compute doesn’t always win</title>
-      <link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
-      <guid>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</guid>
-      <description>( aaronfeller.substack.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
       <title>Roughly Here: Finds where you are from network delay alone</title>
       <link>https://roughlyhere.com/</link>
       <guid>https://roughlyhere.com/</guid>
@@ -69,18 +104,18 @@
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Simpler, Faster, Alternative to Nix</title>
-      <link>https://namios.dev/</link>
-      <guid>https://namios.dev/</guid>
-      <description>( namios.dev )</description>
+      <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
+      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+      <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+      <description>( stepsecurity.io )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>HORNET: High-Speed Onion Routing at the Network Layer (2016)</title>
-      <link>https://arxiv.org/abs/1507.05724</link>
-      <guid>https://arxiv.org/abs/1507.05724</guid>
-      <description>( arxiv.org )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+      <title>Rethinking the Linux desktop as a terminal multiplexer</title>
+      <link>https://ratspace.io/</link>
+      <guid>https://ratspace.io/</guid>
+      <description>( ratspace.io )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
       <title>Project Skymetal: Incrementally Porting Bazel from Java to Rust</title>
@@ -90,24 +125,66 @@
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Moonotype: A font that runs Lua</title>
-      <link>https://moonotype.jross.dev/</link>
-      <guid>https://moonotype.jross.dev/</guid>
-      <description>( jross.dev )</description>
+      <title>Chia Amisola: There Are No Gardens on the Internet</title>
+      <link>https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet</link>
+      <guid>https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet</guid>
+      <description>( hyundai.com )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)</title>
+      <link>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</link>
+      <guid>https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</guid>
+      <description>( github.com/carsonboo )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simpler, Faster, Alternative to Nix</title>
+      <link>https://namios.dev/</link>
+      <guid>https://namios.dev/</guid>
+      <description>( namios.dev )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>We are investigating a security incident affecting the Gem platform</title>
-      <link>https://status.gem.com</link>
-      <guid>https://status.gem.com</guid>
-      <description>( gem.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+      <title>Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base</title>
+      <link>https://github.com/Pinchloaf/compute-on-demand-mainnet</link>
+      <guid>https://github.com/Pinchloaf/compute-on-demand-mainnet</guid>
+      <description>( github.com/pinchloaf )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
-      <title>Logic Theorist</title>
-      <link>https://en.wikipedia.org/wiki/Logic_Theorist</link>
-      <guid>https://en.wikipedia.org/wiki/Logic_Theorist</guid>
-      <description>( wikipedia.org )</description>
+      <title>Reflections on Gandhi (1949)</title>
+      <link>https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</link>
+      <guid>https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</guid>
+      <description>( orwellfoundation.com )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why milk comes in bags in parts of Canada (2020)</title>
+      <link>https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420</link>
+      <guid>https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420</guid>
+      <description>( cbc.ca )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kioxia develops firmware-based SSD recovery for radiation errors in orbit</title>
+      <link>https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/</link>
+      <guid>https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/</guid>
+      <description>( eetasia.com )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Toyota says its all-solid-state EV batteries are coming in 2027 or 2028</title>
+      <link>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</link>
+      <guid>https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</guid>
+      <description>( electrek.co )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Midnight in Hanoi</title>
+      <link>https://vincecoppola.substack.com/p/midnight-in-hanoi</link>
+      <guid>https://vincecoppola.substack.com/p/midnight-in-hanoi</guid>
+      <description>( vincecoppola.substack.com )</description>
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
@@ -118,39 +195,11 @@
       <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
     </item>
     <item>
-      <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
-      <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-      <guid>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-      <description>( science.org )</description>
-      <pubDate>Sat, 26 Dec 2026 12:08:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
-      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
-      <guid>https://github.com/MaxGramser/homeassistant_espscreen</guid>
-      <description>( github.com/maxgramser )</description>
-      <pubDate>Sat, 26 Dec 2026 12:08:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>If using Opus 5.6, check your projects and skills with a different provider</title>
-      <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
-      <guid>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</guid>
-      <description>( reddit.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>My blog does not have DNSSEC any more</title>
-      <link>https://www.ralfj.de/blog/2026/12/22/dnssec.html</link>
-      <guid>https://www.ralfj.de/blog/2026/12/22/dnssec.html</guid>
-      <description>( ralfj.de )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lost in the Labyrinth: A Collector's Guide to Ergodic Literature</title>
-      <link>https://beautifulbooks.info/ergodic-literature-guide/</link>
-      <guid>https://beautifulbooks.info/ergodic-literature-guide/</guid>
-      <description>( beautifulbooks.info )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+      <title>Static site hosting, only slightly overengineered</title>
+      <link>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</link>
+      <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
+      <description>( overengineer.dev )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
     <item>
       <title>London's facial recognition cameras blur the lines between security and privacy</title>
@@ -160,60 +209,11 @@
       <pubDate>Sat, 26 Dec 2026 12:08:35 +0000</pubDate>
     </item>
     <item>
-      <title>Midnight in Hanoi</title>
-      <link>https://vincecoppola.substack.com/p/midnight-in-hanoi</link>
-      <guid>https://vincecoppola.substack.com/p/midnight-in-hanoi</guid>
-      <description>( vincecoppola.substack.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>9 Mothers (YC P26) Is Hiring in Austin, TX</title>
-      <link>https://9mothers.com/careers</link>
-      <guid>https://9mothers.com/careers</guid>
-      <description>( 9mothers.com )</description>
-      <pubDate>Sat, 26 Dec 2026 12:08:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: How are you hoping to build a business in the AI era?</title>
-      <link>https://news.ycombinator.com/item?id=51063812</link>
-      <guid>https://news.ycombinator.com/item?id=51063812</guid>
-      <description>Ask HN: How are you hoping to build a business in the AI era?</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global Blackboard service outage due to security incident</title>
-      <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <guid>https://status.blackboard.com/incidents/c35ypdd8l8zq</guid>
-      <description>( blackboard.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>C/C++: Faster Than Light Compiler</title>
-      <link>https://rysana.com/ftlc</link>
-      <guid>https://rysana.com/ftlc</guid>
-      <description>( rysana.com )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: What is with the whole stop reading code posts?</title>
-      <link>https://news.ycombinator.com/item?id=51063238</link>
-      <guid>https://news.ycombinator.com/item?id=51063238</guid>
-      <description>Ask HN: What is with the whole stop reading code posts?</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
-      <link>https://github.com/CyberTofue/Superintelligence-1</link>
-      <guid>https://github.com/CyberTofue/Superintelligence-1</guid>
-      <description>( github.com/cybertofue )</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Why are phone networks not compromised yet?</title>
-      <link>https://news.ycombinator.com/item?id=51061126</link>
-      <guid>https://news.ycombinator.com/item?id=51061126</guid>
-      <description>Ask HN: Why are phone networks not compromised yet?</description>
-      <pubDate>Sat, 26 Dec 2026 21:13:49 +0000</pubDate>
+      <title>Is by humans, for humans and about humans – statement of purpose</title>
+      <link>https://sic.pm/about/purpose/</link>
+      <guid>https://sic.pm/about/purpose/</guid>
+      <description>( sic.pm )</description>
+      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
