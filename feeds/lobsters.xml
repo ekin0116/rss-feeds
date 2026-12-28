@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:42:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:55:36 +0000</lastBuildDate>
     <item>
       <title>"Goodbye, World!" A funeral for coding</title>
       <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
@@ -32,6 +32,20 @@
       <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
       <description>chunkofcoal.com</description>
       <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dither Programming Language</title>
+      <link>https://dither-lang.netlify.app/</link>
+      <guid>https://dither-lang.netlify.app/</guid>
+      <description>dither-lang.netlify.app</description>
+      <pubDate>Sun, 27 Dec 2026 15:14:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>ARMing Java: digging into an obscure hardware JVM</title>
+      <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
+      <guid>https://fractalfir.github.io/generated_html/jazelle.html</guid>
+      <description>github.com/fractalfir</description>
+      <pubDate>Sun, 27 Dec 2026 12:09:04 +0000</pubDate>
     </item>
     <item>
       <title>conflagrate.software</title>
@@ -62,13 +76,6 @@
       <pubDate>Sat, 26 Dec 2026 13:56:57 +0000</pubDate>
     </item>
     <item>
-      <title>ARMing Java: digging into an obscure hardware JVM</title>
-      <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
-      <guid>https://fractalfir.github.io/generated_html/jazelle.html</guid>
-      <description>github.com/fractalfir</description>
-      <pubDate>Sun, 27 Dec 2026 12:09:04 +0000</pubDate>
-    </item>
-    <item>
       <title>Spooky False Sharing at a Distance</title>
       <link>https://orlp.net/blog/spooky-false-sharing/</link>
       <guid>https://orlp.net/blog/spooky-false-sharing/</guid>
@@ -76,25 +83,11 @@
       <pubDate>Sun, 27 Dec 2026 11:05:54 +0000</pubDate>
     </item>
     <item>
-      <title>Dither Programming Language</title>
-      <link>https://dither-lang.netlify.app/</link>
-      <guid>https://dither-lang.netlify.app/</guid>
-      <description>dither-lang.netlify.app</description>
-      <pubDate>Sun, 27 Dec 2026 15:14:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Publishing Git repos with a static site generator</title>
-      <link>https://alexwlchan.net/2026/static-git/</link>
-      <guid>https://alexwlchan.net/2026/static-git/</guid>
-      <description>alexwlchan.net</description>
-      <pubDate>Sat, 26 Dec 2026 07:41:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adventures in hipsterland: trying out JJ</title>
-      <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
-      <guid>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</guid>
-      <description>rmpr.xyz</description>
-      <pubDate>Sun, 27 Dec 2026 07:48:43 +0000</pubDate>
+      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
+      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
+      <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
+      <description>jbkempf.com</description>
+      <pubDate>Sun, 27 Dec 2026 12:10:59 +0000</pubDate>
     </item>
     <item>
       <title>News/Merry Christmas 2026! NEVER SEEN</title>
@@ -104,11 +97,32 @@
       <pubDate>Sat, 26 Dec 2026 19:05:41 +0000</pubDate>
     </item>
     <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://alexwlchan.net/2026/static-git/</link>
+      <guid>https://alexwlchan.net/2026/static-git/</guid>
+      <description>alexwlchan.net</description>
+      <pubDate>Sat, 26 Dec 2026 07:41:39 +0000</pubDate>
+    </item>
+    <item>
       <title>Glibc cbrt is not monotonic</title>
       <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
       <guid>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</guid>
       <description>nick-black.com</description>
       <pubDate>Sat, 26 Dec 2026 09:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adventures in hipsterland: trying out JJ</title>
+      <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
+      <guid>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</guid>
+      <description>rmpr.xyz</description>
+      <pubDate>Sun, 27 Dec 2026 07:48:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot</title>
+      <link>https://cargo-portable.netlify.app/</link>
+      <guid>https://cargo-portable.netlify.app/</guid>
+      <description>cargo-portable.netlify.app</description>
+      <pubDate>Sun, 27 Dec 2026 21:42:03 +0000</pubDate>
     </item>
     <item>
       <title>Moonotype, a font that runs Lua</title>
@@ -118,11 +132,11 @@
       <pubDate>Sat, 26 Dec 2026 09:50:37 +0000</pubDate>
     </item>
     <item>
-      <title>My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)</title>
-      <link>https://www.ralfj.de/blog/2026/12/22/dnssec.html</link>
-      <guid>https://www.ralfj.de/blog/2026/12/22/dnssec.html</guid>
-      <description>ralfj.de</description>
-      <pubDate>Sat, 26 Dec 2026 10:40:00 +0000</pubDate>
+      <title>Vistara: Making CXL Real</title>
+      <link>https://assets.kad8.com/vistara_camera_ready.pdf</link>
+      <guid>https://assets.kad8.com/vistara_camera_ready.pdf</guid>
+      <description>assets.kad8.com</description>
+      <pubDate>Sun, 27 Dec 2026 15:23:09 +0000</pubDate>
     </item>
     <item>
       <title>Rust’s LLM policy doesn’t work</title>
@@ -132,11 +146,11 @@
       <pubDate>Sun, 27 Dec 2026 02:19:01 +0000</pubDate>
     </item>
     <item>
-      <title>Vistara: Making CXL Real</title>
-      <link>https://assets.kad8.com/vistara_camera_ready.pdf</link>
-      <guid>https://assets.kad8.com/vistara_camera_ready.pdf</guid>
-      <description>assets.kad8.com</description>
-      <pubDate>Sun, 27 Dec 2026 15:23:09 +0000</pubDate>
+      <title>My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)</title>
+      <link>https://www.ralfj.de/blog/2026/12/22/dnssec.html</link>
+      <guid>https://www.ralfj.de/blog/2026/12/22/dnssec.html</guid>
+      <description>ralfj.de</description>
+      <pubDate>Sat, 26 Dec 2026 10:40:00 +0000</pubDate>
     </item>
     <item>
       <title>ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)</title>
@@ -153,11 +167,11 @@
       <pubDate>Sat, 26 Dec 2026 19:47:06 +0000</pubDate>
     </item>
     <item>
-      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
-      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
-      <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
-      <description>jbkempf.com</description>
-      <pubDate>Sun, 27 Dec 2026 12:10:59 +0000</pubDate>
+      <title>Self-study - CMU Intro to Database Systems Project 2 BPlusTree</title>
+      <link>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</link>
+      <guid>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</guid>
+      <description>abhinavomprakash.com</description>
+      <pubDate>Sun, 27 Dec 2026 03:41:57 +0000</pubDate>
     </item>
     <item>
       <title>A protocol for malleable software</title>
@@ -172,13 +186,6 @@
       <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
       <description>overengineer.dev</description>
       <pubDate>Sat, 26 Dec 2026 04:22:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Self-study - CMU Intro to Database Systems Project 2 BPlusTree</title>
-      <link>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</link>
-      <guid>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</guid>
-      <description>abhinavomprakash.com</description>
-      <pubDate>Sun, 27 Dec 2026 03:41:57 +0000</pubDate>
     </item>
     <item>
       <title>Freenet 1.0</title>
@@ -207,13 +214,6 @@
       <guid>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
       <description>blog.remote-mcp.com</description>
       <pubDate>Fri, 25 Dec 2026 09:10:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>10-411: Compilers for Machine Learning</title>
-      <link>https://10-411.com/</link>
-      <guid>https://10-411.com/</guid>
-      <description>10-411.com</description>
-      <pubDate>Sat, 26 Dec 2026 05:55:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
