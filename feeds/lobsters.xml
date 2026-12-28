@@ -4,20 +4,41 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:55:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:08:12 +0000</lastBuildDate>
     <item>
-      <title>"Goodbye, World!" A funeral for coding</title>
-      <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
-      <guid>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</guid>
-      <description>shkspr.mobi</description>
-      <pubDate>Sun, 27 Dec 2026 07:49:48 +0000</pubDate>
+      <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
+      <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
+      <guid>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</guid>
+      <description>blog.hboeck.de</description>
+      <pubDate>Mon, 28 Dec 2026 05:08:43 +0000</pubDate>
     </item>
     <item>
-      <title>Asahi Linux Progress Report: Linux 7.4</title>
-      <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
-      <guid>https://asahilinux.org/2026/12/progress-report-7-4/</guid>
-      <description>asahilinux.org</description>
-      <pubDate>Sun, 27 Dec 2026 03:33:17 +0000</pubDate>
+      <title>30 years on Linux, and where I'm going from there</title>
+      <link>https://chronicles.mad-scientist.club/tales/xxx/</link>
+      <guid>https://chronicles.mad-scientist.club/tales/xxx/</guid>
+      <description>chronicles.mad-scientist.club</description>
+      <pubDate>Sun, 27 Dec 2026 23:02:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Game of Trees moves into OpenBSD base, port removed</title>
+      <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
+      <guid>https://www.undeadly.org/cgi?action=article;sid=20261227194742</guid>
+      <description>undeadly.org</description>
+      <pubDate>Mon, 28 Dec 2026 04:19:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>What are you doing this week?</title>
+      <link>https://lobste.rs/s/ylovdt/what_are_you_doing_this_week</link>
+      <guid>https://lobste.rs/s/ylovdt/what_are_you_doing_this_week</guid>
+      <description>What are you doing this week?</description>
+      <pubDate>Mon, 28 Dec 2026 04:19:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>FM Radio Cartridge for Game Boy</title>
+      <link>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</link>
+      <guid>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</guid>
+      <description>github.com/epbarger</description>
+      <pubDate>Mon, 28 Dec 2026 00:20:18 +0000</pubDate>
     </item>
     <item>
       <title>Windows 3.1 source code leaked</title>
@@ -27,13 +48,6 @@
       <pubDate>Sun, 27 Dec 2026 10:16:47 +0000</pubDate>
     </item>
     <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</title>
-      <link>https://chunkofcoal.com/posts/gpu-json/</link>
-      <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
-      <description>chunkofcoal.com</description>
-      <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
-    </item>
-    <item>
       <title>Dither Programming Language</title>
       <link>https://dither-lang.netlify.app/</link>
       <guid>https://dither-lang.netlify.app/</guid>
@@ -41,11 +55,32 @@
       <pubDate>Sun, 27 Dec 2026 15:14:02 +0000</pubDate>
     </item>
     <item>
+      <title>youre telling me a QR coded this?</title>
+      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
+      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</title>
+      <link>https://chunkofcoal.com/posts/gpu-json/</link>
+      <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
+      <description>chunkofcoal.com</description>
+      <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
+    </item>
+    <item>
       <title>ARMing Java: digging into an obscure hardware JVM</title>
       <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
       <guid>https://fractalfir.github.io/generated_html/jazelle.html</guid>
       <description>github.com/fractalfir</description>
       <pubDate>Sun, 27 Dec 2026 12:09:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asahi Linux Progress Report: Linux 7.4</title>
+      <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
+      <guid>https://asahilinux.org/2026/12/progress-report-7-4/</guid>
+      <description>asahilinux.org</description>
+      <pubDate>Sun, 27 Dec 2026 03:33:17 +0000</pubDate>
     </item>
     <item>
       <title>conflagrate.software</title>
@@ -69,11 +104,11 @@
       <pubDate>Sun, 27 Dec 2026 06:36:57 +0000</pubDate>
     </item>
     <item>
-      <title>Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
-      <description>media.mit.edu</description>
-      <pubDate>Sat, 26 Dec 2026 13:56:57 +0000</pubDate>
+      <title>cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot</title>
+      <link>https://cargo-portable.netlify.app/</link>
+      <guid>https://cargo-portable.netlify.app/</guid>
+      <description>cargo-portable.netlify.app</description>
+      <pubDate>Sun, 27 Dec 2026 21:42:03 +0000</pubDate>
     </item>
     <item>
       <title>Spooky False Sharing at a Distance</title>
@@ -83,6 +118,20 @@
       <pubDate>Sun, 27 Dec 2026 11:05:54 +0000</pubDate>
     </item>
     <item>
+      <title>"Goodbye, World!" A funeral for coding</title>
+      <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
+      <guid>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</guid>
+      <description>shkspr.mobi</description>
+      <pubDate>Sun, 27 Dec 2026 07:49:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ho-ho-ho, it's a new pkgsrc (2026Q4) branch</title>
+      <link>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</link>
+      <guid>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</guid>
+      <description>mail-index.netbsd.org</description>
+      <pubDate>Mon, 28 Dec 2026 08:42:14 +0000</pubDate>
+    </item>
+    <item>
       <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
       <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
       <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
@@ -90,25 +139,11 @@
       <pubDate>Sun, 27 Dec 2026 12:10:59 +0000</pubDate>
     </item>
     <item>
-      <title>News/Merry Christmas 2026! NEVER SEEN</title>
-      <link>https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN</link>
-      <guid>https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN</guid>
-      <description>hiddenpalace.org</description>
-      <pubDate>Sat, 26 Dec 2026 19:05:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Publishing Git repos with a static site generator</title>
-      <link>https://alexwlchan.net/2026/static-git/</link>
-      <guid>https://alexwlchan.net/2026/static-git/</guid>
-      <description>alexwlchan.net</description>
-      <pubDate>Sat, 26 Dec 2026 07:41:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Glibc cbrt is not monotonic</title>
-      <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
-      <guid>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</guid>
-      <description>nick-black.com</description>
-      <pubDate>Sat, 26 Dec 2026 09:02:29 +0000</pubDate>
+      <title>Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</title>
+      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
+      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
+      <description>media.mit.edu</description>
+      <pubDate>Sat, 26 Dec 2026 13:56:57 +0000</pubDate>
     </item>
     <item>
       <title>Adventures in hipsterland: trying out JJ</title>
@@ -118,11 +153,25 @@
       <pubDate>Sun, 27 Dec 2026 07:48:43 +0000</pubDate>
     </item>
     <item>
-      <title>cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot</title>
-      <link>https://cargo-portable.netlify.app/</link>
-      <guid>https://cargo-portable.netlify.app/</guid>
-      <description>cargo-portable.netlify.app</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:03 +0000</pubDate>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://alexwlchan.net/2026/static-git/</link>
+      <guid>https://alexwlchan.net/2026/static-git/</guid>
+      <description>alexwlchan.net</description>
+      <pubDate>Sat, 26 Dec 2026 07:41:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>News/Merry Christmas 2026! NEVER SEEN</title>
+      <link>https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN</link>
+      <guid>https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN</guid>
+      <description>hiddenpalace.org</description>
+      <pubDate>Sat, 26 Dec 2026 19:05:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Glibc cbrt is not monotonic</title>
+      <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
+      <guid>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</guid>
+      <description>nick-black.com</description>
+      <pubDate>Sat, 26 Dec 2026 09:02:29 +0000</pubDate>
     </item>
     <item>
       <title>Moonotype, a font that runs Lua</title>
@@ -165,55 +214,6 @@
       <guid>https://sic.pm/about/purpose/</guid>
       <description>sic.pm</description>
       <pubDate>Sat, 26 Dec 2026 19:47:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Self-study - CMU Intro to Database Systems Project 2 BPlusTree</title>
-      <link>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</link>
-      <guid>https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/</guid>
-      <description>abhinavomprakash.com</description>
-      <pubDate>Sun, 27 Dec 2026 03:41:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>A protocol for malleable software</title>
-      <link>https://stevekrouse.com/fabric</link>
-      <guid>https://stevekrouse.com/fabric</guid>
-      <description>stevekrouse.com</description>
-      <pubDate>Sat, 26 Dec 2026 13:28:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Static site hosting, only slightly overengineered</title>
-      <link>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</link>
-      <guid>https://overengineer.dev/blog/2026/12/26/static-site-hosting/</guid>
-      <description>overengineer.dev</description>
-      <pubDate>Sat, 26 Dec 2026 04:22:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Freenet 1.0</title>
-      <link>https://freenet.org/about/news/freenet-1-0/</link>
-      <guid>https://freenet.org/about/news/freenet-1-0/</guid>
-      <description>freenet.org</description>
-      <pubDate>Fri, 25 Dec 2026 22:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>How BART works</title>
-      <link>https://gaissmai.github.io/bart/</link>
-      <guid>https://gaissmai.github.io/bart/</guid>
-      <description>github.com/gaissmai</description>
-      <pubDate>Sat, 26 Dec 2026 08:38:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>CLF: A Dependent Logical Framework for Concurrent Computations (2004)</title>
-      <link>https://www.cs.cmu.edu/~fp/papers/clf04.pdf</link>
-      <guid>https://www.cs.cmu.edu/~fp/papers/clf04.pdf</guid>
-      <description>cs.cmu.edu</description>
-      <pubDate>Sat, 26 Dec 2026 16:02:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Grug Brained AI-Developer: An LLM appendix</title>
-      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-      <guid>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
-      <description>blog.remote-mcp.com</description>
-      <pubDate>Fri, 25 Dec 2026 09:10:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

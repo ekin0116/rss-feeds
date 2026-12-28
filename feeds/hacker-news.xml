@@ -4,7 +4,63 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:55:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:08:09 +0000</lastBuildDate>
+    <item>
+      <title>OpenSSH 10.7 Released</title>
+      <link>https://www.openssh.org/releasenotes.html</link>
+      <guid>https://www.openssh.org/releasenotes.html</guid>
+      <description>( openssh.org )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>SomebodyGPT – Humans Replace AI</title>
+      <link>https://somebodygpt.com/</link>
+      <guid>https://somebodygpt.com/</guid>
+      <description>( somebodygpt.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>I'm Exhausted</title>
+      <link>https://news.ycombinator.com/item?id=51083345</link>
+      <guid>https://news.ycombinator.com/item?id=51083345</guid>
+      <description>I'm Exhausted</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
+      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
+      <guid>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
+      <description>( ccc.de )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Writing Leads to Thinking (and Not the Other Way Around)</title>
+      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
+      <guid>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
+      <description>( historians.org )</description>
+      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic is stealing researchers' work worldwide–and banning their accounts</title>
+      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+      <guid>https://twitter.com/centendwiz/status/2137249654743941211</guid>
+      <description>( twitter.com/centendwiz )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>FastAPI now supports MCP (powered by FastMCP)</title>
+      <link>https://fastapi.tiangolo.com/tutorial/mcp/</link>
+      <guid>https://fastapi.tiangolo.com/tutorial/mcp/</guid>
+      <description>( tiangolo.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test</title>
+      <link>https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html</link>
+      <guid>https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html</guid>
+      <description>( nytimes.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
     <item>
       <title>M4 Max on Linux: up to 2.8× the battery life</title>
       <link>https://axxzywastaken.github.io/aurora-feed/</link>
@@ -13,11 +69,95 @@
       <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
     </item>
     <item>
-      <title>Pulling Up the Ladder, Locking Down the Future</title>
-      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-      <guid>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
-      <description>( joshstrange.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
+      <title>Joining Thinking Machines</title>
+      <link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
+      <guid>https://www.andyrdt.com/posts/joining-thinking-machines</guid>
+      <description>( andyrdt.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What's your optimistic take on Software Engineering going forward?</title>
+      <link>https://news.ycombinator.com/item?id=51088098</link>
+      <guid>https://news.ycombinator.com/item?id=51088098</guid>
+      <description>Ask HN: What's your optimistic take on Software Engineering going forward?</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>NetHack 5.0.1</title>
+      <link>https://www.nethack.org/common/index.html</link>
+      <guid>https://www.nethack.org/common/index.html</guid>
+      <description>( nethack.org )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fsend – Computer-to-computer file transfer</title>
+      <link>https://github.com/polius/fsend</link>
+      <guid>https://github.com/polius/fsend</guid>
+      <description>( github.com/polius )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scientists found the missing nutrients bees need, boosting colonies up to 15x</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261220203223.htm</link>
+      <guid>https://www.sciencedaily.com/releases/2026/12/261220203223.htm</guid>
+      <description>( sciencedaily.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account</title>
+      <link>https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</link>
+      <guid>https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</guid>
+      <description>( github.com/cacti )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>University of Arizona Systems Down After Cybersecurity Incident</title>
+      <link>https://it.arizona.edu/incident</link>
+      <guid>https://it.arizona.edu/incident</guid>
+      <description>( arizona.edu )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Give Up on Games</title>
+      <link>https://ivysly.com/blog/i-give-up-on-games</link>
+      <guid>https://ivysly.com/blog/i-give-up-on-games</guid>
+      <description>( ivysly.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid>https://twitter.com/addyosmani/status/2137276318526148657</guid>
+      <description>( twitter.com/addyosmani )</description>
+      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Using Codex for echolocation on a Pixel 8</title>
+      <link>https://corlin.io/echo-orbit</link>
+      <guid>https://corlin.io/echo-orbit</guid>
+      <description>( corlin.io )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Insecure RSA Keys in China's Passport-Issuing Certificates</title>
+      <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
+      <guid>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</guid>
+      <description>( hboeck.de )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simulating audio effects with SPICE (2013)</title>
+      <link>https://hforsten.com/simulating-audio-effects-with-spice.html</link>
+      <guid>https://hforsten.com/simulating-audio-effects-with-spice.html</guid>
+      <description>( hforsten.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exploring CPU Caches</title>
+      <link>https://david.alvarezrosa.com/posts/exploring-cpu-caches/</link>
+      <guid>https://david.alvarezrosa.com/posts/exploring-cpu-caches/</guid>
+      <description>( alvarezrosa.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
     </item>
     <item>
       <title>Ansible Galaxy down over 24 hours, no ETA for recovery</title>
@@ -34,6 +174,34 @@
       <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
     </item>
     <item>
+      <title>Ask HN: What are you building in your Christmas holidays?</title>
+      <link>https://news.ycombinator.com/item?id=51080177</link>
+      <guid>https://news.ycombinator.com/item?id=51080177</guid>
+      <description>Ask HN: What are you building in your Christmas holidays?</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI will go down as the worst invention by humankind</title>
+      <link>https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</link>
+      <guid>https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</guid>
+      <description>( ivanca.github.io )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>A 3.7B-year-old continental core in Botswana is rewriting plate tectonics</title>
+      <link>https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics</link>
+      <guid>https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics</guid>
+      <description>( theguardian.com )</description>
+      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pulling Up the Ladder, Locking Down the Future</title>
+      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
+      <guid>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
+      <description>( joshstrange.com )</description>
+      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
+    </item>
+    <item>
       <title>AI in 2050: Three obsessions and a utopia</title>
       <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
       <guid>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
@@ -41,179 +209,11 @@
       <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid>https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <description>( twitter.com/addyosmani )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Running neural nets in Super Mario Bros. via arbitrary code execution</title>
-      <link>https://echo.ls/smb1-ace/</link>
-      <guid>https://echo.ls/smb1-ace/</guid>
-      <description>( echo.ls )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</title>
-      <link>https://eprint.iacr.org/2026/3595</link>
-      <guid>https://eprint.iacr.org/2026/3595</guid>
-      <description>( iacr.org )</description>
-      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why people don't use RSS readers</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <guid>https://dynomight.net/feed-readers/</guid>
-      <description>( dynomight.net )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ove-the-Air Computation Uses Interference to Crunch Data</title>
-      <link>https://spectrum.ieee.org/wireless-network-over-air-computation</link>
-      <guid>https://spectrum.ieee.org/wireless-network-over-air-computation</guid>
-      <description>( ieee.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Everything I know about arithmetic tensor geometry</title>
-      <link>http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html</link>
-      <guid>http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html</guid>
-      <description>( sigfpe.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Writing Leads to Thinking (and Not the Other Way Around)</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <description>( historians.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac</title>
-      <link>https://tinyapps.org/</link>
-      <guid>https://tinyapps.org/</guid>
-      <description>( tinyapps.org )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Model_Citizens: 40th Chaos Communication Congress</title>
-      <link>https://events.ccc.de/congress/2026/infos/startpage.html</link>
-      <guid>https://events.ccc.de/congress/2026/infos/startpage.html</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
-      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <guid>https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
-      <description>( epoch.ai )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
       <title>Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
       <link>https://arxiv.org/abs/2612.32252</link>
       <guid>https://arxiv.org/abs/2612.32252</guid>
       <description>( arxiv.org )</description>
       <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Desktop for Windows device checks: An analysis of Umber Finch</title>
-      <link>https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md</link>
-      <guid>https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md</guid>
-      <description>( github.com/liteloadercc )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Asahi Linux Progress Linux 7.4</title>
-      <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
-      <guid>https://asahilinux.org/2026/12/progress-report-7-4/</guid>
-      <description>( asahilinux.org )</description>
-      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>My Little Software Factory</title>
-      <link>https://obryant.dev/p/little-software-factory/</link>
-      <guid>https://obryant.dev/p/little-software-factory/</guid>
-      <description>( obryant.dev )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>New stool test detects 90% of colorectal cancer cases</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
-      <description>( sciencedaily.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Art and Architecture of the Temporary Barricade (2016)</title>
-      <link>https://placesjournal.org/article/architecture-of-barricades/</link>
-      <guid>https://placesjournal.org/article/architecture-of-barricades/</guid>
-      <description>( placesjournal.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10</title>
-      <link>https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</link>
-      <guid>https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</guid>
-      <description>( runtimenotes.com )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>"I Built a Camera Lens That Works Like the Human Eye" [video]</title>
-      <link>https://www.youtube.com/watch?v=C0heNYbhG3s</link>
-      <guid>https://www.youtube.com/watch?v=C0heNYbhG3s</guid>
-      <description>( youtube.com )</description>
-      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
-      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
-      <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
-      <description>( jbkempf.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Why don't tech workers have a strong union?</title>
-      <link>https://news.ycombinator.com/item?id=51081228</link>
-      <guid>https://news.ycombinator.com/item?id=51081228</guid>
-      <description>Ask HN: Why don't tech workers have a strong union?</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</guid>
-      <description>( media.mit.edu )</description>
-      <pubDate>Sun, 27 Dec 2026 03:29:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Frequency Modulation Synthesis</title>
-      <link>https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/</link>
-      <guid>https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/</guid>
-      <description>( spencersalazar.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>He was one of the world’s most wanted men, so he bought a west African country</title>
-      <link>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</link>
-      <guid>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</guid>
-      <description>( pulitzercenter.org )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay</title>
-      <link>https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/</link>
-      <guid>https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/</guid>
-      <description>( torrentfreak.com )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>I spent 4 days trying to fake a human mouse</title>
-      <link>https://sylvestre.dev/blog/human-mouse-movement</link>
-      <guid>https://sylvestre.dev/blog/human-mouse-movement</guid>
-      <description>( sylvestre.dev )</description>
-      <pubDate>Sun, 27 Dec 2026 12:22:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
