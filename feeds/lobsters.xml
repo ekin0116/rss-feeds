@@ -4,7 +4,14 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Tue, 29 Dec 2026 14:15:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:57:18 +0000</lastBuildDate>
+    <item>
+      <title>Why is everyone excited to be unemployed?</title>
+      <link>https://foal.neocities.org/post/llm_programming</link>
+      <guid>https://foal.neocities.org/post/llm_programming</guid>
+      <description>foal.neocities.org</description>
+      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
+    </item>
     <item>
       <title>Linux man-pages are no longer maintained due to lack of funding</title>
       <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
@@ -13,11 +20,39 @@
       <pubDate>Mon, 28 Dec 2026 19:08:58 +0000</pubDate>
     </item>
     <item>
-      <title>Why is everyone excited to be unemployed?</title>
-      <link>https://foal.neocities.org/post/llm_programming</link>
-      <guid>https://foal.neocities.org/post/llm_programming</guid>
-      <description>foal.neocities.org</description>
-      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
+      <title>The next wave of software innovation will come from removing layers</title>
+      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
+      <guid>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
+      <description>serce.me</description>
+      <pubDate>Tue, 29 Dec 2026 09:20:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building a statically typed shell</title>
+      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
+      <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
+      <description>crowdhailer.me</description>
+      <pubDate>Tue, 29 Dec 2026 07:14:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>niri v26.12 released</title>
+      <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
+      <guid>https://mastodon.online/@YaLTeR/117870110467920545</guid>
+      <description>mastodon.online</description>
+      <pubDate>Tue, 29 Dec 2026 11:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <description>blog.google</description>
+      <pubDate>Tue, 29 Dec 2026 09:03:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nice Plaintext Formats</title>
+      <link>https://aartaka.me/plaintext-formats.html</link>
+      <guid>https://aartaka.me/plaintext-formats.html</guid>
+      <description>aartaka.me</description>
+      <pubDate>Tue, 29 Dec 2026 11:08:16 +0000</pubDate>
     </item>
     <item>
       <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
@@ -34,11 +69,25 @@
       <pubDate>Mon, 28 Dec 2026 05:08:43 +0000</pubDate>
     </item>
     <item>
+      <title>glibc local privilege escalation bug</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <guid>https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+      <description>wakefield.co</description>
+      <pubDate>Tue, 29 Dec 2026 14:41:35 +0000</pubDate>
+    </item>
+    <item>
       <title>HTML Cheat Sheet</title>
       <link>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</link>
       <guid>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</guid>
       <description>syntaxsimplified.com</description>
       <pubDate>Mon, 28 Dec 2026 23:58:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Quake 3 changed my life</title>
+      <link>https://microfox.dev/blog/12-09-btx</link>
+      <guid>https://microfox.dev/blog/12-09-btx</guid>
+      <description>microfox.dev</description>
+      <pubDate>Tue, 29 Dec 2026 10:55:25 +0000</pubDate>
     </item>
     <item>
       <title>The recovery of the Morris Worm's original source code, after 38 years</title>
@@ -55,18 +104,25 @@
       <pubDate>Tue, 29 Dec 2026 02:43:37 +0000</pubDate>
     </item>
     <item>
-      <title>youre telling me a QR coded this?</title>
-      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
-      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
-      <description>media.ccc.de</description>
-      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
-    </item>
-    <item>
       <title>deployhut: Deploy configs for sourcehut pages</title>
       <link>https://deployhut.site/</link>
       <guid>https://deployhut.site/</guid>
       <description>deployhut.site</description>
       <pubDate>Tue, 29 Dec 2026 07:33:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>BeanDeck: a Z80 SBC "cyber deck"</title>
+      <link>https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/</link>
+      <guid>https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/</guid>
+      <description>painfuldiodes.wordpress.com</description>
+      <pubDate>Tue, 29 Dec 2026 15:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+      <description>openwall.com</description>
+      <pubDate>Tue, 29 Dec 2026 16:02:02 +0000</pubDate>
     </item>
     <item>
       <title>Lite XL compiled into WebAssembly</title>
@@ -76,11 +132,25 @@
       <pubDate>Tue, 29 Dec 2026 04:44:57 +0000</pubDate>
     </item>
     <item>
-      <title>Building a statically typed shell</title>
-      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
-      <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
-      <description>crowdhailer.me</description>
-      <pubDate>Tue, 29 Dec 2026 07:14:05 +0000</pubDate>
+      <title>When a Google AI Overview sends you to Baidu URLs and… there's something “strange”</title>
+      <link>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</link>
+      <guid>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</guid>
+      <description>mjcachon.com</description>
+      <pubDate>Tue, 29 Dec 2026 11:59:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>youre telling me a QR coded this?</title>
+      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
+      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Small, quirky, needy: building language models from scratch (CCC talk)</title>
+      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
+      <guid>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Tue, 29 Dec 2026 12:32:36 +0000</pubDate>
     </item>
     <item>
       <title>Using Merkle trees as a final line of defense (and a challenge!)</title>
@@ -95,6 +165,13 @@
       <guid>https://www.openssh.org/releasenotes.html</guid>
       <description>openssh.org</description>
       <pubDate>Mon, 28 Dec 2026 09:28:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Birth of 386BSD</title>
+      <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
+      <guid>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
+      <description>fosscomics.com</description>
+      <pubDate>Tue, 29 Dec 2026 14:24:40 +0000</pubDate>
     </item>
     <item>
       <title>Game of Trees moves into OpenBSD base, port removed</title>
@@ -137,83 +214,6 @@
       <guid>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
       <description>media.ccc.de</description>
       <pubDate>Mon, 28 Dec 2026 09:29:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>FM Radio Cartridge for Game Boy</title>
-      <link>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</link>
-      <guid>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</guid>
-      <description>github.com/epbarger</description>
-      <pubDate>Mon, 28 Dec 2026 00:20:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ho-ho-ho, it's a new pkgsrc (2026Q4) branch</title>
-      <link>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</link>
-      <guid>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</guid>
-      <description>mail-index.netbsd.org</description>
-      <pubDate>Mon, 28 Dec 2026 08:42:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
-      <link>https://arxiv.org/abs/2612.17672</link>
-      <guid>https://arxiv.org/abs/2612.17672</guid>
-      <description>arxiv.org</description>
-      <pubDate>Mon, 28 Dec 2026 18:19:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>DrawerLLM: Always on local AI Server for the tablets sitting in your drawer</title>
-      <link>https://yazlabs.com/case-studies/drawerllm/</link>
-      <guid>https://yazlabs.com/case-studies/drawerllm/</guid>
-      <description>yazlabs.com</description>
-      <pubDate>Tue, 29 Dec 2026 04:56:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Effective ML Revisited (2011)</title>
-      <link>https://blog.janestreet.com/effective-ml-revisited/</link>
-      <guid>https://blog.janestreet.com/effective-ml-revisited/</guid>
-      <description>blog.janestreet.com</description>
-      <pubDate>Mon, 28 Dec 2026 19:42:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Windows 3.1 source code leaked</title>
-      <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
-      <guid>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
-      <description>osnews.com</description>
-      <pubDate>Sun, 27 Dec 2026 10:16:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</title>
-      <link>https://chunkofcoal.com/posts/gpu-json/</link>
-      <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
-      <description>chunkofcoal.com</description>
-      <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dither Programming Language</title>
-      <link>https://dither-lang.netlify.app/</link>
-      <guid>https://dither-lang.netlify.app/</guid>
-      <description>dither-lang.netlify.app</description>
-      <pubDate>Sun, 27 Dec 2026 15:14:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo</title>
-      <link>https://liljedue.dk/blog/maximum-subarray-sum-2/</link>
-      <guid>https://liljedue.dk/blog/maximum-subarray-sum-2/</guid>
-      <description>liljedue.dk</description>
-      <pubDate>Mon, 28 Dec 2026 14:23:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>ARMing Java: digging into an obscure hardware JVM</title>
-      <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
-      <guid>https://fractalfir.github.io/generated_html/jazelle.html</guid>
-      <description>github.com/fractalfir</description>
-      <pubDate>Sun, 27 Dec 2026 12:09:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Asahi Linux Progress Report: Linux 7.4</title>
-      <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
-      <guid>https://asahilinux.org/2026/12/progress-report-7-4/</guid>
-      <description>asahilinux.org</description>
-      <pubDate>Sun, 27 Dec 2026 03:33:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
