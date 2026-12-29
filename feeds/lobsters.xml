@@ -4,13 +4,27 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Mon, 28 Dec 2026 15:08:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:22:26 +0000</lastBuildDate>
     <item>
       <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
       <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
       <guid>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</guid>
       <description>blog.hboeck.de</description>
       <pubDate>Mon, 28 Dec 2026 05:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
+      <link>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</link>
+      <guid>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</guid>
+      <description>sporks.space</description>
+      <pubDate>Mon, 28 Dec 2026 11:51:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>youre telling me a QR coded this?</title>
+      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
+      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
     </item>
     <item>
       <title>30 years on Linux, and where I'm going from there</title>
@@ -27,6 +41,20 @@
       <pubDate>Mon, 28 Dec 2026 04:19:54 +0000</pubDate>
     </item>
     <item>
+      <title>OpenSSH: 10.7</title>
+      <link>https://www.openssh.org/releasenotes.html</link>
+      <guid>https://www.openssh.org/releasenotes.html</guid>
+      <description>openssh.org</description>
+      <pubDate>Mon, 28 Dec 2026 09:28:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>40c3 lobste.rs meetup</title>
+      <link>https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/</link>
+      <guid>https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/</guid>
+      <description>events.ccc.de</description>
+      <pubDate>Mon, 28 Dec 2026 09:55:34 +0000</pubDate>
+    </item>
+    <item>
       <title>What are you doing this week?</title>
       <link>https://lobste.rs/s/ylovdt/what_are_you_doing_this_week</link>
       <guid>https://lobste.rs/s/ylovdt/what_are_you_doing_this_week</guid>
@@ -41,11 +69,39 @@
       <pubDate>Mon, 28 Dec 2026 00:20:18 +0000</pubDate>
     </item>
     <item>
+      <title>Linux man-pages are no longer maintained due to lack of funding</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
+      <guid>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</guid>
+      <description>lwn.net</description>
+      <pubDate>Mon, 28 Dec 2026 19:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</title>
+      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
+      <guid>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Mon, 28 Dec 2026 09:29:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ho-ho-ho, it's a new pkgsrc (2026Q4) branch</title>
+      <link>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</link>
+      <guid>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</guid>
+      <description>mail-index.netbsd.org</description>
+      <pubDate>Mon, 28 Dec 2026 08:42:14 +0000</pubDate>
+    </item>
+    <item>
       <title>Windows 3.1 source code leaked</title>
       <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
       <guid>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
       <description>osnews.com</description>
       <pubDate>Sun, 27 Dec 2026 10:16:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</title>
+      <link>https://chunkofcoal.com/posts/gpu-json/</link>
+      <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
+      <description>chunkofcoal.com</description>
+      <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
     </item>
     <item>
       <title>Dither Programming Language</title>
@@ -55,18 +111,18 @@
       <pubDate>Sun, 27 Dec 2026 15:14:02 +0000</pubDate>
     </item>
     <item>
-      <title>youre telling me a QR coded this?</title>
-      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
-      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
-      <description>media.ccc.de</description>
-      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
+      <title>ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://arxiv.org/abs/2612.17672</link>
+      <guid>https://arxiv.org/abs/2612.17672</guid>
+      <description>arxiv.org</description>
+      <pubDate>Mon, 28 Dec 2026 18:19:08 +0000</pubDate>
     </item>
     <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</title>
-      <link>https://chunkofcoal.com/posts/gpu-json/</link>
-      <guid>https://chunkofcoal.com/posts/gpu-json/</guid>
-      <description>chunkofcoal.com</description>
-      <pubDate>Sun, 27 Dec 2026 10:49:14 +0000</pubDate>
+      <title>From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo</title>
+      <link>https://liljedue.dk/blog/maximum-subarray-sum-2/</link>
+      <guid>https://liljedue.dk/blog/maximum-subarray-sum-2/</guid>
+      <description>liljedue.dk</description>
+      <pubDate>Mon, 28 Dec 2026 14:23:17 +0000</pubDate>
     </item>
     <item>
       <title>ARMing Java: digging into an obscure hardware JVM</title>
@@ -90,6 +146,13 @@
       <pubDate>Sun, 27 Dec 2026 04:43:16 +0000</pubDate>
     </item>
     <item>
+      <title>cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot</title>
+      <link>https://cargo-portable.netlify.app/</link>
+      <guid>https://cargo-portable.netlify.app/</guid>
+      <description>cargo-portable.netlify.app</description>
+      <pubDate>Sun, 27 Dec 2026 21:42:03 +0000</pubDate>
+    </item>
+    <item>
       <title>New Collision Attacks on SHA-512</title>
       <link>https://eprint.iacr.org/2026/3595</link>
       <guid>https://eprint.iacr.org/2026/3595</guid>
@@ -104,18 +167,11 @@
       <pubDate>Sun, 27 Dec 2026 06:36:57 +0000</pubDate>
     </item>
     <item>
-      <title>cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot</title>
-      <link>https://cargo-portable.netlify.app/</link>
-      <guid>https://cargo-portable.netlify.app/</guid>
-      <description>cargo-portable.netlify.app</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spooky False Sharing at a Distance</title>
-      <link>https://orlp.net/blog/spooky-false-sharing/</link>
-      <guid>https://orlp.net/blog/spooky-false-sharing/</guid>
-      <description>orlp.net</description>
-      <pubDate>Sun, 27 Dec 2026 11:05:54 +0000</pubDate>
+      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
+      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
+      <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
+      <description>jbkempf.com</description>
+      <pubDate>Sun, 27 Dec 2026 12:10:59 +0000</pubDate>
     </item>
     <item>
       <title>"Goodbye, World!" A funeral for coding</title>
@@ -125,18 +181,11 @@
       <pubDate>Sun, 27 Dec 2026 07:49:48 +0000</pubDate>
     </item>
     <item>
-      <title>Ho-ho-ho, it's a new pkgsrc (2026Q4) branch</title>
-      <link>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</link>
-      <guid>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html</guid>
-      <description>mail-index.netbsd.org</description>
-      <pubDate>Mon, 28 Dec 2026 08:42:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
-      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
-      <guid>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
-      <description>jbkempf.com</description>
-      <pubDate>Sun, 27 Dec 2026 12:10:59 +0000</pubDate>
+      <title>Spooky False Sharing at a Distance</title>
+      <link>https://orlp.net/blog/spooky-false-sharing/</link>
+      <guid>https://orlp.net/blog/spooky-false-sharing/</guid>
+      <description>orlp.net</description>
+      <pubDate>Sun, 27 Dec 2026 11:05:54 +0000</pubDate>
     </item>
     <item>
       <title>Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</title>
@@ -165,55 +214,6 @@
       <guid>https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN</guid>
       <description>hiddenpalace.org</description>
       <pubDate>Sat, 26 Dec 2026 19:05:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Glibc cbrt is not monotonic</title>
-      <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
-      <guid>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</guid>
-      <description>nick-black.com</description>
-      <pubDate>Sat, 26 Dec 2026 09:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Moonotype, a font that runs Lua</title>
-      <link>https://moonotype.jross.dev/</link>
-      <guid>https://moonotype.jross.dev/</guid>
-      <description>moonotype.jross.dev</description>
-      <pubDate>Sat, 26 Dec 2026 09:50:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vistara: Making CXL Real</title>
-      <link>https://assets.kad8.com/vistara_camera_ready.pdf</link>
-      <guid>https://assets.kad8.com/vistara_camera_ready.pdf</guid>
-      <description>assets.kad8.com</description>
-      <pubDate>Sun, 27 Dec 2026 15:23:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rust’s LLM policy doesn’t work</title>
-      <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
-      <guid>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</guid>
-      <description>txt.ltdk.xyz</description>
-      <pubDate>Sun, 27 Dec 2026 02:19:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)</title>
-      <link>https://www.ralfj.de/blog/2026/12/22/dnssec.html</link>
-      <guid>https://www.ralfj.de/blog/2026/12/22/dnssec.html</guid>
-      <description>ralfj.de</description>
-      <pubDate>Sat, 26 Dec 2026 10:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)</title>
-      <link>https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/</link>
-      <guid>https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/</guid>
-      <description>softwaremechanic.mataroa.blog</description>
-      <pubDate>Sun, 27 Dec 2026 08:37:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[sic] is by humans, for humans and about humans - statement of purpose</title>
-      <link>https://sic.pm/about/purpose/</link>
-      <guid>https://sic.pm/about/purpose/</guid>
-      <description>sic.pm</description>
-      <pubDate>Sat, 26 Dec 2026 19:47:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -4,7 +4,84 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Mon, 28 Dec 2026 15:08:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:22:22 +0000</lastBuildDate>
+    <item>
+      <title>Time to DeClaude</title>
+      <link>https://de-claude.net/</link>
+      <guid>https://de-claude.net/</guid>
+      <description>( de-claude.net )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linux man-pages are no longer maintained due to lack of funding</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
+      <guid>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
+      <description>( lwn.net )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Check if Claude's trojan ran on your device</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid>https://github.com/LayoutXML/Umber-Finch-check</guid>
+      <description>( github.com/layoutxml )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike</title>
+      <link>https://www.petervijeh.com/projects/cuba-strike</link>
+      <guid>https://www.petervijeh.com/projects/cuba-strike</guid>
+      <description>( petervijeh.com )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fraude – Anthropic Wall of Shame</title>
+      <link>https://edison-land.github.io/fraude/?lang=en</link>
+      <guid>https://edison-land.github.io/fraude/?lang=en</guid>
+      <description>( edison-land.github.io )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claymation with Three.js</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid>https://github.com/fournarin/claymation</guid>
+      <description>( github.com/fournarin )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>What will enter the public domain in 2027?</title>
+      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
+      <guid>https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
+      <description>( publicdomainreview.org )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Major breach of Ansible's official registry</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid>https://lava.security/blog/ansible-galaxy-compromise</guid>
+      <description>( lava.security )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
+      <description>( fredgao.com )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders</title>
+      <link>https://lamaterial.com/p/x2-six-flags-investigation</link>
+      <guid>https://lamaterial.com/p/x2-six-flags-investigation</guid>
+      <description>( lamaterial.com )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inference Cooperative</title>
+      <link>https://inference.coop/</link>
+      <guid>https://inference.coop/</guid>
+      <description>( inference.coop )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
     <item>
       <title>OpenSSH 10.7 Released</title>
       <link>https://www.openssh.org/releasenotes.html</link>
@@ -13,46 +90,67 @@
       <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
     </item>
     <item>
-      <title>SomebodyGPT – Humans Replace AI</title>
-      <link>https://somebodygpt.com/</link>
-      <guid>https://somebodygpt.com/</guid>
-      <description>( somebodygpt.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Lockfree Programming: A Mental Model</title>
+      <link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
+      <guid>https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
+      <description>( xorvoid.com )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>I'm Exhausted</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <guid>https://news.ycombinator.com/item?id=51083345</guid>
-      <description>I'm Exhausted</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Mosquito biting preferences at a large music festival</title>
+      <link>https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</link>
+      <guid>https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</guid>
+      <description>( plos.org )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
-      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
-      <guid>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Springer Nature websites offline for days after cyberattack</title>
+      <link>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</link>
+      <guid>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</guid>
+      <description>( science.org )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>Writing Leads to Thinking (and Not the Other Way Around)</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <description>( historians.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
+      <title>The recovery of the Morris Worm's original source code, after 38 years</title>
+      <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
+      <guid>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</guid>
+      <description>( stratosphereips.org )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic is stealing researchers' work worldwide–and banning their accounts</title>
-      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-      <guid>https://twitter.com/centendwiz/status/2137249654743941211</guid>
-      <description>( twitter.com/centendwiz )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Old cRPGs on a Cheap Plastic Handheld</title>
+      <link>https://max.engineer/miyoo-flip-crpgs</link>
+      <guid>https://max.engineer/miyoo-flip-crpgs</guid>
+      <description>( max.engineer )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>FastAPI now supports MCP (powered by FastMCP)</title>
-      <link>https://fastapi.tiangolo.com/tutorial/mcp/</link>
-      <guid>https://fastapi.tiangolo.com/tutorial/mcp/</guid>
-      <description>( tiangolo.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Show HN: Stem Fission, a new music source separation model</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid>https://github.com/facebookresearch/stem-fission</guid>
+      <description>( github.com/facebookresearch )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fingerprinting the Encoder – Part II</title>
+      <link>https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/</link>
+      <guid>https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/</guid>
+      <description>( hendrvx.bearblog.dev )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beyond the Git bottleneck: scaling Git on any server</title>
+      <link>https://www.source.dev/journal/beyond-the-git-bottleneck</link>
+      <guid>https://www.source.dev/journal/beyond-the-git-bottleneck</guid>
+      <description>( source.dev )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>QBasically</title>
+      <link>https://www.qbasically.com/</link>
+      <guid>https://www.qbasically.com/</guid>
+      <description>( qbasically.com )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
       <title>A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test</title>
@@ -62,67 +160,32 @@
       <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
     </item>
     <item>
-      <title>M4 Max on Linux: up to 2.8× the battery life</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <guid>https://axxzywastaken.github.io/aurora-feed/</guid>
-      <description>( axxzywastaken.github.io )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
+      <title>Progress in the slow removal of high memory</title>
+      <link>https://lwn.net/Articles/1111617/</link>
+      <guid>https://lwn.net/Articles/1111617/</guid>
+      <description>( lwn.net )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>Joining Thinking Machines</title>
-      <link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
-      <guid>https://www.andyrdt.com/posts/joining-thinking-machines</guid>
-      <description>( andyrdt.com )</description>
+      <title>A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
+      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
+      <guid>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
+      <description>( ccc.de )</description>
       <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What's your optimistic take on Software Engineering going forward?</title>
-      <link>https://news.ycombinator.com/item?id=51088098</link>
-      <guid>https://news.ycombinator.com/item?id=51088098</guid>
-      <description>Ask HN: What's your optimistic take on Software Engineering going forward?</description>
+      <title>Anthropic is stealing researchers' work worldwide–and banning their accounts</title>
+      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+      <guid>https://twitter.com/centendwiz/status/2137249654743941211</guid>
+      <description>( twitter.com/centendwiz )</description>
       <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
     </item>
     <item>
-      <title>NetHack 5.0.1</title>
-      <link>https://www.nethack.org/common/index.html</link>
-      <guid>https://www.nethack.org/common/index.html</guid>
-      <description>( nethack.org )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fsend – Computer-to-computer file transfer</title>
-      <link>https://github.com/polius/fsend</link>
-      <guid>https://github.com/polius/fsend</guid>
-      <description>( github.com/polius )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scientists found the missing nutrients bees need, boosting colonies up to 15x</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220203223.htm</link>
-      <guid>https://www.sciencedaily.com/releases/2026/12/261220203223.htm</guid>
-      <description>( sciencedaily.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account</title>
-      <link>https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</link>
-      <guid>https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</guid>
-      <description>( github.com/cacti )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>University of Arizona Systems Down After Cybersecurity Incident</title>
-      <link>https://it.arizona.edu/incident</link>
-      <guid>https://it.arizona.edu/incident</guid>
-      <description>( arizona.edu )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>I Give Up on Games</title>
-      <link>https://ivysly.com/blog/i-give-up-on-games</link>
-      <guid>https://ivysly.com/blog/i-give-up-on-games</guid>
-      <description>( ivysly.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
+      <link>https://yacht-simulator.up.railway.app</link>
+      <guid>https://yacht-simulator.up.railway.app</guid>
+      <description>( railway.app )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
@@ -132,88 +195,25 @@
       <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
     </item>
     <item>
-      <title>Using Codex for echolocation on a Pixel 8</title>
-      <link>https://corlin.io/echo-orbit</link>
-      <guid>https://corlin.io/echo-orbit</guid>
-      <description>( corlin.io )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent</title>
+      <link>https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent</link>
+      <guid>https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent</guid>
+      <description>( gwu.edu )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>Insecure RSA Keys in China's Passport-Issuing Certificates</title>
-      <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
-      <guid>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</guid>
-      <description>( hboeck.de )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
+      <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
+      <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
+      <guid>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</guid>
+      <description>( github.com/aligned-institute )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
     <item>
-      <title>Simulating audio effects with SPICE (2013)</title>
-      <link>https://hforsten.com/simulating-audio-effects-with-spice.html</link>
-      <guid>https://hforsten.com/simulating-audio-effects-with-spice.html</guid>
-      <description>( hforsten.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Exploring CPU Caches</title>
-      <link>https://david.alvarezrosa.com/posts/exploring-cpu-caches/</link>
-      <guid>https://david.alvarezrosa.com/posts/exploring-cpu-caches/</guid>
-      <description>( alvarezrosa.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ansible Galaxy down over 24 hours, no ETA for recovery</title>
-      <link>https://status.ansible.community</link>
-      <guid>https://status.ansible.community</guid>
-      <description>( ansible.community )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <guid>http://chunkofcoal.com/posts/gpu-json/</guid>
-      <description>( chunkofcoal.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: What are you building in your Christmas holidays?</title>
-      <link>https://news.ycombinator.com/item?id=51080177</link>
-      <guid>https://news.ycombinator.com/item?id=51080177</guid>
-      <description>Ask HN: What are you building in your Christmas holidays?</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI will go down as the worst invention by humankind</title>
-      <link>https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</link>
-      <guid>https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/</guid>
-      <description>( ivanca.github.io )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>A 3.7B-year-old continental core in Botswana is rewriting plate tectonics</title>
-      <link>https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics</link>
-      <guid>https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics</guid>
-      <description>( theguardian.com )</description>
-      <pubDate>Mon, 28 Dec 2026 15:08:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pulling Up the Ladder, Locking Down the Future</title>
-      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-      <guid>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
-      <description>( joshstrange.com )</description>
-      <pubDate>Sun, 27 Dec 2026 21:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI in 2050: Three obsessions and a utopia</title>
-      <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
-      <guid>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
-      <description>( royalsociety.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
-      <link>https://arxiv.org/abs/2612.32252</link>
-      <guid>https://arxiv.org/abs/2612.32252</guid>
-      <description>( arxiv.org )</description>
-      <pubDate>Mon, 28 Dec 2026 03:55:31 +0000</pubDate>
+      <title>Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]</title>
+      <link>https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer</link>
+      <guid>https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer</guid>
+      <description>( ccc.de )</description>
+      <pubDate>Tue, 29 Dec 2026 01:22:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
