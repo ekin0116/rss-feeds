@@ -4,28 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 30 Dec 2026 04:11:44 +0000</lastBuildDate>
-    <item>
-      <title>Why is everyone excited to be unemployed?</title>
-      <link>https://foal.neocities.org/post/llm_programming</link>
-      <guid>https://foal.neocities.org/post/llm_programming</guid>
-      <description>foal.neocities.org</description>
-      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>The next wave of software innovation will come from removing layers</title>
-      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
-      <guid>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
-      <description>serce.me</description>
-      <pubDate>Tue, 29 Dec 2026 09:20:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linux man-pages are no longer maintained due to lack of funding</title>
-      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
-      <guid>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</guid>
-      <description>lwn.net</description>
-      <pubDate>Mon, 28 Dec 2026 19:08:58 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 13:25:40 +0000</lastBuildDate>
     <item>
       <title>glibc local privilege escalation bug</title>
       <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
@@ -34,53 +13,11 @@
       <pubDate>Tue, 29 Dec 2026 14:41:35 +0000</pubDate>
     </item>
     <item>
-      <title>niri v26.12 released</title>
-      <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
-      <guid>https://mastodon.online/@YaLTeR/117870110467920545</guid>
-      <description>mastodon.online</description>
-      <pubDate>Tue, 29 Dec 2026 11:00:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building a statically typed shell</title>
-      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
-      <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
-      <description>crowdhailer.me</description>
-      <pubDate>Tue, 29 Dec 2026 07:14:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nice Plaintext Formats</title>
-      <link>https://aartaka.me/plaintext-formats.html</link>
-      <guid>https://aartaka.me/plaintext-formats.html</guid>
-      <description>aartaka.me</description>
-      <pubDate>Tue, 29 Dec 2026 11:08:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <guid>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <description>blog.google</description>
-      <pubDate>Tue, 29 Dec 2026 09:03:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <guid>https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-      <description>openwall.com</description>
-      <pubDate>Tue, 29 Dec 2026 16:02:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
-      <link>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</link>
-      <guid>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</guid>
-      <description>sporks.space</description>
-      <pubDate>Mon, 28 Dec 2026 11:51:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Quake 3 changed my life</title>
-      <link>https://microfox.dev/blog/12-09-btx</link>
-      <guid>https://microfox.dev/blog/12-09-btx</guid>
-      <description>microfox.dev</description>
-      <pubDate>Tue, 29 Dec 2026 10:55:25 +0000</pubDate>
+      <title>Why is everyone excited to be unemployed?</title>
+      <link>https://foal.neocities.org/post/llm_programming</link>
+      <guid>https://foal.neocities.org/post/llm_programming</guid>
+      <description>foal.neocities.org</description>
+      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
     </item>
     <item>
       <title>I'm Leaving GitHub, Personally</title>
@@ -90,11 +27,144 @@
       <pubDate>Tue, 29 Dec 2026 19:32:46 +0000</pubDate>
     </item>
     <item>
-      <title>HTML Cheat Sheet</title>
-      <link>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</link>
-      <guid>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</guid>
-      <description>syntaxsimplified.com</description>
-      <pubDate>Mon, 28 Dec 2026 23:58:05 +0000</pubDate>
+      <title>The next wave of software innovation will come from removing layers</title>
+      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
+      <guid>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
+      <description>serce.me</description>
+      <pubDate>Tue, 29 Dec 2026 09:20:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>niri v26.12 released</title>
+      <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
+      <guid>https://mastodon.online/@YaLTeR/117870110467920545</guid>
+      <description>mastodon.online</description>
+      <pubDate>Tue, 29 Dec 2026 11:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linux man-pages are no longer maintained due to lack of funding</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
+      <guid>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</guid>
+      <description>lwn.net</description>
+      <pubDate>Mon, 28 Dec 2026 19:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
+      <link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
+      <guid>https://gleam.run/news/banning-zerover-and-verifying-semver/</guid>
+      <description>gleam.run</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why I love Julia</title>
+      <link>https://blog.ofdisorder.de/blogs/006.html</link>
+      <guid>https://blog.ofdisorder.de/blogs/006.html</guid>
+      <description>blog.ofdisorder.de</description>
+      <pubDate>Wed, 30 Dec 2026 02:26:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building a statically typed shell</title>
+      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
+      <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
+      <description>crowdhailer.me</description>
+      <pubDate>Tue, 29 Dec 2026 07:14:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>The story of my reward check from Don Knuth</title>
+      <link>https://mathstodon.xyz/@byorgey/117673139818437657</link>
+      <guid>https://mathstodon.xyz/@byorgey/117673139818437657</guid>
+      <description>mathstodon.xyz</description>
+      <pubDate>Wed, 30 Dec 2026 04:58:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nice Plaintext Formats</title>
+      <link>https://aartaka.me/plaintext-formats.html</link>
+      <guid>https://aartaka.me/plaintext-formats.html</guid>
+      <description>aartaka.me</description>
+      <pubDate>Tue, 29 Dec 2026 11:08:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>File descriptors with strings attached</title>
+      <link>https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/</link>
+      <guid>https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/</guid>
+      <description>lwn.net</description>
+      <pubDate>Tue, 29 Dec 2026 20:08:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+      <description>openwall.com</description>
+      <pubDate>Tue, 29 Dec 2026 16:02:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>String operations are evil (2025)</title>
+      <link>https://boppreh.com/strings</link>
+      <guid>https://boppreh.com/strings</guid>
+      <description>boppreh.com</description>
+      <pubDate>Tue, 29 Dec 2026 21:20:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Upgrading SSH keys</title>
+      <link>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</link>
+      <guid>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</guid>
+      <description>hugovk.dev</description>
+      <pubDate>Wed, 30 Dec 2026 06:03:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <description>blog.google</description>
+      <pubDate>Tue, 29 Dec 2026 09:03:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Quake 3 changed my life</title>
+      <link>https://microfox.dev/blog/12-09-btx</link>
+      <guid>https://microfox.dev/blog/12-09-btx</guid>
+      <description>microfox.dev</description>
+      <pubDate>Tue, 29 Dec 2026 10:55:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline</title>
+      <link>https://kol-ot.org/en/</link>
+      <guid>https://kol-ot.org/en/</guid>
+      <description>kol-ot.org</description>
+      <pubDate>Wed, 30 Dec 2026 06:10:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice</title>
+      <link>https://pentester.ca/blog/troomi</link>
+      <guid>https://pentester.ca/blog/troomi</guid>
+      <description>pentester.ca</description>
+      <pubDate>Wed, 30 Dec 2026 00:40:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Birth of 386BSD</title>
+      <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
+      <guid>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
+      <description>fosscomics.com</description>
+      <pubDate>Tue, 29 Dec 2026 14:24:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>What are Capability-Based Systems? (2016)</title>
+      <link>https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html</link>
+      <guid>https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html</guid>
+      <description>seas.gwu.edu</description>
+      <pubDate>Tue, 29 Dec 2026 22:33:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
+      <link>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</link>
+      <guid>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</guid>
+      <description>sporks.space</description>
+      <pubDate>Mon, 28 Dec 2026 11:51:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities</title>
+      <link>https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities</link>
+      <guid>https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Tue, 29 Dec 2026 17:36:59 +0000</pubDate>
     </item>
     <item>
       <title>BeanDeck: a Z80 SBC "cyber deck"</title>
@@ -102,6 +172,13 @@
       <guid>https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/</guid>
       <description>painfuldiodes.wordpress.com</description>
       <pubDate>Tue, 29 Dec 2026 15:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HTML Cheat Sheet</title>
+      <link>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</link>
+      <guid>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html</guid>
+      <description>syntaxsimplified.com</description>
+      <pubDate>Mon, 28 Dec 2026 23:58:05 +0000</pubDate>
     </item>
     <item>
       <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
@@ -116,13 +193,6 @@
       <guid>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</guid>
       <description>stratosphereips.org</description>
       <pubDate>Mon, 28 Dec 2026 20:54:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Birth of 386BSD</title>
-      <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
-      <guid>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
-      <description>fosscomics.com</description>
-      <pubDate>Tue, 29 Dec 2026 14:24:40 +0000</pubDate>
     </item>
     <item>
       <title>Latch</title>
@@ -144,76 +214,6 @@
       <guid>https://kpdyer.com/publications/dualcoll.pdf</guid>
       <description>kpdyer.com</description>
       <pubDate>Tue, 29 Dec 2026 16:27:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>deployhut: Deploy configs for sourcehut pages</title>
-      <link>https://deployhut.site/</link>
-      <guid>https://deployhut.site/</guid>
-      <description>deployhut.site</description>
-      <pubDate>Tue, 29 Dec 2026 07:33:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>When a Google AI Overview sends you to Baidu URLs and… there's something “strange”</title>
-      <link>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</link>
-      <guid>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</guid>
-      <description>mjcachon.com</description>
-      <pubDate>Tue, 29 Dec 2026 11:59:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Picotron v0.3.0 e released</title>
-      <link>https://www.lexaloffle.com/dl/docs/picotron_changelog.txt</link>
-      <guid>https://www.lexaloffle.com/dl/docs/picotron_changelog.txt</guid>
-      <description>lexaloffle.com</description>
-      <pubDate>Tue, 29 Dec 2026 21:52:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lite XL compiled into WebAssembly</title>
-      <link>https://lite-xl.com/playground/</link>
-      <guid>https://lite-xl.com/playground/</guid>
-      <description>lite-xl.com</description>
-      <pubDate>Tue, 29 Dec 2026 04:44:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>String operations are evil (2025)</title>
-      <link>https://boppreh.com/strings</link>
-      <guid>https://boppreh.com/strings</guid>
-      <description>boppreh.com</description>
-      <pubDate>Tue, 29 Dec 2026 21:20:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>youre telling me a QR coded this?</title>
-      <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
-      <guid>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</guid>
-      <description>media.ccc.de</description>
-      <pubDate>Mon, 28 Dec 2026 07:42:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Small, quirky, needy: building language models from scratch (CCC talk)</title>
-      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
-      <guid>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
-      <description>media.ccc.de</description>
-      <pubDate>Tue, 29 Dec 2026 12:32:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using Merkle trees as a final line of defense (and a challenge!)</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <guid>https://blog.magnolia-ca.eu/signer/</guid>
-      <description>blog.magnolia-ca.eu</description>
-      <pubDate>Mon, 28 Dec 2026 20:09:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenSSH: 10.7</title>
-      <link>https://www.openssh.org/releasenotes.html</link>
-      <guid>https://www.openssh.org/releasenotes.html</guid>
-      <description>openssh.org</description>
-      <pubDate>Mon, 28 Dec 2026 09:28:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Game of Trees moves into OpenBSD base, port removed</title>
-      <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
-      <guid>https://www.undeadly.org/cgi?action=article;sid=20261227194742</guid>
-      <description>undeadly.org</description>
-      <pubDate>Mon, 28 Dec 2026 04:19:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
