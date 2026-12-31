@@ -4,7 +4,14 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Thu, 31 Dec 2026 13:40:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:58:01 +0000</lastBuildDate>
+    <item>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid>https://river.ai/river-1-base</guid>
+      <description>( river.ai )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Sift Beacon Evidence</title>
       <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
@@ -13,11 +20,81 @@
       <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
     </item>
     <item>
-      <title>Tell HN: Happy New Year</title>
-      <link>https://news.ycombinator.com/item?id=51130763</link>
-      <guid>https://news.ycombinator.com/item?id=51130763</guid>
-      <description>Tell HN: Happy New Year</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Open Problems in History</title>
+      <link>https://historyproblems.com/about</link>
+      <guid>https://historyproblems.com/about</guid>
+      <description>( historyproblems.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+      <guid>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
+      <description>( science.org )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <guid>https://spacexsi.com/news/grok-5</guid>
+      <description>( spacexsi.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <description>( mooth.ai )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open Source is Not Nough: Doug Moen on Curv and STEPS</title>
+      <link>https://alexalejandre.com/interviews/doug-moen/</link>
+      <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
+      <description>( alexalejandre.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)</title>
+      <link>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</link>
+      <guid>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</guid>
+      <description>( csb.gov )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Opus 5.6 refuses to engage in jokes about Anthropic or Dario</title>
+      <link>https://twitter.com/thdxr/status/2138493207973376212</link>
+      <guid>https://twitter.com/thdxr/status/2138493207973376212</guid>
+      <description>( twitter.com/thdxr )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
+      <link>https://orlp.net/blog/anchorsort/</link>
+      <guid>https://orlp.net/blog/anchorsort/</guid>
+      <description>( orlp.net )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nimony 6.0.0 – The final evolution of Nim</title>
+      <link>https://nimony.org/version_6_0_0.html</link>
+      <guid>https://nimony.org/version_6_0_0.html</guid>
+      <description>( nimony.org )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Good Enough" Local Inference on Mac</title>
+      <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
+      <guid>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</guid>
+      <description>( nightwatchcybersecurity.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mating calls of black drum fish might be the source of Tampa’s thumping bass</title>
+      <link>https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night</link>
+      <guid>https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night</guid>
+      <description>( atlasobscura.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
       <title>Performance Prompts</title>
@@ -27,6 +104,41 @@
       <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
     </item>
     <item>
+      <title>Niri 26.12 Released</title>
+      <link>https://lwn.net/Articles/1117144/</link>
+      <guid>https://lwn.net/Articles/1117144/</guid>
+      <description>( lwn.net )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
+      <link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</link>
+      <guid>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</guid>
+      <description>( petapixel.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tell HN: Happy New Year</title>
+      <link>https://news.ycombinator.com/item?id=51130763</link>
+      <guid>https://news.ycombinator.com/item?id=51130763</guid>
+      <description>Tell HN: Happy New Year</description>
+      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]</title>
+      <link>https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co</link>
+      <guid>https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co</guid>
+      <description>( ccc.de )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>US enacts first law banning prediction market contracts tied to war, terrorism</title>
+      <link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
+      <guid>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</guid>
+      <description>( yahoo.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
+    </item>
+    <item>
       <title>Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</title>
       <link>https://f-droid.org/packages/org.chromium.chrome.fdroid/</link>
       <guid>https://f-droid.org/packages/org.chromium.chrome.fdroid/</guid>
@@ -34,186 +146,74 @@
       <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
     </item>
     <item>
-      <title>ARTEX attacks and how to stop them</title>
-      <link>https://stopartex.com/ttps</link>
-      <guid>https://stopartex.com/ttps</guid>
-      <description>( stopartex.com )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Fil-C Forks</title>
+      <link>https://fil-c.org/forks</link>
+      <guid>https://fil-c.org/forks</guid>
+      <description>( fil-c.org )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>NIST – Cryptographic Algorithm Transitions</title>
-      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
-      <guid>https://csrc.nist.gov/projects/crypto-transitions</guid>
-      <description>( nist.gov )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+      <link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
+      <guid>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</guid>
+      <description>( jonglage.net )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</title>
-      <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-      <guid>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</guid>
-      <description>( tamilguardian.com )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Tattle HN: Opus 5.5 is aggressivly checking licenses</title>
+      <link>https://news.ycombinator.com/item?id=51139671</link>
+      <guid>https://news.ycombinator.com/item?id=51139671</guid>
+      <description>Tattle HN: Opus 5.5 is aggressivly checking licenses</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>Ladybird is now available for Windows</title>
-      <link>https://ladybird.org/posts/windows-alpha/</link>
-      <guid>https://ladybird.org/posts/windows-alpha/</guid>
-      <description>( ladybird.org )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Cyclone vs. the file cache: Benchmarking a memory-mapped page cache</title>
+      <link>https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/</link>
+      <guid>https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/</guid>
+      <description>( modpagespeed.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
-      <link>https://github.com/sunmodza/picgrep</link>
-      <guid>https://github.com/sunmodza/picgrep</guid>
-      <description>( github.com/sunmodza )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>9,502 programming languages in one self-reproducing loop</title>
+      <link>https://ghuntley.com/quine/</link>
+      <guid>https://ghuntley.com/quine/</guid>
+      <description>( ghuntley.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>4chan has now banned real pornography site-wide</title>
-      <link>https://news.ycombinator.com/item?id=51131916</link>
-      <guid>https://news.ycombinator.com/item?id=51131916</guid>
-      <description>4chan has now banned real pornography site-wide</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Goodbye EC-256</title>
+      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
+      <guid>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</guid>
+      <description>( feistyduck.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>I just stole $960 from the lemmy.1095.me spambots</title>
-      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
-      <guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
-      <description>( fedia.io )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Ask HN: Good Alternatives to Claude?</title>
+      <link>https://news.ycombinator.com/item?id=51139409</link>
+      <guid>https://news.ycombinator.com/item?id=51139409</guid>
+      <description>Ask HN: Good Alternatives to Claude?</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>Dark Magic with Matrix</title>
-      <link>https://www.nijho.lt/post/dark-magic-with-matrix/</link>
-      <guid>https://www.nijho.lt/post/dark-magic-with-matrix/</guid>
-      <description>( nijho.lt )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Simulation of Gravitation</title>
+      <link>https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</link>
+      <guid>https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</guid>
+      <description>( wedesoft.de )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>WhatsApp's metadata collection undermines end-to-end encryption</title>
-      <link>https://symbolic.software/blog/2026-12-30-whatsapp/</link>
-      <guid>https://symbolic.software/blog/2026-12-30-whatsapp/</guid>
-      <description>( symbolic.software )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
+      <title>Show HN: Raxis – I rebuilt PyTorch's core to understand how it works</title>
+      <link>https://github.com/pgmesa/raxis</link>
+      <guid>https://github.com/pgmesa/raxis</guid>
+      <description>( github.com/pgmesa )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
     <item>
-      <title>Computer, Please</title>
-      <link>https://computerplease.dev/</link>
-      <guid>https://computerplease.dev/</guid>
-      <description>( computerplease.dev )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>2027 inflation comes early: Gemini Flash API prices double Jan 1</title>
-      <link>https://news.ycombinator.com/item?id=51130664</link>
-      <guid>https://news.ycombinator.com/item?id=51130664</guid>
-      <description>2027 inflation comes early: Gemini Flash API prices double Jan 1</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shrooms.md – recreational drugs for your agent</title>
-      <link>https://github.com/xraymemory/shrooms.md</link>
-      <guid>https://github.com/xraymemory/shrooms.md</guid>
-      <description>( github.com/xraymemory )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why I love Julia</title>
-      <link>https://blog.ofdisorder.de/blogs/006.html</link>
-      <guid>https://blog.ofdisorder.de/blogs/006.html</guid>
-      <description>( ofdisorder.de )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Down the USB-C rabbit hole</title>
-      <link>https://chuck.is/usb-c/</link>
-      <guid>https://chuck.is/usb-c/</guid>
-      <description>( chuck.is )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Please Do Not Install Code Generated by LLMs into GNU Packages</title>
-      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
-      <guid>https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
-      <description>( gnu.org )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Omnifixo: A Different Design Approach to "Helping Hands" for Soldering</title>
-      <link>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</link>
-      <guid>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</guid>
-      <description>( core77.com )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Night Photography Planner</title>
-      <link>https://starposure.com/</link>
-      <guid>https://starposure.com/</guid>
-      <description>( starposure.com )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]</title>
-      <link>https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf</link>
-      <guid>https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf</guid>
-      <description>( metajnl.com )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>California outlaws free AI tools that won't tag your pictures</title>
-      <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
-      <guid>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
-      <description>( reclaimthenet.org )</description>
-      <pubDate>Thu, 31 Dec 2026 13:40:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>ARMing Java: digging into an obscure hardware JVM</title>
-      <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
-      <guid>https://fractalfir.github.io/generated_html/jazelle.html</guid>
-      <description>( fractalfir.github.io )</description>
-      <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
-      <link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link>
-      <guid>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
-      <description>( nickdrozd.github.io )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vegetables are now half as nutritious than 60 years ago</title>
-      <link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
-      <guid>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
-      <description>( independent.co.uk )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>How LLMs work, an intuitive and visual guide</title>
-      <link>https://www.jonathanlhuang.com/llms/</link>
-      <guid>https://www.jonathanlhuang.com/llms/</guid>
-      <description>( jonathanlhuang.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>We liberated WiFi-based distance measurement on the ESP32-C3 [video]</title>
-      <link>https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3</link>
-      <guid>https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oooops they did it again [video]</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <guid>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Is requiring Full Disk Access for a coding test normal now?</title>
-      <link>https://news.ycombinator.com/item?id=51090202</link>
-      <guid>https://news.ycombinator.com/item?id=51090202</guid>
-      <description>Ask HN: Is requiring Full Disk Access for a coding test normal now?</description>
-      <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
+      <title>Packages.ubuntu.com certificate expired on 12/30/2026</title>
+      <link>https://packages.ubuntu.com/</link>
+      <guid>https://packages.ubuntu.com/</guid>
+      <description>( ubuntu.com )</description>
+      <pubDate>Thu, 31 Dec 2026 22:58:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
