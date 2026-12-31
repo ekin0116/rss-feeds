@@ -4,14 +4,7 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:06:15 +0000</lastBuildDate>
-    <item>
-      <title>Ladybird is now available for Windows</title>
-      <link>https://ladybird.org/posts/windows-alpha/</link>
-      <guid>https://ladybird.org/posts/windows-alpha/</guid>
-      <description>( ladybird.org )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 04:22:58 +0000</lastBuildDate>
     <item>
       <title>NIST – Cryptographic Algorithm Transitions</title>
       <link>https://csrc.nist.gov/projects/crypto-transitions</link>
@@ -20,10 +13,10 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Cryptography's Main-Character-Syndrome Problem</title>
-      <link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
-      <guid>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</guid>
-      <description>( metzdowd.com )</description>
+      <title>Ladybird is now available for Windows</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <guid>https://ladybird.org/posts/windows-alpha/</guid>
+      <description>( ladybird.org )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
@@ -34,10 +27,31 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>RSS is the best social media network/platform/protocol, here's why</title>
-      <link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
-      <guid>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</guid>
-      <description>( chrs.wales )</description>
+      <title>Vegetables are now half as nutritious than 60 years ago</title>
+      <link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
+      <guid>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
+      <description>( independent.co.uk )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Computer, Please</title>
+      <link>https://computerplease.dev/</link>
+      <guid>https://computerplease.dev/</guid>
+      <description>( computerplease.dev )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic replaced the spyware Umber Finch with another: Glistening Summit</title>
+      <link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</link>
+      <guid>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</guid>
+      <description>( reddit.com )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
+      <link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link>
+      <guid>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
+      <description>( nickdrozd.github.io )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
@@ -48,13 +62,6 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
-      <link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link>
-      <guid>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
-      <description>( nickdrozd.github.io )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
       <title>Shrooms.md – recreational drugs for your agent</title>
       <link>https://github.com/xraymemory/shrooms.md</link>
       <guid>https://github.com/xraymemory/shrooms.md</guid>
@@ -62,31 +69,38 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
-      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
-      <description>( nsa.gov )</description>
+      <title>Why I love Julia</title>
+      <link>https://blog.ofdisorder.de/blogs/006.html</link>
+      <guid>https://blog.ofdisorder.de/blogs/006.html</guid>
+      <description>( ofdisorder.de )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Running Windows NT on a PlayStation 2</title>
+      <link>https://rgsilva.com/blog/ps2-nt/</link>
+      <guid>https://rgsilva.com/blog/ps2-nt/</guid>
+      <description>( rgsilva.com )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean</title>
-      <link>https://massr.net/maths/two-synthetic-rh/</link>
-      <guid>https://massr.net/maths/two-synthetic-rh/</guid>
-      <description>( massr.net )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>What's Under VLC's Santa Hat?</title>
+      <link>https://priyavr.at/blog/vlc-santa-hat/</link>
+      <guid>https://priyavr.at/blog/vlc-santa-hat/</guid>
+      <description>( priyavr.at )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>Terminal Graphics Kit</title>
-      <link>https://www.tgk.dev/</link>
-      <guid>https://www.tgk.dev/</guid>
-      <description>( tgk.dev )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Card skimmer hiding inside an icon as an invisible 1px image</title>
+      <link>https://twitter.com/Scott_Helme/status/2138230239595503641</link>
+      <guid>https://twitter.com/Scott_Helme/status/2138230239595503641</guid>
+      <description>( twitter.com/scott_helme )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>My Dinner with Rasputin (1924)</title>
-      <link>https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</link>
-      <guid>https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</guid>
-      <description>( longreads.com )</description>
+      <title>RSS is the best social media network/platform/protocol, here's why</title>
+      <link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
+      <guid>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</guid>
+      <description>( chrs.wales )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
@@ -97,18 +111,32 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Past Imperfect: The art of telling the full story</title>
-      <link>https://yalereview.org/article/yiyun-li-past-imperfect</link>
-      <guid>https://yalereview.org/article/yiyun-li-past-imperfect</guid>
-      <description>( yalereview.org )</description>
+      <title>Terminal Graphics Kit</title>
+      <link>https://www.tgk.dev/</link>
+      <guid>https://www.tgk.dev/</guid>
+      <description>( tgk.dev )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Websites that closed for the holidays for security reasons</title>
-      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
-      <guid>https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
-      <description>( adriankrebs.ch )</description>
-      <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
+      <title>We liberated WiFi-based distance measurement on the ESP32-C3 [video]</title>
+      <link>https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3</link>
+      <guid>https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3</guid>
+      <description>( ccc.de )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>The stubborn genius of Theodore Major</title>
+      <link>https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master</link>
+      <guid>https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master</guid>
+      <description>( theguardian.com )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Omnifixo: A Different Design Approach to "Helping Hands" for Soldering</title>
+      <link>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</link>
+      <guid>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</guid>
+      <description>( core77.com )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
       <title>ARMing Java: digging into an obscure hardware JVM</title>
@@ -118,60 +146,18 @@
       <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
-      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
-      <guid>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</guid>
-      <description>( strict.ai )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>A lightweight and fast UDP to TCP obfuscator in Rust</title>
+      <link>https://github.com/dndx/phantun</link>
+      <guid>https://github.com/dndx/phantun</guid>
+      <description>( github.com/dndx )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>Why Copenhagen is the coolest place to knit</title>
-      <link>https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027</link>
-      <guid>https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027</guid>
-      <description>( ft.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Debunking the cats vs. snakes response time myth</title>
-      <link>https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</link>
-      <guid>https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</guid>
-      <description>( reptilis.net )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Surging electricity investment is transforming life in the global south</title>
-      <link>https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</link>
-      <guid>https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</guid>
-      <description>( economist.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Is requiring Full Disk Access for a coding test normal now?</title>
-      <link>https://news.ycombinator.com/item?id=51090202</link>
-      <guid>https://news.ycombinator.com/item?id=51090202</guid>
-      <description>Ask HN: Is requiring Full Disk Access for a coding test normal now?</description>
-      <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Running Windows NT on a PlayStation 2</title>
-      <link>https://rgsilva.com/blog/ps2-nt/</link>
-      <guid>https://rgsilva.com/blog/ps2-nt/</guid>
-      <description>( rgsilva.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%</title>
-      <link>https://arxiv.org/abs/2612.40127</link>
-      <guid>https://arxiv.org/abs/2612.40127</guid>
-      <description>( arxiv.org )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why you can't have more than 2,322,868 similarly‐named files in a Windows dir</title>
-      <link>https://dreamstation.systems/personal/win83names.html</link>
-      <guid>https://dreamstation.systems/personal/win83names.html</guid>
-      <description>( dreamstation.systems )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Oooops they did it again [video]</title>
+      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
+      <guid>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
+      <description>( ccc.de )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
       <title>Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</title>
@@ -181,18 +167,32 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Withings' reverses banning GrapheneOS after pressure</title>
-      <link>https://support.withings.com/hc/en-us/community/posts/54581480694033</link>
-      <guid>https://support.withings.com/hc/en-us/community/posts/54581480694033</guid>
-      <description>( withings.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Who gets the moon's radio spectrum?</title>
+      <link>https://spectrum.ieee.org/moon-radio-spectrum</link>
+      <guid>https://spectrum.ieee.org/moon-radio-spectrum</guid>
+      <description>( ieee.org )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>'I'd like to speak to a human.' In California, that will soon be a right</title>
-      <link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
-      <guid>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</guid>
-      <description>( washingtonpost.com )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>Ask HN: Is requiring Full Disk Access for a coding test normal now?</title>
+      <link>https://news.ycombinator.com/item?id=51090202</link>
+      <guid>https://news.ycombinator.com/item?id=51090202</guid>
+      <description>Ask HN: Is requiring Full Disk Access for a coding test normal now?</description>
+      <pubDate>Wed, 30 Dec 2026 13:25:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Marjorie Rice’s Secret Pentagons (2017)</title>
+      <link>https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/</link>
+      <guid>https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/</guid>
+      <description>( quantamagazine.org )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>IBM ends U.S. visa sponsorship for most positions in its consulting division</title>
+      <link>https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</link>
+      <guid>https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</guid>
+      <description>( lawcommentary.com )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
       <title>A rare portrait of the newsroom on the night the Titanic sank</title>
@@ -202,17 +202,17 @@
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>Spooky False Sharing at a Distance</title>
-      <link>https://orlp.net/blog/spooky-false-sharing/</link>
-      <guid>https://orlp.net/blog/spooky-false-sharing/</guid>
-      <description>( orlp.net )</description>
-      <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
+      <title>SpaceX used Anthropic AI to train Grok</title>
+      <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+      <guid>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
+      <description>( nytimes.com )</description>
+      <pubDate>Thu, 31 Dec 2026 04:22:58 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Which Linux distros are your favs?</title>
-      <link>https://news.ycombinator.com/item?id=51122670</link>
-      <guid>https://news.ycombinator.com/item?id=51122670</guid>
-      <description>Ask HN: Which Linux distros are your favs?</description>
+      <title>USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
+      <description>( nsa.gov )</description>
       <pubDate>Wed, 30 Dec 2026 23:06:15 +0000</pubDate>
     </item>
   </channel>

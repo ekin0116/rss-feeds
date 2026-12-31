@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:06:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:23:01 +0000</lastBuildDate>
     <item>
       <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
       <link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
@@ -13,11 +13,32 @@
       <pubDate>Wed, 30 Dec 2026 07:00:26 +0000</pubDate>
     </item>
     <item>
+      <title>I just stole $960 from the lemmy.1095.me spambots</title>
+      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+      <guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
+      <description>fedia.io</description>
+      <pubDate>Wed, 30 Dec 2026 18:07:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to install Anubis on SteamOS</title>
+      <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
+      <guid>https://xeiaso.net/blog/2026/anubis-steam-deck/</guid>
+      <description>xeiaso.net</description>
+      <pubDate>Wed, 30 Dec 2026 17:09:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Upgrading SSH keys</title>
       <link>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</link>
       <guid>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</guid>
       <description>hugovk.dev</description>
       <pubDate>Wed, 30 Dec 2026 06:03:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Drawing 2D SDFs as if they were vector shapes</title>
+      <link>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</link>
+      <guid>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</guid>
+      <description>hugodaniel.com</description>
+      <pubDate>Wed, 30 Dec 2026 16:52:05 +0000</pubDate>
     </item>
     <item>
       <title>The story of my reward check from Don Knuth</title>
@@ -34,11 +55,25 @@
       <pubDate>Wed, 30 Dec 2026 02:26:57 +0000</pubDate>
     </item>
     <item>
+      <title>Introduction to Hyperdimensional Computing with Gistish</title>
+      <link>https://alexalejandre.com/programming/lisp/gistish-intro/</link>
+      <guid>https://alexalejandre.com/programming/lisp/gistish-intro/</guid>
+      <description>alexalejandre.com</description>
+      <pubDate>Wed, 30 Dec 2026 20:27:41 +0000</pubDate>
+    </item>
+    <item>
       <title>String operations are evil (2025)</title>
       <link>https://boppreh.com/strings</link>
       <guid>https://boppreh.com/strings</guid>
       <description>boppreh.com</description>
       <pubDate>Tue, 29 Dec 2026 21:20:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Multistep Machines</title>
+      <link>https://blog.cofree.coffee/2026-12-30-multistep-machines/</link>
+      <guid>https://blog.cofree.coffee/2026-12-30-multistep-machines/</guid>
+      <description>blog.cofree.coffee</description>
+      <pubDate>Wed, 30 Dec 2026 21:00:43 +0000</pubDate>
     </item>
     <item>
       <title>I'm Leaving GitHub, Personally</title>
@@ -48,11 +83,25 @@
       <pubDate>Tue, 29 Dec 2026 19:32:46 +0000</pubDate>
     </item>
     <item>
-      <title>The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
-      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
-      <description>nsa.gov</description>
-      <pubDate>Wed, 30 Dec 2026 16:46:17 +0000</pubDate>
+      <title>Fonts can do WHAT?</title>
+      <link>https://techiavellian.com/fonts-can-do-what/</link>
+      <guid>https://techiavellian.com/fonts-can-do-what/</guid>
+      <description>techiavellian.com</description>
+      <pubDate>Wed, 30 Dec 2026 11:38:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>What's under VLC's Santa Hat?</title>
+      <link>https://priyavr.at/blog/vlc-santa-hat/</link>
+      <guid>https://priyavr.at/blog/vlc-santa-hat/</guid>
+      <description>priyavr.at</description>
+      <pubDate>Wed, 30 Dec 2026 19:31:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cryptographic Algorithm Transitions</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <guid>https://csrc.nist.gov/projects/crypto-transitions</guid>
+      <description>csrc.nist.gov</description>
+      <pubDate>Wed, 30 Dec 2026 18:47:14 +0000</pubDate>
     </item>
     <item>
       <title>glibc local privilege escalation bug</title>
@@ -60,20 +109,6 @@
       <guid>https://wakefield.co/research/glibc-local-privilege-escalation</guid>
       <description>wakefield.co</description>
       <pubDate>Tue, 29 Dec 2026 14:41:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drawing 2D SDFs as if they were vector shapes</title>
-      <link>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</link>
-      <guid>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</guid>
-      <description>hugodaniel.com</description>
-      <pubDate>Wed, 30 Dec 2026 16:52:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Break or die</title>
-      <link>https://fzakaria.com/2026/12/30/break-or-die</link>
-      <guid>https://fzakaria.com/2026/12/30/break-or-die</guid>
-      <description>fzakaria.com</description>
-      <pubDate>Wed, 30 Dec 2026 14:01:03 +0000</pubDate>
     </item>
     <item>
       <title>Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice</title>
@@ -90,18 +125,11 @@
       <pubDate>Wed, 30 Dec 2026 08:19:12 +0000</pubDate>
     </item>
     <item>
-      <title>Fonts can do WHAT?</title>
-      <link>https://techiavellian.com/fonts-can-do-what/</link>
-      <guid>https://techiavellian.com/fonts-can-do-what/</guid>
-      <description>techiavellian.com</description>
-      <pubDate>Wed, 30 Dec 2026 11:38:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why is everyone excited to be unemployed?</title>
-      <link>https://foal.neocities.org/post/llm_programming</link>
-      <guid>https://foal.neocities.org/post/llm_programming</guid>
-      <description>foal.neocities.org</description>
-      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
+      <title>32 of the top 100 Clojure projects have licensing or provenance gaps</title>
+      <link>https://tomekw.com/clojure-licensing-gaps/</link>
+      <guid>https://tomekw.com/clojure-licensing-gaps/</guid>
+      <description>tomekw.com</description>
+      <pubDate>Wed, 30 Dec 2026 09:06:20 +0000</pubDate>
     </item>
     <item>
       <title>Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline</title>
@@ -111,18 +139,25 @@
       <pubDate>Wed, 30 Dec 2026 06:10:24 +0000</pubDate>
     </item>
     <item>
+      <title>Why is everyone excited to be unemployed?</title>
+      <link>https://foal.neocities.org/post/llm_programming</link>
+      <guid>https://foal.neocities.org/post/llm_programming</guid>
+      <description>foal.neocities.org</description>
+      <pubDate>Tue, 29 Dec 2026 04:21:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>TinyGo on a Macintosh Plus</title>
+      <link>https://dave.cheney.net/tinygo-m68k/</link>
+      <guid>https://dave.cheney.net/tinygo-m68k/</guid>
+      <description>dave.cheney.net</description>
+      <pubDate>Wed, 30 Dec 2026 17:12:33 +0000</pubDate>
+    </item>
+    <item>
       <title>A deep dive into an NSO zero-click iMessage exploit (2021)</title>
       <link>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</link>
       <guid>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</guid>
       <description>projectzero.google</description>
       <pubDate>Wed, 30 Dec 2026 11:33:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>32 of the top 100 Clojure projects have licensing or provenance gaps</title>
-      <link>https://tomekw.com/clojure-licensing-gaps/</link>
-      <guid>https://tomekw.com/clojure-licensing-gaps/</guid>
-      <description>tomekw.com</description>
-      <pubDate>Wed, 30 Dec 2026 09:06:20 +0000</pubDate>
     </item>
     <item>
       <title>The next wave of software innovation will come from removing layers</title>
@@ -132,11 +167,25 @@
       <pubDate>Tue, 29 Dec 2026 09:20:08 +0000</pubDate>
     </item>
     <item>
+      <title>Break or die</title>
+      <link>https://fzakaria.com/2026/12/30/break-or-die</link>
+      <guid>https://fzakaria.com/2026/12/30/break-or-die</guid>
+      <description>fzakaria.com</description>
+      <pubDate>Wed, 30 Dec 2026 14:01:03 +0000</pubDate>
+    </item>
+    <item>
       <title>niri v26.12 released</title>
       <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
       <guid>https://mastodon.online/@YaLTeR/117870110467920545</guid>
       <description>mastodon.online</description>
       <pubDate>Tue, 29 Dec 2026 11:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
+      <description>nsa.gov</description>
+      <pubDate>Wed, 30 Dec 2026 16:46:17 +0000</pubDate>
     </item>
     <item>
       <title>File descriptors with strings attached</title>
@@ -165,55 +214,6 @@
       <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
       <description>crowdhailer.me</description>
       <pubDate>Tue, 29 Dec 2026 07:14:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nice Plaintext Formats</title>
-      <link>https://aartaka.me/plaintext-formats.html</link>
-      <guid>https://aartaka.me/plaintext-formats.html</guid>
-      <description>aartaka.me</description>
-      <pubDate>Tue, 29 Dec 2026 11:08:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ooops they did it again</title>
-      <link>https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again</link>
-      <guid>https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again</guid>
-      <description>media.ccc.de</description>
-      <pubDate>Wed, 30 Dec 2026 11:06:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <guid>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <description>blog.google</description>
-      <pubDate>Tue, 29 Dec 2026 09:03:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Quake 3 changed my life</title>
-      <link>https://microfox.dev/blog/12-09-btx</link>
-      <guid>https://microfox.dev/blog/12-09-btx</guid>
-      <description>microfox.dev</description>
-      <pubDate>Tue, 29 Dec 2026 10:55:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Birth of 386BSD</title>
-      <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
-      <guid>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
-      <description>fosscomics.com</description>
-      <pubDate>Tue, 29 Dec 2026 14:24:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>What are Capability-Based Systems? (2016)</title>
-      <link>https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html</link>
-      <guid>https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html</guid>
-      <description>seas.gwu.edu</description>
-      <pubDate>Tue, 29 Dec 2026 22:33:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
-      <link>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</link>
-      <guid>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</guid>
-      <description>sporks.space</description>
-      <pubDate>Mon, 28 Dec 2026 11:51:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
