@@ -4,20 +4,27 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:12:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:00:29 +0000</lastBuildDate>
+    <item>
+      <title>Agents Don’t Hallucinate</title>
+      <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+      <guid>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</guid>
+      <description>lucumr.pocoo.org</description>
+      <pubDate>Fri, 01 Jan 2027 09:22:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Doing more with less in the age of AI</title>
+      <link>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/</link>
+      <guid>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/</guid>
+      <description>paulox.net</description>
+      <pubDate>Fri, 01 Jan 2027 12:20:05 +0000</pubDate>
+    </item>
     <item>
       <title>The Mac I Want is Linux</title>
       <link>https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/</link>
       <guid>https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/</guid>
       <description>ignorethecode.net</description>
       <pubDate>Thu, 31 Dec 2026 16:35:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>I send HTML email, and you probably should, too</title>
-      <link>https://roblillack.net/write-html-email</link>
-      <guid>https://roblillack.net/write-html-email</guid>
-      <description>roblillack.net</description>
-      <pubDate>Thu, 31 Dec 2026 07:38:29 +0000</pubDate>
     </item>
     <item>
       <title>What are you doing this weekend?</title>
@@ -27,11 +34,25 @@
       <pubDate>Fri, 01 Jan 2027 05:16:13 +0000</pubDate>
     </item>
     <item>
-      <title>Keeping SSH keys off my laptop</title>
-      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
-      <guid>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</guid>
-      <description>gavin.carothers.name</description>
-      <pubDate>Fri, 01 Jan 2027 02:25:07 +0000</pubDate>
+      <title>Qubes virtio-gpu Technical Preview</title>
+      <link>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790</link>
+      <guid>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790</guid>
+      <description>forum.qubes-os.org</description>
+      <pubDate>Fri, 01 Jan 2027 09:49:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Functor, Applicative, Monad</title>
+      <link>https://vitez.me/functor-applicative-monad</link>
+      <guid>https://vitez.me/functor-applicative-monad</guid>
+      <description>vitez.me</description>
+      <pubDate>Fri, 01 Jan 2027 08:13:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>I send HTML email, and you probably should, too</title>
+      <link>https://roblillack.net/write-html-email</link>
+      <guid>https://roblillack.net/write-html-email</guid>
+      <description>roblillack.net</description>
+      <pubDate>Thu, 31 Dec 2026 07:38:29 +0000</pubDate>
     </item>
     <item>
       <title>Sysadmins: Just use RSA-4096 and stop caring</title>
@@ -41,6 +62,13 @@
       <pubDate>Thu, 31 Dec 2026 10:04:45 +0000</pubDate>
     </item>
     <item>
+      <title>Lisp interpreter in SQL</title>
+      <link>https://explainextended.com/2025/12/31/happy-new-year-17/</link>
+      <guid>https://explainextended.com/2025/12/31/happy-new-year-17/</guid>
+      <description>explainextended.com</description>
+      <pubDate>Fri, 01 Jan 2027 12:54:41 +0000</pubDate>
+    </item>
+    <item>
       <title>NetBSD with hardware 3d acceleration is working on the Wii U</title>
       <link>https://mstdn.ca/@jmcneill/117878391142282560</link>
       <guid>https://mstdn.ca/@jmcneill/117878391142282560</guid>
@@ -48,11 +76,25 @@
       <pubDate>Thu, 31 Dec 2026 10:48:41 +0000</pubDate>
     </item>
     <item>
+      <title>Cookies refreshed: RFC 10025</title>
+      <link>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/</link>
+      <guid>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/</guid>
+      <description>daniel.haxx.se</description>
+      <pubDate>Thu, 31 Dec 2026 18:34:36 +0000</pubDate>
+    </item>
+    <item>
       <title>ChatGPT Desktop uploads local code with training and analytics off</title>
       <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
       <guid>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
       <description>mooth.ai</description>
       <pubDate>Thu, 31 Dec 2026 10:52:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>How software development lost its way, and how we can continue to make serious software</title>
+      <link>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</link>
+      <guid>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</guid>
+      <description>berthub.eu</description>
+      <pubDate>Fri, 01 Jan 2027 02:33:43 +0000</pubDate>
     </item>
     <item>
       <title>Building a tiny proof checker</title>
@@ -69,13 +111,6 @@
       <pubDate>Thu, 31 Dec 2026 14:13:39 +0000</pubDate>
     </item>
     <item>
-      <title>Please Do Not Install Code Generated By LLMs Into GNU Packages</title>
-      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
-      <guid>https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
-      <description>gnu.org</description>
-      <pubDate>Thu, 31 Dec 2026 01:19:44 +0000</pubDate>
-    </item>
-    <item>
       <title>Maybe We're All A Bit Liable?</title>
       <link>https://leejo.github.io/2026/12/31/liability/</link>
       <guid>https://leejo.github.io/2026/12/31/liability/</guid>
@@ -83,32 +118,18 @@
       <pubDate>Thu, 31 Dec 2026 08:24:59 +0000</pubDate>
     </item>
     <item>
-      <title>Cookies refreshed: RFC 10025</title>
-      <link>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/</link>
-      <guid>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/</guid>
-      <description>daniel.haxx.se</description>
-      <pubDate>Thu, 31 Dec 2026 18:34:36 +0000</pubDate>
+      <title>A Hash Table for Data-Intensive Work</title>
+      <link>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</link>
+      <guid>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</guid>
+      <description>consurgent.net</description>
+      <pubDate>Fri, 01 Jan 2027 10:26:41 +0000</pubDate>
     </item>
     <item>
-      <title>Lobsters Interview with Doug Moen</title>
-      <link>https://alexalejandre.com/interviews/doug-moen/</link>
-      <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
-      <description>alexalejandre.com</description>
-      <pubDate>Thu, 31 Dec 2026 04:02:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>I just stole $960 from the lemmy.1095.me spambots</title>
-      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
-      <guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
-      <description>fedia.io</description>
-      <pubDate>Wed, 30 Dec 2026 18:07:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>How software development lost its way, and how we can continue to make serious software</title>
-      <link>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</link>
-      <guid>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</guid>
-      <description>berthub.eu</description>
-      <pubDate>Fri, 01 Jan 2027 02:33:43 +0000</pubDate>
+      <title>Please Do Not Install Code Generated By LLMs Into GNU Packages</title>
+      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+      <guid>https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+      <description>gnu.org</description>
+      <pubDate>Thu, 31 Dec 2026 01:19:44 +0000</pubDate>
     </item>
     <item>
       <title>Solving Advent of Code “Amplification Circuit” in Co</title>
@@ -118,6 +139,13 @@
       <pubDate>Fri, 01 Jan 2027 05:47:46 +0000</pubDate>
     </item>
     <item>
+      <title>A Lean introduction to dependent types</title>
+      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
+      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
+      <description>eli.thegreenplace.net</description>
+      <pubDate>Fri, 01 Jan 2027 15:08:58 +0000</pubDate>
+    </item>
+    <item>
       <title>Contributing to Firefox in 2026</title>
       <link>https://sajidanwar.com/blog/2026/contributing-to-firefox/</link>
       <guid>https://sajidanwar.com/blog/2026/contributing-to-firefox/</guid>
@@ -125,11 +153,39 @@
       <pubDate>Thu, 31 Dec 2026 15:55:45 +0000</pubDate>
     </item>
     <item>
+      <title>pg_statement_rollback v1.7 has been released</title>
+      <link>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/</link>
+      <guid>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/</guid>
+      <description>postgresql.org</description>
+      <pubDate>Fri, 01 Jan 2027 14:22:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lobsters Interview with Doug Moen</title>
+      <link>https://alexalejandre.com/interviews/doug-moen/</link>
+      <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
+      <description>alexalejandre.com</description>
+      <pubDate>Thu, 31 Dec 2026 04:02:48 +0000</pubDate>
+    </item>
+    <item>
       <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
       <link>https://orlp.net/blog/anchorsort/</link>
       <guid>https://orlp.net/blog/anchorsort/</guid>
       <description>orlp.net</description>
       <pubDate>Thu, 31 Dec 2026 13:55:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>I just stole $960 from the lemmy.1095.me spambots</title>
+      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+      <guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
+      <description>fedia.io</description>
+      <pubDate>Wed, 30 Dec 2026 18:07:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Keeping SSH keys off my laptop</title>
+      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
+      <guid>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</guid>
+      <description>gavin.carothers.name</description>
+      <pubDate>Fri, 01 Jan 2027 02:25:07 +0000</pubDate>
     </item>
     <item>
       <title>permacomputing 101 (2025)</title>
@@ -158,62 +214,6 @@
       <guid>https://rubyreferences.github.io/rubychanges/4.1.html</guid>
       <description>github.com/rubyreferences</description>
       <pubDate>Thu, 31 Dec 2026 12:26:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Supporting UTF-16/32 in ClickHouse</title>
-      <link>https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support</link>
-      <guid>https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support</guid>
-      <description>github.com/hp77-creator</description>
-      <pubDate>Fri, 01 Jan 2027 00:57:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to install Anubis on SteamOS</title>
-      <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
-      <guid>https://xeiaso.net/blog/2026/anubis-steam-deck/</guid>
-      <description>xeiaso.net</description>
-      <pubDate>Wed, 30 Dec 2026 17:09:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
-      <link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
-      <guid>https://gleam.run/news/banning-zerover-and-verifying-semver/</guid>
-      <description>gleam.run</description>
-      <pubDate>Wed, 30 Dec 2026 07:00:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Two notes on notation (1992)</title>
-      <link>https://arxiv.org/abs/math/9205211</link>
-      <guid>https://arxiv.org/abs/math/9205211</guid>
-      <description>arxiv.org</description>
-      <pubDate>Thu, 31 Dec 2026 06:10:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drawing 2D SDFs as if they were vector shapes</title>
-      <link>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</link>
-      <guid>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</guid>
-      <description>hugodaniel.com</description>
-      <pubDate>Wed, 30 Dec 2026 16:52:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cryptographic Algorithm Transitions</title>
-      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
-      <guid>https://csrc.nist.gov/projects/crypto-transitions</guid>
-      <description>csrc.nist.gov</description>
-      <pubDate>Wed, 30 Dec 2026 18:47:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Where to find me</title>
-      <link>https://fasterthanli.me/articles/where-to-find-me-2027</link>
-      <guid>https://fasterthanli.me/articles/where-to-find-me-2027</guid>
-      <description>fasterthanli.me</description>
-      <pubDate>Thu, 31 Dec 2026 06:34:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>What's under VLC's Santa Hat?</title>
-      <link>https://priyavr.at/blog/vlc-santa-hat/</link>
-      <guid>https://priyavr.at/blog/vlc-santa-hat/</guid>
-      <description>priyavr.at</description>
-      <pubDate>Wed, 30 Dec 2026 19:31:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
