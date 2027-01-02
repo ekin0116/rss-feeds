@@ -4,7 +4,14 @@
     <title>Hacker News Frontpage</title>
     <link>https://news.ycombinator.com</link>
     <description>Automated RSS feed for Hacker News Frontpage</description>
-    <lastBuildDate>Sat, 02 Jan 2027 04:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:48:40 +0000</lastBuildDate>
+    <item>
+      <title>Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie</title>
+      <link>https://data.pewdiepie.com/</link>
+      <guid>https://data.pewdiepie.com/</guid>
+      <description>( pewdiepie.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
     <item>
       <title>Stewart Brand has died</title>
       <link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</link>
@@ -13,11 +20,46 @@
       <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
     </item>
     <item>
+      <title>Blood language: More sweat and tears than proper benchmarking</title>
+      <link>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</link>
+      <guid>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</guid>
+      <description>( gist.github.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maple Mono 8: open-source rounded monospace font with variable weight</title>
+      <link>https://font.subf.dev/?v=8</link>
+      <guid>https://font.subf.dev/?v=8</guid>
+      <description>( subf.dev )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Teaching Novice Computing and Programming in the Agentic AI Era</title>
+      <link>https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/</link>
+      <guid>https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/</guid>
+      <description>( acm.org )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
       <title>Ask HN: What tools are you using to avoid AI lock in?</title>
       <link>https://news.ycombinator.com/item?id=51147014</link>
       <guid>https://news.ycombinator.com/item?id=51147014</guid>
       <description>Ask HN: What tools are you using to avoid AI lock in?</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>StarCraft Ghost Full Game Restored (Mostly)</title>
+      <link>https://ghost.hack.build</link>
+      <guid>https://ghost.hack.build</guid>
+      <description>( hack.build )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>3D printing: How we print our own server parts</title>
+      <link>https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/</link>
+      <guid>https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/</guid>
+      <description>( hetzner.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
     </item>
     <item>
       <title>2026 in LLMs: The year of tools in a loop</title>
@@ -31,6 +73,34 @@
       <link>https://microsoft.github.io/TRELLIS.3/</link>
       <guid>https://microsoft.github.io/TRELLIS.3/</guid>
       <description>( microsoft.github.io )</description>
+      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>How many hours does it take to make a friend?</title>
+      <link>https://journals.sagepub.com/doi/epub/10.1177/0265407518761225</link>
+      <guid>https://journals.sagepub.com/doi/epub/10.1177/0265407518761225</guid>
+      <description>( sagepub.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>My 250-kilowatt home radar system</title>
+      <link>https://beala.substack.com/p/my-250-kilowatt-home-radar-system</link>
+      <guid>https://beala.substack.com/p/my-250-kilowatt-home-radar-system</guid>
+      <description>( beala.substack.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fonts Can Do What?</title>
+      <link>https://techiavellian.com/fonts-can-do-what</link>
+      <guid>https://techiavellian.com/fonts-can-do-what</guid>
+      <description>( techiavellian.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>What if the bottleneck is software demand, not supply?</title>
+      <link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link>
+      <guid>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</guid>
+      <description>( codemanship.wordpress.com )</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
@@ -48,46 +118,25 @@
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
+      <title>The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]</title>
+      <link>https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne</link>
+      <guid>https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne</guid>
+      <description>( wnycstudios.org )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</title>
+      <link>https://spacexsi.com/legal/terms-of-service</link>
+      <guid>https://spacexsi.com/legal/terms-of-service</guid>
+      <description>( spacexsi.com )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
       <title>The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader</title>
       <link>https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</link>
       <guid>https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</guid>
       <description>( blog.archive.org )</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>174 new Polymarket accounts bet 18.6x normal before the Iran strike</title>
-      <link>https://www.petervijeh.com/projects/iran-strike</link>
-      <guid>https://www.petervijeh.com/projects/iran-strike</guid>
-      <description>( petervijeh.com )</description>
-      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>localhost has automatic subdomains</title>
-      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
-      <guid>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
-      <description>( charemza.name )</description>
-      <pubDate>Fri, 01 Jan 2027 14:12:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>What if the bottleneck is software demand, not supply?</title>
-      <link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link>
-      <guid>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</guid>
-      <description>( codemanship.wordpress.com )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Detecting speech without AI in just 18 KiB of C</title>
-      <link>https://arxiv.org/abs/2612.49265</link>
-      <guid>https://arxiv.org/abs/2612.49265</guid>
-      <description>( arxiv.org )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAudible has been discontinued</title>
-      <link>https://openaudible.org/</link>
-      <guid>https://openaudible.org/</guid>
-      <description>( openaudible.org )</description>
-      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
     </item>
     <item>
       <title>Turn your Mermaid architecture into claymotion</title>
@@ -97,24 +146,24 @@
       <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
     </item>
     <item>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid>https://river.ai/river-1-base</guid>
+      <description>( river.ai )</description>
+      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Detecting speech without AI in just 18 KiB of C</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <guid>https://arxiv.org/abs/2612.49265</guid>
+      <description>( arxiv.org )</description>
+      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
+    </item>
+    <item>
       <title>Ask HN: What hidden gems did you ship in 2026?</title>
       <link>https://news.ycombinator.com/item?id=51144935</link>
       <guid>https://news.ycombinator.com/item?id=51144935</guid>
       <description>Ask HN: What hidden gems did you ship in 2026?</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is there anything left in the dream of cold fusion?</title>
-      <link>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</link>
-      <guid>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</guid>
-      <description>( quantamagazine.org )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: What career will you switch to when AI replaces developers?</title>
-      <link>https://news.ycombinator.com/item?id=51146328</link>
-      <guid>https://news.ycombinator.com/item?id=51146328</guid>
-      <description>Ask HN: What career will you switch to when AI replaces developers?</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
@@ -125,10 +174,24 @@
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
-      <title>Tell HN: Travis CI shutting down by July 2027</title>
-      <link>https://news.ycombinator.com/item?id=51150413</link>
-      <guid>https://news.ycombinator.com/item?id=51150413</guid>
-      <description>Tell HN: Travis CI shutting down by July 2027</description>
+      <title>Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]</title>
+      <link>https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</link>
+      <guid>https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</guid>
+      <description>( csb.gov )</description>
+      <pubDate>Sat, 02 Jan 2027 12:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Print magazines worth supporting?</title>
+      <link>https://news.ycombinator.com/item?id=51149801</link>
+      <guid>https://news.ycombinator.com/item?id=51149801</guid>
+      <description>Ask HN: Print magazines worth supporting?</description>
+      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is there anything left in the dream of cold fusion?</title>
+      <link>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</link>
+      <guid>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</guid>
+      <description>( quantamagazine.org )</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
@@ -139,80 +202,17 @@
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
     <item>
-      <title>Helios (YC F26) Is Hiring a Founding Engineer in Boston</title>
-      <link>https://www.heliosinc.ai/engineer</link>
-      <guid>https://www.heliosinc.ai/engineer</guid>
-      <description>( heliosinc.ai )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Kernel is Optional: Running wi-fi drivers in userspace [video]</title>
-      <link>https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace</link>
-      <guid>https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace</guid>
-      <description>( ccc.de )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>River-1-Base: 2.66T-parameter open-weight model</title>
-      <link>https://river.ai/river-1-base</link>
-      <guid>https://river.ai/river-1-base</guid>
-      <description>( river.ai )</description>
+      <title>174 new Polymarket accounts bet 18.6x normal before the Iran strike</title>
+      <link>https://www.petervijeh.com/projects/iran-strike</link>
+      <guid>https://www.petervijeh.com/projects/iran-strike</guid>
+      <description>( petervijeh.com )</description>
       <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
     </item>
     <item>
-      <title>Weirdstuff Warehouse Reopens</title>
-      <link>https://weirdstuff.com/</link>
-      <guid>https://weirdstuff.com/</guid>
-      <description>( weirdstuff.com )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The largest ever scorpion may be a crustacean</title>
-      <link>https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html</link>
-      <guid>https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html</guid>
-      <description>( sci.news )</description>
-      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Print magazines worth supporting?</title>
-      <link>https://news.ycombinator.com/item?id=51149801</link>
-      <guid>https://news.ycombinator.com/item?id=51149801</guid>
-      <description>Ask HN: Print magazines worth supporting?</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>6K Monitors</title>
-      <link>https://etbe.coker.com.au/2027/01/01/6k-monitors/</link>
-      <guid>https://etbe.coker.com.au/2027/01/01/6k-monitors/</guid>
-      <description>( coker.com.au )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Nth Country Experiment</title>
-      <link>https://en.wikipedia.org/wiki/Nth_Country_Experiment</link>
-      <guid>https://en.wikipedia.org/wiki/Nth_Country_Experiment</guid>
-      <description>( wikipedia.org )</description>
-      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chongqing on Cyberpunk 35mm</title>
-      <link>https://shellzine.net/chongqing-on-cyberpunk-35mm/</link>
-      <guid>https://shellzine.net/chongqing-on-cyberpunk-35mm/</guid>
-      <description>( shellzine.net )</description>
-      <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Outperforming Rust's HashMap with 300 Lines of C</title>
-      <link>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</link>
-      <guid>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</guid>
-      <description>( fredric-cover.me )</description>
-      <pubDate>Sat, 02 Jan 2027 04:05:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>They got hooked on farming in videogames. Now they're trying to do it for real</title>
-      <link>https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474</link>
-      <guid>https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474</guid>
-      <description>( wsj.com )</description>
+      <title>Tell HN: Travis CI shutting down by July 2027</title>
+      <link>https://news.ycombinator.com/item?id=51150413</link>
+      <guid>https://news.ycombinator.com/item?id=51150413</guid>
+      <description>Tell HN: Travis CI shutting down by July 2027</description>
       <pubDate>Fri, 01 Jan 2027 23:00:28 +0000</pubDate>
     </item>
   </channel>

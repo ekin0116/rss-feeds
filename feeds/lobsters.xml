@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Sat, 02 Jan 2027 04:05:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:48:43 +0000</lastBuildDate>
     <item>
       <title>Agents Don’t Hallucinate</title>
       <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
@@ -13,11 +13,46 @@
       <pubDate>Fri, 01 Jan 2027 09:22:21 +0000</pubDate>
     </item>
     <item>
+      <title>Blood language: More sweat and tears than proper benchmarking</title>
+      <link>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</link>
+      <guid>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</guid>
+      <description>github.com/fschutt</description>
+      <pubDate>Sat, 02 Jan 2027 04:51:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thunderbolt: a runtime for the Bolt scripting language</title>
+      <link>https://sr.ht/~sircmpwn/thunderbolt/</link>
+      <guid>https://sr.ht/~sircmpwn/thunderbolt/</guid>
+      <description>sr.ht</description>
+      <pubDate>Sat, 02 Jan 2027 01:54:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>How and why Windows 3.1 used VGA latches to draw window outlines</title>
+      <link>https://www.vidarholen.net/contents/blog/vga-latches/</link>
+      <guid>https://www.vidarholen.net/contents/blog/vga-latches/</guid>
+      <description>vidarholen.net</description>
+      <pubDate>Sat, 02 Jan 2027 04:07:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>a busy three months</title>
+      <link>https://bal-e.org/speed/krabby/2027/a-busy-three-months/</link>
+      <guid>https://bal-e.org/speed/krabby/2027/a-busy-three-months/</guid>
+      <description>bal-e.org</description>
+      <pubDate>Sat, 02 Jan 2027 00:25:11 +0000</pubDate>
+    </item>
+    <item>
       <title>Doing more with less in the age of AI</title>
       <link>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/</link>
       <guid>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/</guid>
       <description>paulox.net</description>
       <pubDate>Fri, 01 Jan 2027 12:20:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>meta: Add a neutral "I disagree" flag</title>
+      <link>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</link>
+      <guid>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</guid>
+      <description>meta: Add a neutral "I disagree" flag</description>
+      <pubDate>Fri, 01 Jan 2027 21:37:00 +0000</pubDate>
     </item>
     <item>
       <title>The Mac I Want is Linux</title>
@@ -34,6 +69,20 @@
       <pubDate>Fri, 01 Jan 2027 09:49:15 +0000</pubDate>
     </item>
     <item>
+      <title>The synthesis of algorithmic systems (1966)</title>
+      <link>https://dl.acm.org/doi/10.1145/1283920.1283921</link>
+      <guid>https://dl.acm.org/doi/10.1145/1283920.1283921</guid>
+      <description>dl.acm.org</description>
+      <pubDate>Fri, 01 Jan 2027 18:23:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
+      <link>https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal</link>
+      <guid>https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal</guid>
+      <description>media.ccc.de</description>
+      <pubDate>Sat, 02 Jan 2027 04:52:17 +0000</pubDate>
+    </item>
+    <item>
       <title>Functor, Applicative, Monad</title>
       <link>https://vitez.me/functor-applicative-monad</link>
       <guid>https://vitez.me/functor-applicative-monad</guid>
@@ -48,11 +97,18 @@
       <pubDate>Fri, 01 Jan 2027 05:16:13 +0000</pubDate>
     </item>
     <item>
-      <title>The synthesis of algorithmic systems (1966)</title>
-      <link>https://dl.acm.org/doi/10.1145/1283920.1283921</link>
-      <guid>https://dl.acm.org/doi/10.1145/1283920.1283921</guid>
-      <description>dl.acm.org</description>
-      <pubDate>Fri, 01 Jan 2027 18:23:53 +0000</pubDate>
+      <title>A Lean introduction to dependent types</title>
+      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
+      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
+      <description>eli.thegreenplace.net</description>
+      <pubDate>Fri, 01 Jan 2027 15:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>6K Monitors</title>
+      <link>https://etbe.coker.com.au/2027/01/01/6k-monitors/</link>
+      <guid>https://etbe.coker.com.au/2027/01/01/6k-monitors/</guid>
+      <description>etbe.coker.com.au</description>
+      <pubDate>Sat, 02 Jan 2027 06:42:45 +0000</pubDate>
     </item>
     <item>
       <title>Lisp interpreter in SQL</title>
@@ -62,6 +118,13 @@
       <pubDate>Fri, 01 Jan 2027 12:54:41 +0000</pubDate>
     </item>
     <item>
+      <title>credcheck v6.1 has been released</title>
+      <link>https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/</link>
+      <guid>https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/</guid>
+      <description>postgresql.org</description>
+      <pubDate>Sat, 02 Jan 2027 04:41:18 +0000</pubDate>
+    </item>
+    <item>
       <title>I send HTML email, and you probably should, too</title>
       <link>https://roblillack.net/write-html-email</link>
       <guid>https://roblillack.net/write-html-email</guid>
@@ -69,11 +132,11 @@
       <pubDate>Thu, 31 Dec 2026 07:38:29 +0000</pubDate>
     </item>
     <item>
-      <title>meta: Add a neutral "I disagree" flag</title>
-      <link>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</link>
-      <guid>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</guid>
-      <description>meta: Add a neutral "I disagree" flag</description>
-      <pubDate>Fri, 01 Jan 2027 21:37:00 +0000</pubDate>
+      <title>Savia 84LP homebrew Z80 trainer</title>
+      <link>https://alex-j-lowry.github.io/savia84l.html</link>
+      <guid>https://alex-j-lowry.github.io/savia84l.html</guid>
+      <description>github.com/alex-j-lowry</description>
+      <pubDate>Sat, 02 Jan 2027 03:26:46 +0000</pubDate>
     </item>
     <item>
       <title>Sysadmins: Just use RSA-4096 and stop caring</title>
@@ -83,18 +146,18 @@
       <pubDate>Thu, 31 Dec 2026 10:04:45 +0000</pubDate>
     </item>
     <item>
-      <title>A Lean introduction to dependent types</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <description>eli.thegreenplace.net</description>
-      <pubDate>Fri, 01 Jan 2027 15:08:58 +0000</pubDate>
-    </item>
-    <item>
       <title>NetBSD with hardware 3d acceleration is working on the Wii U</title>
       <link>https://mstdn.ca/@jmcneill/117878391142282560</link>
       <guid>https://mstdn.ca/@jmcneill/117878391142282560</guid>
       <description>mstdn.ca</description>
       <pubDate>Thu, 31 Dec 2026 10:48:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>How software development lost its way, and how we can continue to make serious software</title>
+      <link>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</link>
+      <guid>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</guid>
+      <description>berthub.eu</description>
+      <pubDate>Fri, 01 Jan 2027 02:33:43 +0000</pubDate>
     </item>
     <item>
       <title>Cookies refreshed: RFC 10025</title>
@@ -104,11 +167,11 @@
       <pubDate>Thu, 31 Dec 2026 18:34:36 +0000</pubDate>
     </item>
     <item>
-      <title>How software development lost its way, and how we can continue to make serious software</title>
-      <link>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</link>
-      <guid>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</guid>
-      <description>berthub.eu</description>
-      <pubDate>Fri, 01 Jan 2027 02:33:43 +0000</pubDate>
+      <title>The Contract Is the DRM, or, That One Time I Was an Expert Witness</title>
+      <link>https://zyghost.com/articles/expert-witness.html</link>
+      <guid>https://zyghost.com/articles/expert-witness.html</guid>
+      <description>zyghost.com</description>
+      <pubDate>Thu, 31 Dec 2026 14:13:39 +0000</pubDate>
     </item>
     <item>
       <title>ChatGPT Desktop uploads local code with training and analytics off</title>
@@ -123,13 +186,6 @@
       <guid>https://bernsteinbear.com/blog/tiny-proof/</guid>
       <description>bernsteinbear.com</description>
       <pubDate>Thu, 31 Dec 2026 11:51:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Contract Is the DRM, or, That One Time I Was an Expert Witness</title>
-      <link>https://zyghost.com/articles/expert-witness.html</link>
-      <guid>https://zyghost.com/articles/expert-witness.html</guid>
-      <description>zyghost.com</description>
-      <pubDate>Thu, 31 Dec 2026 14:13:39 +0000</pubDate>
     </item>
     <item>
       <title>Contributing to Firefox in 2026</title>
@@ -158,62 +214,6 @@
       <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
       <description>alexalejandre.com</description>
       <pubDate>Thu, 31 Dec 2026 04:02:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Solving Advent of Code “Amplification Circuit” in Co</title>
-      <link>https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/</link>
-      <guid>https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/</guid>
-      <description>abhinavsarkar.net</description>
-      <pubDate>Fri, 01 Jan 2027 05:47:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>pg_statement_rollback v1.7 has been released</title>
-      <link>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/</link>
-      <guid>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/</guid>
-      <description>postgresql.org</description>
-      <pubDate>Fri, 01 Jan 2027 14:22:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
-      <link>https://orlp.net/blog/anchorsort/</link>
-      <guid>https://orlp.net/blog/anchorsort/</guid>
-      <description>orlp.net</description>
-      <pubDate>Thu, 31 Dec 2026 13:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Hash Table for Data-Intensive Work</title>
-      <link>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</link>
-      <guid>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</guid>
-      <description>consurgent.net</description>
-      <pubDate>Fri, 01 Jan 2027 10:26:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>I just stole $960 from the lemmy.1095.me spambots</title>
-      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
-      <guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
-      <description>fedia.io</description>
-      <pubDate>Wed, 30 Dec 2026 18:07:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Keeping SSH keys off my laptop</title>
-      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
-      <guid>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</guid>
-      <description>gavin.carothers.name</description>
-      <pubDate>Fri, 01 Jan 2027 02:25:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>permacomputing 101 (2025)</title>
-      <link>https://100r.co/site/permacomputing_101.html</link>
-      <guid>https://100r.co/site/permacomputing_101.html</guid>
-      <description>100r.co</description>
-      <pubDate>Thu, 31 Dec 2026 01:19:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett</title>
-      <link>https://www.youtube.com/watch?v=ec9bL6xDotI</link>
-      <guid>https://www.youtube.com/watch?v=ec9bL6xDotI</guid>
-      <description>youtube.com</description>
-      <pubDate>Thu, 31 Dec 2026 10:59:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
