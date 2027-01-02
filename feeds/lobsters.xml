@@ -4,7 +4,7 @@
     <title>Lobsters Tech News</title>
     <link>https://lobste.rs</link>
     <description>Automated RSS feed for Lobsters Tech News</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:05:28 +0000</lastBuildDate>
     <item>
       <title>Agents Don’t Hallucinate</title>
       <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
@@ -27,13 +27,6 @@
       <pubDate>Thu, 31 Dec 2026 16:35:04 +0000</pubDate>
     </item>
     <item>
-      <title>What are you doing this weekend?</title>
-      <link>https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend</link>
-      <guid>https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend</guid>
-      <description>What are you doing this weekend?</description>
-      <pubDate>Fri, 01 Jan 2027 05:16:13 +0000</pubDate>
-    </item>
-    <item>
       <title>Qubes virtio-gpu Technical Preview</title>
       <link>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790</link>
       <guid>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790</guid>
@@ -48,11 +41,39 @@
       <pubDate>Fri, 01 Jan 2027 08:13:39 +0000</pubDate>
     </item>
     <item>
+      <title>What are you doing this weekend?</title>
+      <link>https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend</link>
+      <guid>https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend</guid>
+      <description>What are you doing this weekend?</description>
+      <pubDate>Fri, 01 Jan 2027 05:16:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>The synthesis of algorithmic systems (1966)</title>
+      <link>https://dl.acm.org/doi/10.1145/1283920.1283921</link>
+      <guid>https://dl.acm.org/doi/10.1145/1283920.1283921</guid>
+      <description>dl.acm.org</description>
+      <pubDate>Fri, 01 Jan 2027 18:23:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lisp interpreter in SQL</title>
+      <link>https://explainextended.com/2025/12/31/happy-new-year-17/</link>
+      <guid>https://explainextended.com/2025/12/31/happy-new-year-17/</guid>
+      <description>explainextended.com</description>
+      <pubDate>Fri, 01 Jan 2027 12:54:41 +0000</pubDate>
+    </item>
+    <item>
       <title>I send HTML email, and you probably should, too</title>
       <link>https://roblillack.net/write-html-email</link>
       <guid>https://roblillack.net/write-html-email</guid>
       <description>roblillack.net</description>
       <pubDate>Thu, 31 Dec 2026 07:38:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>meta: Add a neutral "I disagree" flag</title>
+      <link>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</link>
+      <guid>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</guid>
+      <description>meta: Add a neutral "I disagree" flag</description>
+      <pubDate>Fri, 01 Jan 2027 21:37:00 +0000</pubDate>
     </item>
     <item>
       <title>Sysadmins: Just use RSA-4096 and stop caring</title>
@@ -62,11 +83,11 @@
       <pubDate>Thu, 31 Dec 2026 10:04:45 +0000</pubDate>
     </item>
     <item>
-      <title>Lisp interpreter in SQL</title>
-      <link>https://explainextended.com/2025/12/31/happy-new-year-17/</link>
-      <guid>https://explainextended.com/2025/12/31/happy-new-year-17/</guid>
-      <description>explainextended.com</description>
-      <pubDate>Fri, 01 Jan 2027 12:54:41 +0000</pubDate>
+      <title>A Lean introduction to dependent types</title>
+      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
+      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
+      <description>eli.thegreenplace.net</description>
+      <pubDate>Fri, 01 Jan 2027 15:08:58 +0000</pubDate>
     </item>
     <item>
       <title>NetBSD with hardware 3d acceleration is working on the Wii U</title>
@@ -83,18 +104,18 @@
       <pubDate>Thu, 31 Dec 2026 18:34:36 +0000</pubDate>
     </item>
     <item>
-      <title>ChatGPT Desktop uploads local code with training and analytics off</title>
-      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-      <guid>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
-      <description>mooth.ai</description>
-      <pubDate>Thu, 31 Dec 2026 10:52:31 +0000</pubDate>
-    </item>
-    <item>
       <title>How software development lost its way, and how we can continue to make serious software</title>
       <link>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</link>
       <guid>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/</guid>
       <description>berthub.eu</description>
       <pubDate>Fri, 01 Jan 2027 02:33:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <description>mooth.ai</description>
+      <pubDate>Thu, 31 Dec 2026 10:52:31 +0000</pubDate>
     </item>
     <item>
       <title>Building a tiny proof checker</title>
@@ -111,18 +132,18 @@
       <pubDate>Thu, 31 Dec 2026 14:13:39 +0000</pubDate>
     </item>
     <item>
+      <title>Contributing to Firefox in 2026</title>
+      <link>https://sajidanwar.com/blog/2026/contributing-to-firefox/</link>
+      <guid>https://sajidanwar.com/blog/2026/contributing-to-firefox/</guid>
+      <description>sajidanwar.com</description>
+      <pubDate>Thu, 31 Dec 2026 15:55:45 +0000</pubDate>
+    </item>
+    <item>
       <title>Maybe We're All A Bit Liable?</title>
       <link>https://leejo.github.io/2026/12/31/liability/</link>
       <guid>https://leejo.github.io/2026/12/31/liability/</guid>
       <description>github.com/leejo</description>
       <pubDate>Thu, 31 Dec 2026 08:24:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Hash Table for Data-Intensive Work</title>
-      <link>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</link>
-      <guid>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</guid>
-      <description>consurgent.net</description>
-      <pubDate>Fri, 01 Jan 2027 10:26:41 +0000</pubDate>
     </item>
     <item>
       <title>Please Do Not Install Code Generated By LLMs Into GNU Packages</title>
@@ -132,25 +153,18 @@
       <pubDate>Thu, 31 Dec 2026 01:19:44 +0000</pubDate>
     </item>
     <item>
+      <title>Lobsters Interview with Doug Moen</title>
+      <link>https://alexalejandre.com/interviews/doug-moen/</link>
+      <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
+      <description>alexalejandre.com</description>
+      <pubDate>Thu, 31 Dec 2026 04:02:48 +0000</pubDate>
+    </item>
+    <item>
       <title>Solving Advent of Code “Amplification Circuit” in Co</title>
       <link>https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/</link>
       <guid>https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/</guid>
       <description>abhinavsarkar.net</description>
       <pubDate>Fri, 01 Jan 2027 05:47:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Lean introduction to dependent types</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <description>eli.thegreenplace.net</description>
-      <pubDate>Fri, 01 Jan 2027 15:08:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Contributing to Firefox in 2026</title>
-      <link>https://sajidanwar.com/blog/2026/contributing-to-firefox/</link>
-      <guid>https://sajidanwar.com/blog/2026/contributing-to-firefox/</guid>
-      <description>sajidanwar.com</description>
-      <pubDate>Thu, 31 Dec 2026 15:55:45 +0000</pubDate>
     </item>
     <item>
       <title>pg_statement_rollback v1.7 has been released</title>
@@ -160,18 +174,18 @@
       <pubDate>Fri, 01 Jan 2027 14:22:54 +0000</pubDate>
     </item>
     <item>
-      <title>Lobsters Interview with Doug Moen</title>
-      <link>https://alexalejandre.com/interviews/doug-moen/</link>
-      <guid>https://alexalejandre.com/interviews/doug-moen/</guid>
-      <description>alexalejandre.com</description>
-      <pubDate>Thu, 31 Dec 2026 04:02:48 +0000</pubDate>
-    </item>
-    <item>
       <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
       <link>https://orlp.net/blog/anchorsort/</link>
       <guid>https://orlp.net/blog/anchorsort/</guid>
       <description>orlp.net</description>
       <pubDate>Thu, 31 Dec 2026 13:55:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Hash Table for Data-Intensive Work</title>
+      <link>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</link>
+      <guid>https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/</guid>
+      <description>consurgent.net</description>
+      <pubDate>Fri, 01 Jan 2027 10:26:41 +0000</pubDate>
     </item>
     <item>
       <title>I just stole $960 from the lemmy.1095.me spambots</title>
@@ -200,20 +214,6 @@
       <guid>https://www.youtube.com/watch?v=ec9bL6xDotI</guid>
       <description>youtube.com</description>
       <pubDate>Thu, 31 Dec 2026 10:59:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta: Should Lobsters allow LaTeX in comments?</title>
-      <link>https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex</link>
-      <guid>https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex</guid>
-      <description>Meta: Should Lobsters allow LaTeX in comments?</description>
-      <pubDate>Thu, 31 Dec 2026 17:56:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ruby 4.1 changes</title>
-      <link>https://rubyreferences.github.io/rubychanges/4.1.html</link>
-      <guid>https://rubyreferences.github.io/rubychanges/4.1.html</guid>
-      <description>github.com/rubyreferences</description>
-      <pubDate>Thu, 31 Dec 2026 12:26:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
